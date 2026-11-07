@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2.2.1
+        with:
+          version: 0.17.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r tools/requirements.txt
+      - run: sudo apt-get update && sudo apt-get install -y clang libc++-dev libc++abi-dev llvm shellcheck
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: gen
+          key: gen-${{ hashFiles('tools/*.py', 'tools/*.txt', 'assets/*', 'build.zig.zon') }}
+      - run: shellcheck -S error tools/*.sh
+      - run: zig build
+      - run: zig build test
+      - run: zig build uitest
+      - run: python3 -I tools/covertest.py
+      - run: sh tools/check-binary.sh
+      - run: zig build package

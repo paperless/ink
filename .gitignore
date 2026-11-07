@@ -1,0 +1,21 @@
+# Downloaded or generated. See README.md
+/.zig-cache/
+/zig-out/
+/gen/
+/.venv/
+/.local/
+.DS_Store
+*.o
+__pycache__/
+/zig-pkg/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+.secrets/

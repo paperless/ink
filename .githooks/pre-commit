@@ -1,0 +1,12 @@
+#!/bin/sh
+# bootstrap-security: block commits that contain secrets.
+# Fails open when gitleaks isn't installed; CI scans every PR as the backstop.
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-commit: gitleaks not installed, secret scan skipped (brew install gitleaks)" >&2
+  exit 0
+fi
+if gitleaks git --help 2>/dev/null | grep -q -- '--pre-commit'; then
+  gitleaks git --pre-commit --staged --redact --verbose || exit 1
+else
+  gitleaks protect --staged --redact --verbose || exit 1
+fi
