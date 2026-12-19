@@ -12,10 +12,16 @@ b64file() {
     echo "base64 -d '$2.b64' | gzip -d > '$2' && chmod 755 '$2'; rm -f '$2.b64'"
 }
 H=/mnt/onboard/.kobo-ng
+# USB export unmounts storage, and anything written then lands on the system partition, hidden
+# under the mount point: the device boots the old build. Every mode writes to storage, so check first.
+storage_check() {
+    echo "grep -q '^/dev/mmcblk0p12 /mnt/onboard vfat rw,' /proc/mounts || { echo 'REFUSING: storage is not mounted. Eject and unplug USB first.'; exit 1; }"
+}
 if [ "$2" = "--fonts" ]; then
     # The fonts and word lists for other scripts: 35 MB, and they don't change, so not part of a normal install.
     # On storage, where a USB computer can't confuse them with fonts for the Settings list.
     {
+        storage_check
         echo "mkdir -p '$H/fonts'"
         for f in gen/fonts/script/*.tt? gen/fonts/script/*.txt; do b64file "$f" "$H/fonts/$(basename "$f").new"; echo "mv -f '$H/fonts/$(basename "$f").new' '$H/fonts/$(basename "$f")'"; done
         echo "sync; ls -la '$H/fonts'; du -sh '$H/fonts'; echo FONTS-INSTALLED"
@@ -29,6 +35,7 @@ if [ "$2" = "--install" ]; then
     # Install for the next boot, leaving the running copy alone. This is the normal way once
     # autostart is on: killing the ink rcS started would count as a crash.
     {
+        storage_check
         echo "mkdir -p '$H/bin'"
         b64file zig-out/bin/ink "$H/bin/ink.new"
         b64file zig-out/bin/inkeling "$H/bin/inkeling"
@@ -53,6 +60,7 @@ if [ "$2" = "--install" ]; then
     exit 0
 fi
 {
+    storage_check
     # the stock UI, if a reboot brought it back: two interfaces fight over the screen
     echo "mkdir -p '$H/bin'; touch /tmp/ink-hold"   # rcS waits instead of restarting ink
     # gently: kill -9 can stop Nickel in the middle of writing to storage
