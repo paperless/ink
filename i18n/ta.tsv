@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Tamil: ink's interface
+Recommended	பரிந்துரைக்கப்பட்டது
+Lovely, likely overkill	அருமை, ஆனால் தேவைக்கு மேல்
+Superb, likely overkill	மிகச் சிறப்பு, ஆனால் தேவைக்கு மேல்
+A luxury for most books	பெரும்பாலான நூல்களுக்கு ஆடம்பரம்
+Recent	சமீபத்தியவை
+Title	தலைப்பு
+Author	ஆசிரியர்
+Progress	முன்னேற்றம்
+All books	எல்லா நூல்களும்
+Unread	படிக்காதவை
+Reading	படிப்பவை
+Finished	முடிந்தவை
+Favourites	பிடித்தவை
+History	வரலாறு
+Collection	தொகுப்பு
+Automatic	தானியங்கு
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	நூலக வரம்பை எட்டியது. %d நூல்கள் காட்டப்படுகின்றன.
+Off	ஆஃப்
+Starting Wi-Fi…	Wi-Fi தொடங்குகிறது…
+Connected to %s  ·  %s	%s உடன் இணைந்தது  ·  %s
+Connected to %s, getting an address…	%s உடன் இணைந்தது, முகவரி பெறுகிறது…
+Not connected	இணைக்கப்படவில்லை
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	இது உங்கள் விசையைப் பயன்படுத்தி, நூலின் பகுதிகளை நீங்கள் தேர்ந்தெடுத்த சேவைக்கு அனுப்பும். பொதுக் கள நூல்களிலோ, இப்படிப் பயன்படுத்த உங்களுக்கு உரிமையுள்ள ஆவணங்களிலோ மட்டும் பயன்படுத்தவும்.
+Compact	நெருக்கம்
+Normal	இயல்பு
+Relaxed	தளர்வு
+Narrow	குறுகியது
+Wide	அகலம்
+Opening	திறக்கிறது
+Can't open this book	இந்த நூலைத் திறக்க முடியவில்லை
+The file is damaged, protected or unsupported.	கோப்பு சேதமடைந்துள்ளது, பாதுகாக்கப்பட்டுள்ளது அல்லது ஆதரிக்கப்படவில்லை.
+%ldh %ldm	%ld மணி %ld நிமி
+%ld min	%ld நிமி
+%s today	இன்று %s
+Looking for networks	நெட்வொர்க்குகளைத் தேடுகிறது
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	உங்கள் விசை ஏற்கப்படவில்லை. மாற்ற, USB வழியாக ink/%s இல் புதிய விசையை வைக்கவும்.%s
+Note	குறிப்பு
+Highlight	ஹைலைட்
+Selection	தேர்வு
+English	ஆங்கிலம்
+Portuguese	போர்ச்சுகீஸ்
+Spanish	ஸ்பானிஷ்
+French	பிரெஞ்சு
+German	ஜெர்மன்
+Italian	இத்தாலியன்
+Dutch	டச்சு
+Swedish	ஸ்வீடிஷ்
+Danish	டேனிஷ்
+Norwegian	நார்வேஜியன்
+Finnish	ஃபின்னிஷ்
+Russian	ரஷ்யன்
+Ukrainian	உக்ரைனியன்
+Polish	போலிஷ்
+Czech	செக்
+Romanian	ருமேனியன்
+Turkish	துருக்கியம்
+Vietnamese	வியட்நாமீஸ்
+Greek	கிரேக்கம்
+Hebrew	ஹீப்ரு
+Arabic	அரபு
+Persian	பாரசீகம்
+Urdu	உருது
+Chinese (Simplified)	சீனம் (எளிதாக்கியது)
+Chinese (Traditional)	சீனம் (பாரம்பரியம்)
+Japanese	ஜப்பானியம்
+Korean	கொரியன்
+Hindi	இந்தி
+Bengali	வங்காளம்
+Marathi	மராத்தி
+Telugu	தெலுங்கு
+Tamil	தமிழ்
+Gujarati	குஜராத்தி
+Kannada	கன்னடம்
+Malayalam	மலையாளம்
+Punjabi	பஞ்சாபி
+Odia	ஒடியா
+Bulgarian	பல்கேரியன்
+Serbian (Cyrillic)	செர்பியன் (சிரிலிக்)
+Serbian (Latin)	செர்பியன் (லத்தீன்)
+Croatian	குரோஷியன்
+Bosnian	போஸ்னியன்
+Slovenian	ஸ்லோவேனியன்
+Slovak	ஸ்லோவாக்
+Macedonian	மாசிடோனியன்
+Belarusian	பெலாருஷியன்
+Hungarian	ஹங்கேரியன்
+Lithuanian	லிதுவேனியன்
+Latvian	லாட்வியன்
+Estonian	எஸ்டோனியன்
+Albanian	அல்பேனியன்
+Icelandic	ஐஸ்லாண்டிக்
+Irish	ஐரிஷ்
+Welsh	வெல்ஷ்
+Scottish Gaelic	ஸ்காட்டிஷ் கேலிக்
+Breton	பிரெட்டன்
+Catalan	கேட்டலான்
+Basque	பாஸ்க்
+Galician	காலிசியன்
+Occitan	ஆக்சிடன்
+Maltese	மால்டீஸ்
+Luxembourgish	லக்சம்பர்கிஷ்
+West Frisian	மேற்கு ஃப்ரிஷியன்
+Faroese	ஃபாரோயிஸ்
+Armenian	ஆர்மேனியன்
+Georgian	ஜார்ஜியன்
+Azerbaijani	அசர்பைஜானி
+Yiddish	இத்திஷ்
+Latin	லத்தீன்
+Esperanto	எஸ்பரேன்டோ
+Translation stopped	மொழிபெயர்ப்பு நின்றது
+ Showing the original text.	 மூல உரை காட்டப்படுகிறது.
+The account for this key is out of credit. Showing the original text.	இந்த விசையின் கணக்கில் கிரெடிட் தீர்ந்தது. மூல உரை காட்டப்படுகிறது.
+Language help	மொழி உதவி
+Needs an API key	API விசை தேவை
+Needs Wi-Fi	Wi-Fi தேவை
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	முதலில் ink/anthropic-key.txt அல்லது ink/openai-key.txt இல் API விசையைச் சேர்க்கவும்.
+This needs Wi-Fi. Turn it on in Settings, then try again.	இதற்கு Wi-Fi தேவை. அமைப்புகளில் அதை இயக்கிவிட்டு மீண்டும் முயலவும்.
+Up to page %d, with no spoilers	பக்கம் %d வரை, ஸ்பாய்லர் இல்லாமல்
+Catch me up	இதுவரை கதை
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s நீங்கள் படித்த %d பக்கங்களையும் இது உள்ளடக்கும், சுமார் %ld,000 டோக்கன்கள். இந்தப் பக்கத்துக்குப் பிறகு எதுவும் இல்லை.
+Highlights digest	ஹைலைட் சுருக்கம்
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	முதலில் குறைந்தது 3 ஹைலைட்கள் அல்லது குறிப்புகளைச் சேமிக்கவும். சேர்க்க, படிக்கும்போது ஒரு சொல்லை அழுத்திப் பிடிக்கவும்.
+Your latest highlight is too long to send.	உங்கள் சமீபத்திய ஹைலைட் அனுப்ப முடியாத அளவு நீளமானது.
+From %d highlight	%d ஹைலைட்டிலிருந்து
+From %d highlights	%d ஹைலைட்களிலிருந்து
+Fix my library	நூலகத்தைச் சரிசெய்
+There are no books to check.	சரிபார்க்க நூல்கள் இல்லை.
+Checking titles and authors. No book text is sent.	தலைப்புகளும் ஆசிரியர்களும் சரிபார்க்கப்படுகின்றன. நூலின் உரை அனுப்பப்படாது.
+Was: %s  ·  %s	முன்பு: %s  ·  %s
+Your titles and authors all look right.	தலைப்புகளும் ஆசிரியர்களும் சரியாக உள்ளன.
+Couldn't reach the server. Is Wi-Fi on?	சர்வரை அணுக முடியவில்லை. Wi-Fi இயக்கத்தில் உள்ளதா?
+The account for this key is out of credit.	இந்த விசையின் கணக்கில் கிரெடிட் தீர்ந்தது.
+The service is busy. Please try again.	சேவை பிஸியாக உள்ளது. மீண்டும் முயலவும்.
+The model declined to answer this one.	இதற்குப் பதிலளிக்க மாடல் மறுத்துவிட்டது.
+That didn't work. Please try again.	அது வேலை செய்யவில்லை. மீண்டும் முயலவும்.
+No server set	சர்வர் அமைக்கப்படவில்லை
+Checking server	சர்வரைச் சரிபார்க்கிறது
+Wrong username or password	தவறான பயனர்பெயர் அல்லது கடவுச்சொல்
+Couldn't reach the server	சர்வரை அணுக முடியவில்லை
+That address isn't an OPDS catalogue	அந்த முகவரி OPDS பட்டியல் அல்ல
+Storage is nearly full, sync stopped	சேமிப்பகம் ஏறக்குறைய நிரம்பியது, ஒத்திசைவு நின்றது
+Downloading %d of %d: %.200s	பதிவிறக்குகிறது %d/%d: %.200s
+%d of %d downloads failed, will retry	%d/%d பதிவிறக்கங்கள் தோல்வி, மீண்டும் முயலும்
+Up to date, %d book on server	புதுப்பித்த நிலை, சர்வரில் %d நூல்
+Up to date, %d books on server	புதுப்பித்த நிலை, சர்வரில் %d நூல்கள்
+Regular	வழக்கம்
+Medium	நடுத்தரம்
+Dark	அடர்
+Standard	நிலையானது
+Swapped	மாற்றியது
+Always forward	எப்போதும் முன்னே
+Search	தேடு
+%s for “%s”	%s: “%s”
+Back to reading	படிப்பதற்குத் திரும்பு
+Nothing found in this book.	இந்த நூலில் எதுவும் கிடைக்கவில்லை.
+%d%%, charging %d mA	%d%%, சார்ஜ் ஆகிறது %d mA
+%d%%, full %d mA	%d%%, நிரம்பியது %d mA
+%d%%, using %d mA	%d%%, செலவு %d mA
+%d%%, %d of %d mAh	%d%%, %d/%d mAh
+Unknown	தெரியவில்லை
+Battery %d°  ·  CPU %d°	பேட்டரி %d°  ·  CPU %d°
+Never	ஒருபோதும் இல்லை
+Every page	ஒவ்வொரு பக்கமும்
+Every %d pages	%d பக்கங்களுக்கு ஒருமுறை
+Battery	பேட்டரி
+Voltage	மின்னழுத்தம்
+Battery health	பேட்டரி நிலை
+Temperature	வெப்பநிலை
+Full refresh	முழு ரிஃப்ரெஷ்
+Wake history	விழிப்பு வரலாறு
+Calibrate touch	தொடுதல் அளவீடு
+Sleep	உறக்கம்
+Device	சாதனம்
+Live readings from the hardware	வன்பொருளின் நேரடி அளவீடுகள்
+Back to Settings	அமைப்புகளுக்குத் திரும்பு
+%s  ·  %ld pages	%s  ·  %ld பக்.
+Today	இன்று
+Last 7 days	கடந்த 7 நாள்
+All time	மொத்தம்
+Days reading	படித்த நாட்கள்
+Books finished	முடித்த நூல்கள்
+Books in progress	படிக்கும் நூல்கள்
+Clear reading stats	வாசிப்புப் புள்ளிவிவரத்தை அழி
+Reading stats	வாசிப்புப் புள்ளிவிவரம்
+Counted as you turn pages	பக்கங்களைப் புரட்டும்போது கணக்கிடப்படும்
+Cover	உறை
+Power or clock	பவர் அல்லது டைமர்
+Other	மற்றவை
+When it woke, how long it slept, what woke it	எப்போது விழித்தது, எவ்வளவு நேரம் உறங்கியது, எதனால் விழித்தது
+Nothing recorded yet	இன்னும் எதுவும் பதிவாகவில்லை
+Back to Device	சாதனத்திற்குத் திரும்பு
+No key	விசை இல்லை
+Low	குறைவு
+High	அதிகம்
+Auto: %s	தானியங்கு: %s
+Reading with %s	பயன்பாட்டில்: %s
+Add a key to translate and explain	மொழிபெயர்க்கவும் விளக்கவும் விசையைச் சேர்க்கவும்
+Claude model	Claude மாடல்
+OpenAI model	OpenAI மாடல்
+Use	பயன்படுத்து
+Claude key	Claude விசை
+Set	அமைந்தது
+Not set	அமைக்கவில்லை
+OpenAI key	OpenAI விசை
+Titles and authors	தலைப்பு, ஆசிரியர்
+AI	AI
+Effort	முயற்சி
+Recommended, selected	பரிந்துரை, தேர்வானது
+Selected	தேர்வானது
+The first is the cheapest, and all most books need.	முதலாவது மலிவானது, பெரும்பாலான நூல்களுக்கு அதுவே போதும்.
+Back to AI	AI-க்குத் திரும்பு
+%d of %d	%d / %d
+General	பொது
+Wi-Fi	Wi-Fi
+Book sync	நூல் ஒத்திசைவு
+Syncing	ஒத்திசைக்கிறது
+On	ஆன்
+Light	ஒளி
+Text size	எழுத்து அளவு
+USB storage	USB சேமிப்பகம்
+Notes and highlights	குறிப்புகள், ஹைலைட்கள்
+Restart or power off	மறுதொடக்கம் அல்லது அணை
+Unavailable	கிடைக்கவில்லை
+Incomplete	முழுமையில்லை
+Cache	கேஷ்
+Some files could not be removed.	சில கோப்புகளை அகற்ற முடியவில்லை.
+Collections	தொகுப்புகள்
+Books in each collection	ஒவ்வொரு தொகுப்பிலும் உள்ள நூல்கள்
+Library options	நூலக விருப்பங்கள்
+Hold a book to organise it	ஒழுங்கமைக்க நூலை அழுத்திப் பிடிக்கவும்
+View	காட்சி
+List	பட்டியல்
+Covers	அட்டைகள்
+Clear filters	வடிப்பான்களை அழி
+Back to library	நூலகத்திற்குத் திரும்பு
+Open	திற
+Favourite	பிடித்தது
+Yes	ஆம்
+No	இல்லை
+Status	நிலை
+Show collection	தொகுப்பைக் காட்டு
+None	ஏதுமில்லை
+Publisher	பதிப்பாளர்
+Series	தொடர்
+Language	மொழி
+Synopsis	கதைச்சுருக்கம்
+Delete book	நூலை நீக்கு
+Translation paused: no Wi-Fi	மொழிபெயர்ப்பு இடைநிறுத்தம்: Wi-Fi இல்லை
+Translation: can't reach the server	மொழிபெயர்ப்பு: சர்வரை அணுக முடியவில்லை
+Translation failed, will try again	மொழிபெயர்ப்பு தோல்வி, மீண்டும் முயலும்
+Translating…	மொழிபெயர்க்கிறது…
+Original	மூலம்
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB காலி   ·   %d நூல்கள்   ·   ink %s
+Settings	அமைப்பு
+Bookmark	புக்மார்க்
+Tap a book, and the number is how many you've kept	நூலைத் தட்டவும். எண், நீங்கள் வைத்தவற்றின் எண்ணிக்கை
+Nothing yet. Hold a word while reading to highlight it or add a note.	இன்னும் எதுவும் இல்லை. ஹைலைட் செய்ய அல்லது குறிப்பு சேர்க்க, படிக்கும்போது ஒரு சொல்லை அழுத்திப் பிடிக்கவும்.
+%d minutes	%d நிமிடம்
+Time zone	நேர மண்டலம்
+UTC	UTC
+Sleep after	உறங்கும் நேரம்
+Page turns	பக்கம் புரட்டல்
+Night mode	இரவுப் பயன்முறை
+Colourful mode	வண்ணப் பயன்முறை
+Delete a book	நூலை நீக்கு
+Resume on startup	தொடக்கத்தில் தொடர்
+Factory reset	ஃபேக்டரி ரீசெட்
+About	விவரம்
+Back to General  ·  page %d of %d	பொதுவுக்குத் திரும்பு  ·  பக்கம் %d/%d
+Clocks follow daylight saving. Swipe for more.	கடிகாரங்கள் பகல் சேமிப்பு நேரத்தைப் பின்பற்றும். மேலும் காண ஸ்வைப் செய்யவும்.
+Back to About  ·  page %d of %d	விவரத்துக்குத் திரும்பு  ·  பக்கம் %d/%d
+Back to About	விவரத்துக்குத் திரும்பு
+Licences	உரிமங்கள்
+ink, and the open-source work it is built on	ink-உம், அது சார்ந்துள்ள திறந்த மூலப் படைப்புகளும்
+Page %d of %d	பக்கம் %d/%d
+%.1f GB free of %.1f	%.1f GB காலி, மொத்தம் %.1f
+Version	பதிப்பு
+Storage	சேமிப்பகம்
+Books	நூல்கள்
+ink is GPL-3.0-or-later	ink உரிமம்: GPL-3.0-or-later
+Clear cache	கேஷை அழி
+Back to General	பொதுவுக்குத் திரும்பு
+Back to AI  ·  page %d of %d	AI-க்குத் திரும்பு  ·  பக்கம் %d/%d
+Translate pages into this. Swipe for more.	பக்கங்கள் இந்த மொழிக்கு மொழிபெயர்க்கப்படும். மேலும் காண ஸ்வைப் செய்யவும்.
+Swipe for more.	மேலும் காண ஸ்வைப் செய்யவும்.
+Server	சர்வர்
+Username	பயனர்பெயர்
+Password	கடவுச்சொல்
+Sync now	இப்போது ஒத்திசை
+Waiting for Wi-Fi	Wi-Fi-க்குக் காத்திருக்கிறது
+Add your OPDS catalogue address	உங்கள் OPDS பட்டியல் முகவரியைச் சேர்க்கவும்
+Checks every hour on Wi-Fi. New books appear in your library.	Wi-Fi இருக்கும்போது மணிக்கு ஒருமுறை பார்க்கும். புதிய நூல்கள் உங்கள் நூலகத்தில் தோன்றும்.
+Wi-Fi is off.	Wi-Fi ஆஃப் ஆக உள்ளது.
+No networks found.	நெட்வொர்க் எதுவும் கிடைக்கவில்லை.
+Library	நூலகம்
+Password for	Wi-Fi கடவுச்சொல்
+Catalogue address	பட்டியல் முகவரி
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	இப்போது நூல்களை நகலெடுக்கலாம். கணினியில் Kobo-வை வெளியேற்றி, “முடிந்தது” என்பதைத் தட்டவும் அல்லது கேபிளைத் துண்டிக்கவும்.
+Menu	மெனு
+Size %d of %d	அளவு %d/%d
+Remove	அகற்று
+Edit note	திருத்து
+Add note	குறிப்பு சேர்
+*Learn	*கற்றுக்கொள்
+Select paragraph	பத்தியைத் தேர்ந்தெடு
+%lld min left in book	நூலில் %lld நிமி மீதம்
+%lld min left in chapter	அத்தியாயத்தில் %lld நிமி மீதம்
+Not now	இப்போது வேண்டாம்
+*Send	*அனுப்பு
+Translate pages	பக்கங்களை மொழிபெயர்
+Factory reset?	ஃபேக்டரி ரீசெட் செய்யவா?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	இது உங்கள் நூல்கள், குறிப்புகள், அமைப்புகள் அனைத்தையும் அழித்து, மீட்புப் பகுதியிலிருந்து சிஸ்டத்தை மீண்டும் நிறுவும்.
+Cancel	ரத்துசெய்
+Continue	தொடர்
+Erase everything?	எல்லாவற்றையும் அழிக்கவா?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	இதைத் திரும்பப் பெற முடியாது. வைத்திருக்க விரும்புவதை முதலில் நகலெடுக்கவும். சில நிமிடங்கள் ஆகும், பின் Kobo அணைந்துவிடும்.
+Erase	அழி
+Clear cache?	கேஷை அழிக்கவா?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	பிரித்தெடுத்த பக்கங்கள், அட்டைகள், சுருக்கங்கள், மொழிபெயர்ப்புகளை அகற்றும். மீண்டும் மொழிபெயர்க்கப் பணம் செலவாகும். நூல்கள், குறிப்புகள், இடங்கள் அப்படியே இருக்கும்.
+Clear	அழி
+Delete this book?	இந்த நூலை நீக்கவா?
+Delete	நீக்கு
+Welcome back	மீண்டும் வருக
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	சில நாட்கள் ஆகிவிட்டன. இதுவரையிலான கதையின் சிறு சுருக்கம் வேண்டுமா, ஸ்பாய்லர் இல்லாமல்?
+*Catch me up	*இதுவரை கதை
+Remove OpenAI key?	OpenAI விசையை அகற்றவா?
+Remove Claude key?	Claude விசையை அகற்றவா?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink இந்த விசையை மறந்துவிடும். உங்கள் கணக்கில் அதை ரத்துசெய்யும் வரை அது செல்லுபடியாகும்.
+Clear reading stats?	வாசிப்புப் புள்ளிவிவரத்தை அழிக்கவா?
+This deletes your reading time and pages for every day. Your books and places are kept.	இது ஒவ்வொரு நாளின் வாசிப்பு நேரத்தையும் பக்கங்களையும் நீக்கும். உங்கள் நூல்களும் இடங்களும் அப்படியே இருக்கும்.
+Restart or power off?	மறுதொடக்கமா, அணைக்கவா?
+Your place in the book is saved. Tap outside this box to cancel.	நூலில் உங்கள் இடம் சேமிக்கப்பட்டது. ரத்துசெய்ய இந்தப் பெட்டிக்கு வெளியே தட்டவும்.
+Restart	மறுதொடக்கு
+Power off	அணை
+Connect to computer?	கணினியுடன் இணைக்கவா?
+Your books can't be read here while the Kobo is connected.	Kobo இணைந்திருக்கும்போது இங்கே நூல்களைப் படிக்க முடியாது.
+Connect	இணை
+OK	சரி
+Forget	மற
+Disconnect	துண்டி
+Powering off	அணைக்கிறது
+Restarting	மறுதொடக்கம் ஆகிறது
+Couldn't restart yet	இப்போது மறுதொடக்க முடியவில்லை
+Something is still writing to storage. Wait a moment and try again.	ஏதோ இன்னும் சேமிப்பகத்தில் எழுதுகிறது. சற்றுக் காத்திருந்து மீண்டும் முயலவும்.
+Shutdown cancelled	அணைத்தல் ரத்தானது
+The system is still writing. Please try again.	சிஸ்டம் இன்னும் எழுதுகிறது. மீண்டும் முயலவும்.
+Updating library	நூலகம் புதுப்பிக்கப்படுகிறது
+API key saved	API விசை சேமிக்கப்பட்டது
+It's now stored in the Kobo's system, and the file is gone from storage.	அது இப்போது Kobo-வின் சிஸ்டத்தில் சேமிக்கப்பட்டது, கோப்பு சேமிப்பகத்திலிருந்து நீக்கப்பட்டது.
+API keys	API விசைகள்
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	USB வழியாக இணைத்து, ஒவ்வொரு விசையையும் ஒரே வரியில் ink/anthropic-key.txt அல்லது ink/openai-key.txt இல் வைக்கவும். ink அதைச் சேமித்து, கோப்பை நீக்கிவிடும்.
+Connecting	இணைக்கிறது
+Couldn't connect	இணைக்க முடியவில்லை
+Check the password and try again.	கடவுச்சொல்லைச் சரிபார்த்து மீண்டும் முயலவும்.
+The network didn't respond.	நெட்வொர்க் பதிலளிக்கவில்லை.
+For example https://books.example.com/opds	எ.கா. https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	நூலகத்தில் ஒரு நூலை அழுத்திப் பிடித்து, “நூலை நீக்கு” என்பதைத் தேர்ந்தெடுக்கவும்.
+No server yet	இன்னும் சர்வர் இல்லை
+Add your OPDS catalogue address first.	முதலில் உங்கள் OPDS பட்டியல் முகவரியைச் சேர்க்கவும்.
+Choose a shorter name.	சிறிய பெயரைத் தேர்ந்தெடுக்கவும்.
+The first %d matches	முதல் %d பொருத்தங்கள்
+%d match	%d பொருத்தம்
+%d matches	%d பொருத்தங்கள்
+The address starts with http:// or https://	முகவரி http:// அல்லது https:// என்று தொடங்க வேண்டும்
+Not encrypted	என்க்ரிப்ட் செய்யப்படவில்லை
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	இந்த முகவரி http பயன்படுத்துகிறது, எனவே உங்கள் நெட்வொர்க்கில் உள்ள எவரும் உங்கள் பயனர்பெயரையும் கடவுச்சொல்லையும் படிக்கலாம். உங்கள் சர்வரில் https இருந்தால் அதைப் பயன்படுத்தவும்.
+A Wi-Fi password has 8 to 63 characters.	Wi-Fi கடவுச்சொல்லில் 8 முதல் 63 எழுத்துகள் இருக்கும்.
+Turning Wi-Fi off	Wi-Fi அணைக்கிறது
+Turning Wi-Fi on	Wi-Fi இயக்குகிறது
+Deleting	நீக்குகிறது
+Couldn't delete this book	இந்த நூலை நீக்க முடியவில்லை
+The file could not be removed.	கோப்பை அகற்ற முடியவில்லை.
+Checking recovery	மீட்புப் பகுதியைச் சரிபார்க்கிறது
+Can't reset	ரீசெட் செய்ய முடியாது
+The recovery partition doesn't look complete, so nothing was erased.	மீட்புப் பகுதி முழுமையாக இல்லை எனத் தெரிகிறது, எனவே எதுவும் அழிக்கப்படவில்லை.
+Forgetting	மறக்கிறது
+Disconnecting	துண்டிக்கிறது
+Saved to ink/notes, as plain text.	எளிய உரையாக ink/notes இல் சேமிக்கப்பட்டது.
+Learn	கற்றுக்கொள்
+Ignores capitals and accents	பெரிய எழுத்து, உச்சரிப்புக் குறிகளைப் பொருட்படுத்தாது
+Out of memory.	நினைவகம் போதவில்லை.
+Leave blank to remove.	அகற்ற, காலியாக விடவும்.
+Remove %.200s from this Kobo? Your notes are kept.	இந்த Kobo-விலிருந்து %.200s ஐ அகற்றவா? உங்கள் குறிப்புகள் இருக்கும்.
+You're connected to this network.	இந்த நெட்வொர்க்குடன் இணைந்துள்ளீர்கள்.
+This network is saved.	இந்த நெட்வொர்க் சேமிக்கப்பட்டுள்ளது.
+Low battery	பேட்டரி குறைவு
+Connect power now. ink will shut down in 30 seconds.	இப்போதே சார்ஜரை இணைக்கவும். 30 வினாடிகளில் ink அணைந்துவிடும்.
+Please connect your Kobo to power.	உங்கள் Kobo-வை சார்ஜருடன் இணைக்கவும்.
+Showing the translation	மொழிபெயர்ப்பு காட்டப்படுகிறது
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	மூல உரைக்கு, கீழே உள்ள மொழியைத் தட்டவும். பொருள் காண, ஹைலைட் செய்ய, குறிப்பெழுத அல்லது விளக்கம் பெற ஒரு சொல்லை அழுத்திப் பிடிக்கவும்.
+Calibrate touch: point %d of 4	தொடுதல் அளவீடு: புள்ளி %d/4
+Tap the centre of the cross.	குறுக்குக் குறியின் மையத்தைத் தட்டவும்.
+Accurate to within %.0f pixels.	%.0f பிக்சல்களுக்குள் துல்லியம்.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	அந்தத் தட்டல்கள் பொருந்தவில்லை, எனவே தொடுதல் மாறவில்லை. அமைப்புகளிலிருந்து மீண்டும் முயலவும்.
+Calibration saved	அளவீடு சேமிக்கப்பட்டது
+Calibration not saved	அளவீடு சேமிக்கப்படவில்லை
+Title or author	தலைப்பு அல்லது ஆசிரியர்
+%d book	%d நூல்
+%d books	%d நூல்கள்
+View   ·   %d of %d	காட்சி   ·   %d / %d
+No books match that search.	அந்தத் தேடலுக்குப் பொருந்தும் நூல்கள் இல்லை.
+Your library is empty	உங்கள் நூலகம் காலியாக உள்ளது
+Connect over USB from Settings and copy books across.	அமைப்புகளிலிருந்து USB வழியாக இணைத்து, நூல்களை நகலெடுக்கவும்.
+%d of	%d /
+Text	உரை
+Go to	செல்
+Font	எழுத்துரு
+Line spacing	வரி இடைவெளி
+Margins	ஓரங்கள்
+Text weight	எழுத்துத் தடிமன்
+Justified text	சீரமைத்த உரை
+Hyphenation	சொல் பிரிப்பு
+%d suggested fix	%d பரிந்துரைத் திருத்தம்
+%d suggested fixes	%d பரிந்துரைத் திருத்தங்கள்
+Apply	பயன்படுத்து
+Thinking…	யோசிக்கிறது…
+Back to book	நூலுக்குத் திரும்பு
+Brightness	ஒளிர்வு
+Natural light	இதமான ஒளி
+Auto, follows the time of day	தானியங்கு, நேரத்துக்கு ஏற்ப
+Warmth %d of 10	வெம்மை %d/10
+Auto	தானியங்கு
+Go to page	பக்கத்திற்குச் செல்
+Page %d of %d  ·  %d%%	பக்கம் %d/%d  ·  %d%%
+Back to page %d	பக்கம் %d க்குத் திரும்பு
+Remove bookmark	புக்மார்க்கை அகற்று
+Bookmark page	புக்மார்க் செய்
+Previous	முந்தைய
+Contents	பட்டியல்
+Next	அடுத்தது
+Bookmarks	புக்மார்க்
+Fit width	அகலம்
+Zoom 2x	2x
+Fit page	பக்கம்
+Right to left	வலது
+Left to right	இடது
+Notes & bookmarks	குறிப்புகள், புக்மார்க்குகள்
+Notes & bookmarks (%d)	குறிப்புகள், புக்மார்க்குகள் (%d)
+Open Go to and choose Bookmark page to save a place.	இடத்தைச் சேமிக்க, “செல்” என்பதைத் திறந்து “புக்மார்க் செய்” என்பதைத் தேர்ந்தெடுக்கவும்.
+This book has no chapter list. Use the slider on the Go to sheet.	இந்த நூலில் அத்தியாயப் பட்டியல் இல்லை. “செல்” தாளில் உள்ள ஸ்லைடரைப் பயன்படுத்தவும்.
+Saved	சேமித்தது
+Scan again	மீண்டும் தேடு
+space	ஸ்பேஸ்
+Done	முடிந்தது
+Back to Licences	உரிமங்களுக்குத் திரும்பு
+A recap with no spoilers	ஸ்பாய்லர் இல்லாத சுருக்கம்
+*Highlights digest	*ஹைலைட் சுருக்கம்
+Your highlights, summarised	உங்கள் ஹைலைட்களின் சுருக்கம்
+Translation	மொழிபெயர்ப்பு
+Sleeping. Press the power button to wake.	உறக்கத்தில். எழுப்ப பவர் பட்டனை அழுத்தவும்.
+Sleeping	உறக்கத்தில்
+Press the power button to wake	எழுப்ப பவர் பட்டனை அழுத்தவும்
+Connected to computer	கணினியுடன் இணைந்தது

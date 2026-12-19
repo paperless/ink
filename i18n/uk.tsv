@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Ukrainian: ink's interface
+Recommended	Рекомендовано
+Lovely, likely overkill	Чудово, але, мабуть, надмірно
+Superb, likely overkill	Блискуче, але, мабуть, надмірно
+A luxury for most books	Розкіш для більшості книжок
+Recent	Нещодавні
+Title	Назва
+Author	Автор
+Progress	Прогрес
+All books	Усі книжки
+Unread	Не прочитано
+Reading	Читаю
+Finished	Прочитано
+Favourites	Обране
+History	Історія
+Collection	Колекція
+Automatic	Автоматично
+%s   ·   %d of %d	%s   ·   %d з %d
+Library limit reached. Showing %d books.	Досягнуто ліміту бібліотеки. Показано книжок: %d.
+Off	Вимк.
+Starting Wi-Fi…	Запуск Wi-Fi…
+Connected to %s  ·  %s	Під’єднано до %s  ·  %s
+Connected to %s, getting an address…	Під’єднано до %s, отримання адреси…
+Not connected	Не під’єднано
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Уривки з книжки буде надіслано вибраному вами постачальнику з вашим ключем. Використовуйте це лише для книжок у суспільному надбанні або документів, які ви маєте право так використовувати.
+Compact	Компактний
+Normal	Звичайний
+Relaxed	Вільний
+Narrow	Малий
+Wide	Великий
+Opening	Відкриття
+Can't open this book	Не вдається відкрити книжку
+The file is damaged, protected or unsupported.	Файл пошкоджений, захищений або не підтримується.
+%ldh %ldm	%ld год %ld хв
+%ld min	%ld хв
+%s today	%s сьогодні
+Looking for networks	Пошук мереж
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	Ключ не прийнято. Щоб замінити його, покладіть новий в ink/%s через USB.%s
+Note	Нотатка
+Highlight	Виділення
+Selection	Фрагмент
+English	Англійська
+Portuguese	Португальська
+Spanish	Іспанська
+French	Французька
+German	Німецька
+Italian	Італійська
+Dutch	Нідерландська
+Swedish	Шведська
+Danish	Данська
+Norwegian	Норвезька
+Finnish	Фінська
+Russian	Російська
+Ukrainian	Українська
+Polish	Польська
+Czech	Чеська
+Romanian	Румунська
+Turkish	Турецька
+Vietnamese	В’єтнамська
+Greek	Грецька
+Hebrew	Іврит
+Arabic	Арабська
+Persian	Перська
+Urdu	Урду
+Chinese (Simplified)	Китайська (спрощена)
+Chinese (Traditional)	Китайська (традиційна)
+Japanese	Японська
+Korean	Корейська
+Hindi	Гінді
+Bengali	Бенгальська
+Marathi	Маратхі
+Telugu	Телугу
+Tamil	Тамільська
+Gujarati	Гуджараті
+Kannada	Каннада
+Malayalam	Малаялам
+Punjabi	Панджабі
+Odia	Орія
+Bulgarian	Болгарська
+Serbian (Cyrillic)	Сербська (кирилиця)
+Serbian (Latin)	Сербська (латиниця)
+Croatian	Хорватська
+Bosnian	Боснійська
+Slovenian	Словенська
+Slovak	Словацька
+Macedonian	Македонська
+Belarusian	Білоруська
+Hungarian	Угорська
+Lithuanian	Литовська
+Latvian	Латиська
+Estonian	Естонська
+Albanian	Албанська
+Icelandic	Ісландська
+Irish	Ірландська
+Welsh	Валлійська
+Scottish Gaelic	Шотландська гельська
+Breton	Бретонська
+Catalan	Каталонська
+Basque	Баскська
+Galician	Галісійська
+Occitan	Окситанська
+Maltese	Мальтійська
+Luxembourgish	Люксембурзька
+West Frisian	Західнофризька
+Faroese	Фарерська
+Armenian	Вірменська
+Georgian	Грузинська
+Azerbaijani	Азербайджанська
+Yiddish	Їдиш
+Latin	Латина
+Esperanto	Есперанто
+Translation stopped	Переклад зупинено
+ Showing the original text.	 Показано оригінальний текст.
+The account for this key is out of credit. Showing the original text.	На рахунку цього ключа закінчилися кошти. Показано оригінальний текст.
+Language help	Мовна довідка
+Needs an API key	Потрібен ключ API
+Needs Wi-Fi	Потрібен Wi-Fi
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Спершу додайте ключ API в ink/anthropic-key.txt або ink/openai-key.txt.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Потрібен Wi-Fi. Увімкніть його в розділі «Параметри» і спробуйте ще раз.
+Up to page %d, with no spoilers	До стор. %d, без спойлерів
+Catch me up	Нагадати сюжет
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Охоплює всі прочитані сторінки (%d), приблизно %ld тис. токенів, і нічого далі цієї сторінки.
+Highlights digest	Огляд виділень
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Спершу збережіть щонайменше 3 виділення або нотатки. Щоб додати, утримуйте слово під час читання.
+Your latest highlight is too long to send.	Останнє виділення задовге для надсилання.
+From %d highlight	З %d виділення
+From %d highlights	Виділень: %d
+Fix my library	Виправити бібліотеку
+There are no books to check.	Немає книжок для перевірки.
+Checking titles and authors. No book text is sent.	Перевірка назв і авторів. Текст книжок не надсилається.
+Was: %s  ·  %s	Було: %s  ·  %s
+Your titles and authors all look right.	Усі назви й автори мають правильний вигляд.
+Couldn't reach the server. Is Wi-Fi on?	Не вдалося зв’язатися із сервером. Wi-Fi увімкнено?
+The account for this key is out of credit.	На рахунку цього ключа закінчилися кошти.
+The service is busy. Please try again.	Сервіс перевантажений. Спробуйте ще раз.
+The model declined to answer this one.	Модель відмовилася відповідати на цей запит.
+That didn't work. Please try again.	Не вийшло. Спробуйте ще раз.
+No server set	Сервер не вказано
+Checking server	Перевірка сервера
+Wrong username or password	Неправильне ім’я користувача або пароль
+Couldn't reach the server	Не вдалося зв’язатися із сервером
+That address isn't an OPDS catalogue	За цією адресою немає каталогу OPDS
+Storage is nearly full, sync stopped	Пам’ять майже заповнена, синхронізацію зупинено
+Downloading %d of %d: %.200s	Завантаження %d з %d: %.200s
+%d of %d downloads failed, will retry	Не завантажено %d з %d, буде ще спроба
+Up to date, %d book on server	Усе актуально, на сервері %d книжка
+Up to date, %d books on server	Усе актуально, книжок на сервері: %d
+Regular	Звичайна
+Medium	Середня
+Dark	Висока
+Standard	Стандартно
+Swapped	Навпаки
+Always forward	Завжди вперед
+Search	Пошук
+%s for “%s”	%s за запитом «%s»
+Back to reading	Назад до читання
+Nothing found in this book.	У цій книжці нічого не знайдено.
+%d%%, charging %d mA	%d%%, заряджання %d mA
+%d%%, full %d mA	%d%%, заряджено, %d mA
+%d%%, using %d mA	%d%%, споживання %d mA
+%d%%, %d of %d mAh	%d%%, %d з %d mAh
+Unknown	Невідомо
+Battery %d°  ·  CPU %d°	Акумулятор %d°  ·  CPU %d°
+Never	Ніколи
+Every page	Кожна сторінка
+Every %d pages	Кожні %d стор.
+Battery	Акумулятор
+Voltage	Напруга
+Battery health	Стан акумулятора
+Temperature	Температура
+Full refresh	Повне оновлення
+Wake history	Історія пробуджень
+Calibrate touch	Калібрування сенсора
+Sleep	Режим сну
+Device	Пристрій
+Live readings from the hardware	Поточні показники обладнання
+Back to Settings	Назад до параметрів
+%s  ·  %ld pages	%s  ·  %ld стор.
+Today	Сьогодні
+Last 7 days	Останні 7 днів
+All time	За весь час
+Days reading	Днів читання
+Books finished	Прочитано книжок
+Books in progress	Розпочато книжок
+Clear reading stats	Скинути статистику
+Reading stats	Статистика читання
+Counted as you turn pages	Рахується, коли ви гортаєте сторінки
+Cover	Чохол
+Power or clock	Кнопка або таймер
+Other	Інше
+When it woke, how long it slept, what woke it	Коли прокинувся, скільки спав і що його розбудило
+Nothing recorded yet	Поки немає записів
+Back to Device	Назад до пристрою
+No key	Немає ключа
+Low	Низька
+High	Висока
+Auto: %s	Авто: %s
+Reading with %s	Використовується %s
+Add a key to translate and explain	Додайте ключ для перекладу й пояснень
+Claude model	Модель Claude
+OpenAI model	Модель OpenAI
+Use	Використовувати
+Claude key	Ключ Claude
+Set	Задано
+Not set	Не задано
+OpenAI key	Ключ OpenAI
+Titles and authors	Назви й автори
+AI	ШІ
+Effort	Глибина міркувань
+Recommended, selected	Рекомендовано, вибрано
+Selected	Вибрано
+The first is the cheapest, and all most books need.	Перша — найдешевша, і для більшості книжок її досить.
+Back to AI	Назад до ШІ
+%d of %d	%d з %d
+General	Загальні
+Wi-Fi	Wi-Fi
+Book sync	Синхронізація книжок
+Syncing	Синхронізація
+On	Увімк.
+Light	Підсвітка
+Text size	Розмір тексту
+USB storage	USB-накопичувач
+Notes and highlights	Нотатки й виділення
+Restart or power off	Перезапуск або вимкнення
+Unavailable	Недоступно
+Incomplete	Частково
+Cache	Кеш
+Some files could not be removed.	Деякі файли не вдалося видалити.
+Collections	Колекції
+Books in each collection	Книжки в кожній колекції
+Library options	Параметри бібліотеки
+Hold a book to organise it	Утримуйте книжку, щоб упорядкувати її
+View	Вигляд
+List	Список
+Covers	Обкладинки
+Clear filters	Скинути фільтри
+Back to library	Назад до бібліотеки
+Open	Відкрити
+Favourite	В обраному
+Yes	Так
+No	Ні
+Status	Статус
+Show collection	Показати колекцію
+None	Немає
+Publisher	Видавець
+Series	Серія
+Language	Мова
+Synopsis	Анотація
+Delete book	Видалити книжку
+Translation paused: no Wi-Fi	Переклад призупинено: немає Wi-Fi
+Translation: can't reach the server	Переклад: сервер недоступний
+Translation failed, will try again	Помилка перекладу, буде ще спроба
+Translating…	Переклад…
+Original	Оригінал
+%.1f GB free   ·   %d books   ·   ink %s	Вільно %.1f GB   ·   книжок: %d   ·   ink %s
+Settings	Параметри
+Bookmark	Закладка
+Tap a book, and the number is how many you've kept	Торкніться книжки. Число — скільки записів збережено
+Nothing yet. Hold a word while reading to highlight it or add a note.	Поки нічого немає. Утримуйте слово під час читання, щоб виділити його або додати нотатку.
+%d minutes	%d хв
+Time zone	Часовий пояс
+UTC	UTC
+Sleep after	Сон через
+Page turns	Гортання
+Night mode	Нічний режим
+Colourful mode	Кольоровий режим
+Delete a book	Видалити книжку
+Resume on startup	Продовжувати читання
+Factory reset	Повне скидання
+About	Про програму
+Back to General  ·  page %d of %d	Назад до загальних  ·  стор. %d з %d
+Clocks follow daylight saving. Swipe for more.	Годинник ураховує літній час. Гортайте, щоб побачити більше.
+Back to About  ·  page %d of %d	Назад: Про програму  ·  стор. %d з %d
+Back to About	Назад: Про програму
+Licences	Ліцензії
+ink, and the open-source work it is built on	ink і відкрите ПЗ, на якому його створено
+Page %d of %d	Сторінка %d з %d
+%.1f GB free of %.1f	Вільно %.1f GB з %.1f
+Version	Версія
+Storage	Пам’ять
+Books	Книжки
+ink is GPL-3.0-or-later	Ліцензія ink: GPL-3.0-or-later
+Clear cache	Очистити кеш
+Back to General	Назад до загальних
+Back to AI  ·  page %d of %d	Назад до ШІ  ·  стор. %d з %d
+Translate pages into this. Swipe for more.	Мова перекладу сторінок. Гортайте, щоб побачити більше.
+Swipe for more.	Гортайте, щоб побачити більше.
+Server	Сервер
+Username	Ім’я користувача
+Password	Пароль
+Sync now	Синхронізувати
+Waiting for Wi-Fi	Очікування Wi-Fi
+Add your OPDS catalogue address	Додайте адресу каталогу OPDS
+Checks every hour on Wi-Fi. New books appear in your library.	Перевірка щогодини через Wi-Fi. Нові книжки з’являться в бібліотеці.
+Wi-Fi is off.	Wi-Fi вимкнено.
+No networks found.	Мереж не знайдено.
+Library	Бібліотека
+Password for	Пароль до
+Catalogue address	Адреса каталогу
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Тепер можна копіювати книжки. Вийміть Kobo на комп’ютері, а тоді торкніться «Готово» або від’єднайте кабель.
+Menu	Меню
+Size %d of %d	Розмір %d з %d
+Remove	Видалити
+Edit note	Змінити нотатку
+Add note	Додати нотатку
+*Learn	*Розібрати
+Select paragraph	Увесь абзац
+%lld min left in book	До кінця книжки %lld хв
+%lld min left in chapter	До кінця розділу %lld хв
+Not now	Не зараз
+*Send	*Надіслати
+Translate pages	Переклад сторінок
+Factory reset?	Повне скидання?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Усі ваші книжки, нотатки й налаштування буде стерто, а систему перевстановлено з розділу відновлення.
+Cancel	Скасувати
+Continue	Продовжити
+Erase everything?	Стерти все?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	Цю дію не можна скасувати. Спершу скопіюйте все, що хочете зберегти. Це займе кілька хвилин, потім Kobo вимкнеться.
+Erase	Стерти
+Clear cache?	Очистити кеш?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Видаляє розпаковані сторінки, обкладинки, переказ і переклади. Повторний переклад коштує грошей. Книжки, нотатки й позиції залишаться.
+Clear	Очистити
+Delete this book?	Видалити цю книжку?
+Delete	Видалити
+Welcome back	З поверненням
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Минуло кілька днів. Нагадати коротко, що було досі, без спойлерів?
+*Catch me up	*Нагадати сюжет
+Remove OpenAI key?	Видалити ключ OpenAI?
+Remove Claude key?	Видалити ключ Claude?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink забуде цей ключ. Він залишиться дійсним у вашому обліковому записі, доки ви не відкличете його там.
+Clear reading stats?	Скинути статистику?
+This deletes your reading time and pages for every day. Your books and places are kept.	Буде видалено час читання й сторінки за всі дні. Книжки й місця читання збережуться.
+Restart or power off?	Перезапустити чи вимкнути?
+Your place in the book is saved. Tap outside this box to cancel.	Місце в книжці збережено. Торкніться поза цим вікном, щоб скасувати.
+Restart	Перезапустити
+Power off	Вимкнути
+Connect to computer?	Під’єднати до комп’ютера?
+Your books can't be read here while the Kobo is connected.	Поки Kobo під’єднано, читати на ньому книжки не можна.
+Connect	Під’єднати
+OK	OK
+Forget	Забути
+Disconnect	Від’єднати
+Powering off	Вимкнення
+Restarting	Перезапуск
+Couldn't restart yet	Поки не вдалося перезапустити
+Something is still writing to storage. Wait a moment and try again.	Ще триває запис у пам’ять. Зачекайте трохи й спробуйте ще раз.
+Shutdown cancelled	Вимкнення скасовано
+The system is still writing. Please try again.	Система ще записує дані. Спробуйте ще раз.
+Updating library	Оновлення бібліотеки
+API key saved	Ключ API збережено
+It's now stored in the Kobo's system, and the file is gone from storage.	Тепер він зберігається в системі Kobo, а файл видалено з пам’яті.
+API keys	Ключі API
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	Під’єднайтеся через USB і запишіть кожен ключ одним рядком в ink/anthropic-key.txt або ink/openai-key.txt. ink збереже його й видалить файл.
+Connecting	Під’єднання
+Couldn't connect	Не вдалося під’єднатися
+Check the password and try again.	Перевірте пароль і спробуйте ще раз.
+The network didn't respond.	Мережа не відповідає.
+For example https://books.example.com/opds	Наприклад, https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	Утримуйте книжку в бібліотеці, а тоді виберіть «Видалити книжку».
+No server yet	Сервер ще не додано
+Add your OPDS catalogue address first.	Спершу додайте адресу каталогу OPDS.
+Choose a shorter name.	Виберіть коротшу назву.
+The first %d matches	Показано перші %d
+%d match	%d збіг
+%d matches	Збігів: %d
+The address starts with http:// or https://	Адреса починається з http:// або https://
+Not encrypted	Без шифрування
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Ця адреса використовує http, тож будь-хто у вашій мережі може прочитати ім’я користувача й пароль. Використовуйте https, якщо ваш сервер його підтримує.
+A Wi-Fi password has 8 to 63 characters.	Пароль Wi-Fi має від 8 до 63 символів.
+Turning Wi-Fi off	Вимкнення Wi-Fi
+Turning Wi-Fi on	Увімкнення Wi-Fi
+Deleting	Видалення
+Couldn't delete this book	Не вдалося видалити книжку
+The file could not be removed.	Не вдалося видалити файл.
+Checking recovery	Перевірка розділу відновлення
+Can't reset	Скидання неможливе
+The recovery partition doesn't look complete, so nothing was erased.	Розділ відновлення, схоже, неповний, тож нічого не стерто.
+Forgetting	Видалення мережі
+Disconnecting	Від’єднання
+Saved to ink/notes, as plain text.	Збережено в ink/notes як звичайний текст.
+Learn	Розібрати
+Ignores capitals and accents	Без урахування регістру й діакритики
+Out of memory.	Бракує пам’яті.
+Leave blank to remove.	Залиште порожнім, щоб видалити.
+Remove %.200s from this Kobo? Your notes are kept.	Видалити «%.200s» з цього Kobo? Нотатки збережуться.
+You're connected to this network.	Ви під’єднані до цієї мережі.
+This network is saved.	Цю мережу збережено.
+Low battery	Низький заряд
+Connect power now. ink will shut down in 30 seconds.	Під’єднайте живлення. ink вимкнеться через 30 секунд.
+Please connect your Kobo to power.	Під’єднайте Kobo до живлення.
+Showing the translation	Показано переклад
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Торкніться мови внизу сторінки, щоб побачити оригінал. Утримуйте слово, щоб знайти його значення, виділити, додати нотатку чи отримати пояснення.
+Calibrate touch: point %d of 4	Калібрування сенсора: точка %d з 4
+Tap the centre of the cross.	Торкніться центру хрестика.
+Accurate to within %.0f pixels.	Точність до %.0f пікс.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Дотики не збіглися, тож сенсор не змінено. Спробуйте ще раз у розділі «Параметри».
+Calibration saved	Калібрування збережено
+Calibration not saved	Калібрування не збережено
+Title or author	Назва або автор
+%d book	%d книжка
+%d books	Книжок: %d
+View   ·   %d of %d	Вигляд   ·   %d з %d
+No books match that search.	Книжок не знайдено.
+Your library is empty	Бібліотека порожня
+Connect over USB from Settings and copy books across.	Під’єднайтеся через USB у розділі «Параметри» і скопіюйте книжки.
+%d of	%d з
+Text	Текст
+Go to	Перейти
+Font	Шрифт
+Line spacing	Міжрядковий інтервал
+Margins	Розмір полів
+Text weight	Насиченість
+Justified text	Вирівнювання за шириною
+Hyphenation	Перенесення слів
+%d suggested fix	%d виправлення
+%d suggested fixes	Виправлень: %d
+Apply	Застосувати
+Thinking…	Думаю…
+Back to book	Назад до книжки
+Brightness	Яскравість
+Natural light	Природне світло
+Auto, follows the time of day	Авто, за часом доби
+Warmth %d of 10	Теплота %d з 10
+Auto	Авто
+Go to page	Перейти на сторінку
+Page %d of %d  ·  %d%%	Стор. %d з %d  ·  %d%%
+Back to page %d	Назад до стор. %d
+Remove bookmark	Видалити закладку
+Bookmark page	Додати закладку
+Previous	Попередня
+Contents	Зміст
+Next	Наступна
+Bookmarks	Закладки
+Fit width	Ширина
+Zoom 2x	Масштаб 2x
+Fit page	Сторінка
+Right to left	Справа
+Left to right	Зліва
+Notes & bookmarks	Нотатки й закладки
+Notes & bookmarks (%d)	Нотатки й закладки (%d)
+Open Go to and choose Bookmark page to save a place.	Відкрийте «Перейти» і виберіть «Додати закладку», щоб зберегти місце.
+This book has no chapter list. Use the slider on the Go to sheet.	У цій книжці немає змісту. Скористайтеся повзунком на панелі «Перейти».
+Saved	Збережена
+Scan again	Шукати знову
+space	пробіл
+Done	Готово
+Back to Licences	Назад до ліцензій
+A recap with no spoilers	Переказ без спойлерів
+*Highlights digest	*Огляд виділень
+Your highlights, summarised	Підсумок ваших виділень
+Translation	Переклад
+Sleeping. Press the power button to wake.	Режим сну. Натисніть кнопку живлення, щоб продовжити.
+Sleeping	Режим сну
+Press the power button to wake	Натисніть кнопку живлення, щоб продовжити
+Connected to computer	Під’єднано до комп’ютера

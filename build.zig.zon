@@ -1,0 +1,53 @@
+.{
+    .name = .ink,
+    .fingerprint = 0x9959d7448e8102bb,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tools", "tests", "docs", "assets", "i18n", "README.md", "INSTALL.md", "LICENSE", "LICENSE-AGPL", "THIRD_PARTY.md" },
+    .dependencies = .{
+        .harfbuzz = .{
+            .url = "https://github.com/harfbuzz/harfbuzz/releases/download/15.1.0/harfbuzz-15.1.0.tar.xz",
+            .hash = "N-V-__8AABCJSwZ_b-_pzs_bdrf6CKkC58JNxsp0b1FfvNqV",
+        },
+        .sheenbidi = .{
+            .url = "https://github.com/Tehreer/SheenBidi/archive/refs/tags/v3.0.0.tar.gz",
+            .hash = "N-V-__8AAIgBOAH6cmnBI9dBvLckCCTjAdqq4CChOBleYvO_",
+        },
+        .stb = .{
+            .url = "https://github.com/nothings/stb/archive/5c205738c191bcb0abc65c4febfa9bd25ff35234.tar.gz",
+            .hash = "N-V-__8AAAokTgCCkRqtrvPINtODP3xgOG7h7kb-_7bFR4X3",
+        },
+        .inter = .{
+            .url = "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip",
+            .hash = "N-V-__8AAAv-sAOXPycbcfSerQ5vsDx3k-PZC5fy2p9ScNi8",
+        },
+        .font_awesome = .{
+            .url = "https://github.com/FortAwesome/Font-Awesome/archive/refs/tags/6.7.2.tar.gz",
+            .hash = "N-V-__8AAMk-HAP7bZlWEdv_ZL7ij83MsvbBlj1HmCIen3F6",
+        },
+        .freefont = .{
+            .url = "https://ftp.gnu.org/gnu/freefont/freefont-ttf-20120503.zip",
+            .hash = "N-V-__8AAD2krACyZYjcPQUOsXv8TPjAsAS9QyBVjhGrQ_n1",
+        },
+        .jieba = .{
+            .url = "https://github.com/fxsjy/jieba/archive/refs/tags/v0.42.1.tar.gz",
+            .hash = "N-V-__8AAAcVIwNpZbwA4qGO9zjNfUQVMNMQ940KuD55yTnz",
+        },
+        .pinyin_data = .{
+            .url = "https://github.com/mozillazg/pinyin-data/archive/fe29ad32bdf352b31a02b9936e537f575432e9a6.tar.gz",
+            .hash = "N-V-__8AALoiUADHCoLVF6gWQYz2S4O3fF8_ao9TvLwV2TqJ",
+        },
+        .phrase_pinyin_data = .{
+            .url = "https://github.com/mozillazg/phrase-pinyin-data/archive/b7b45f8114501808a30ead37522909058172b603.tar.gz",
+            .hash = "N-V-__8AAPZqTQGTwNZgLFGsXQhqht3FqAZzp_4HXcZHesXr",
+        },
+        .opencc = .{
+            .url = "https://github.com/BYVoid/OpenCC/archive/9e9d730659fc7db366b43b4437b307444d87e23e.tar.gz",
+            .hash = "N-V-__8AAO7mKAJH1Tc5kYjq8F9qX6Rlp3Mw0VhbRQ-MiQCU",
+        },
+        .tex_hyphen = .{
+            .url = "https://github.com/hyphenation/tex-hyphen/archive/5684c0f51c0b81133db2efbe60a408b4155a3ff5.tar.gz",
+            .hash = "N-V-__8AAFMOeQLG6IVq2Vb36zf9EILQi0uTTQsSoie3fKHv",
+        },
+    },
+}

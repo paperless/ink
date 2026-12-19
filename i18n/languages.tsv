@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The interface's languages, in the order Settings lists them: tag, name in itself, CJK glyph forms, and kind.
+# source is the English in the code. full needs every text translated, and the host tests count what's missing.
+# changes overrides a few texts of the source, and shows the rest as they are.
+en-GB	English (UK)	-	source
+en-US	English (US)	-	changes
+ca	Català	-	full
+de	Deutsch	-	full
+es-ES	Español (España)	-	full
+es-419	Español (Latinoamérica)	-	full
+fr	Français	-	full
+hr	Hrvatski	-	full
+pt-BR	Português (Brasil)	-	full
+pt-PT	Português (Portugal)	-	full
+sl	Slovenščina	-	full
+sr-Latn	Srpski	-	full
+tr	Türkçe	-	full
+vi	Tiếng Việt	-	full
+bg	Български	-	full
+ru	Русский	-	full
+uk	Українська	-	full
+hi	हिन्दी	-	full
+bn	বাংলা	-	full
+pa	ਪੰਜਾਬੀ	-	full
+ta	தமிழ்	-	full
+zh-Hans	简体中文	SC	full
+ja	日本語	JP	full
+ko	한국어	KR	full

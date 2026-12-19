@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Vietnamese: ink's interface
+Recommended	Khuyên dùng
+Lovely, likely overkill	Rất tốt, có lẽ hơi thừa
+Superb, likely overkill	Xuất sắc, có lẽ hơi thừa
+A luxury for most books	Xa xỉ với hầu hết sách
+Recent	Gần đây
+Title	Tên sách
+Author	Tác giả
+Progress	Tiến độ
+All books	Tất cả sách
+Unread	Chưa đọc
+Reading	Đang đọc
+Finished	Đã đọc xong
+Favourites	Yêu thích
+History	Lịch sử
+Collection	Bộ sưu tập
+Automatic	Tự động
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	Thư viện đã đạt giới hạn. Đang hiển thị %d cuốn sách.
+Off	Tắt
+Starting Wi-Fi…	Đang bật Wi-Fi…
+Connected to %s  ·  %s	Đã kết nối %s  ·  %s
+Connected to %s, getting an address…	Đã kết nối %s, đang lấy địa chỉ…
+Not connected	Chưa kết nối
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Tính năng này gửi các đoạn trong sách tới nhà cung cấp bạn đã chọn, bằng khóa của bạn. Chỉ dùng cho sách thuộc phạm vi công cộng hoặc tài liệu bạn có quyền sử dụng theo cách này.
+Compact	Gọn
+Normal	Bình thường
+Relaxed	Thoáng
+Narrow	Hẹp
+Wide	Rộng
+Opening	Đang mở
+Can't open this book	Không mở được sách này
+The file is damaged, protected or unsupported.	Tệp bị hỏng, được bảo vệ hoặc không được hỗ trợ.
+%ldh %ldm	%ld giờ %ld phút
+%ld min	%ld phút
+%s today	%s hôm nay
+Looking for networks	Đang tìm mạng
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	Khóa của bạn không được chấp nhận. Để thay, hãy đặt khóa mới vào ink/%s qua USB.%s
+Note	Ghi chú
+Highlight	Đánh dấu
+Selection	Phần đã chọn
+English	Tiếng Anh
+Portuguese	Tiếng Bồ Đào Nha
+Spanish	Tiếng Tây Ban Nha
+French	Tiếng Pháp
+German	Tiếng Đức
+Italian	Tiếng Ý
+Dutch	Tiếng Hà Lan
+Swedish	Tiếng Thụy Điển
+Danish	Tiếng Đan Mạch
+Norwegian	Tiếng Na Uy
+Finnish	Tiếng Phần Lan
+Russian	Tiếng Nga
+Ukrainian	Tiếng Ukraina
+Polish	Tiếng Ba Lan
+Czech	Tiếng Séc
+Romanian	Tiếng Romania
+Turkish	Tiếng Thổ Nhĩ Kỳ
+Vietnamese	Tiếng Việt
+Greek	Tiếng Hy Lạp
+Hebrew	Tiếng Do Thái
+Arabic	Tiếng Ả Rập
+Persian	Tiếng Ba Tư
+Urdu	Tiếng Urdu
+Chinese (Simplified)	Tiếng Trung (Giản thể)
+Chinese (Traditional)	Tiếng Trung (Phồn thể)
+Japanese	Tiếng Nhật
+Korean	Tiếng Hàn
+Hindi	Tiếng Hindi
+Bengali	Tiếng Bengal
+Marathi	Tiếng Marathi
+Telugu	Tiếng Telugu
+Tamil	Tiếng Tamil
+Gujarati	Tiếng Gujarat
+Kannada	Tiếng Kannada
+Malayalam	Tiếng Malayalam
+Punjabi	Tiếng Punjab
+Odia	Tiếng Odia
+Bulgarian	Tiếng Bulgaria
+Serbian (Cyrillic)	Tiếng Serbia (Kirin)
+Serbian (Latin)	Tiếng Serbia (Latinh)
+Croatian	Tiếng Croatia
+Bosnian	Tiếng Bosnia
+Slovenian	Tiếng Slovenia
+Slovak	Tiếng Slovak
+Macedonian	Tiếng Macedonia
+Belarusian	Tiếng Belarus
+Hungarian	Tiếng Hungary
+Lithuanian	Tiếng Litva
+Latvian	Tiếng Latvia
+Estonian	Tiếng Estonia
+Albanian	Tiếng Albania
+Icelandic	Tiếng Iceland
+Irish	Tiếng Ireland
+Welsh	Tiếng Wales
+Scottish Gaelic	Tiếng Gael Scotland
+Breton	Tiếng Breton
+Catalan	Tiếng Catalan
+Basque	Tiếng Basque
+Galician	Tiếng Galicia
+Occitan	Tiếng Occitan
+Maltese	Tiếng Malta
+Luxembourgish	Tiếng Luxembourg
+West Frisian	Tiếng Tây Frisia
+Faroese	Tiếng Faroe
+Armenian	Tiếng Armenia
+Georgian	Tiếng Gruzia
+Azerbaijani	Tiếng Azerbaijan
+Yiddish	Tiếng Yiddish
+Latin	Tiếng Latinh
+Esperanto	Tiếng Esperanto
+Translation stopped	Đã dừng dịch
+ Showing the original text.	 Đang hiển thị văn bản gốc.
+The account for this key is out of credit. Showing the original text.	Tài khoản của khóa này đã hết tín dụng. Đang hiển thị văn bản gốc.
+Language help	Trợ giúp ngôn ngữ
+Needs an API key	Cần khóa API
+Needs Wi-Fi	Cần Wi-Fi
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Hãy thêm khóa API trước, trong ink/anthropic-key.txt hoặc ink/openai-key.txt.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Tính năng này cần Wi-Fi. Hãy bật Wi-Fi trong Cài đặt rồi thử lại.
+Up to page %d, with no spoilers	Đến trang %d, không tiết lộ nội dung
+Catch me up	Tóm tắt đến đây
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Nội dung gồm toàn bộ %d trang bạn đã đọc, khoảng %ld.000 token, và không có gì sau trang này.
+Highlights digest	Tổng hợp đánh dấu
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Hãy lưu ít nhất 3 đánh dấu hoặc ghi chú trước. Nhấn giữ một từ khi đọc để thêm.
+Your latest highlight is too long to send.	Đánh dấu mới nhất của bạn quá dài để gửi.
+From %d highlight	Từ %d đánh dấu
+From %d highlights	Từ %d đánh dấu
+Fix my library	Sửa thư viện
+There are no books to check.	Không có sách nào để kiểm tra.
+Checking titles and authors. No book text is sent.	Đang kiểm tra tên sách và tác giả. Không gửi nội dung sách.
+Was: %s  ·  %s	Trước: %s  ·  %s
+Your titles and authors all look right.	Tên sách và tác giả đều có vẻ đúng.
+Couldn't reach the server. Is Wi-Fi on?	Không kết nối được máy chủ. Wi-Fi đã bật chưa?
+The account for this key is out of credit.	Tài khoản của khóa này đã hết tín dụng.
+The service is busy. Please try again.	Dịch vụ đang bận. Vui lòng thử lại.
+The model declined to answer this one.	Mô hình đã từ chối trả lời câu này.
+That didn't work. Please try again.	Không thành công. Vui lòng thử lại.
+No server set	Chưa đặt máy chủ
+Checking server	Đang kiểm tra máy chủ
+Wrong username or password	Sai tên người dùng hoặc mật khẩu
+Couldn't reach the server	Không kết nối được máy chủ
+That address isn't an OPDS catalogue	Địa chỉ này không phải danh mục OPDS
+Storage is nearly full, sync stopped	Bộ nhớ gần đầy, đã dừng đồng bộ
+Downloading %d of %d: %.200s	Đang tải %d/%d: %.200s
+%d of %d downloads failed, will retry	%d/%d lượt tải thất bại, sẽ thử lại
+Up to date, %d book on server	Đã cập nhật, máy chủ có %d cuốn sách
+Up to date, %d books on server	Đã cập nhật, máy chủ có %d cuốn sách
+Regular	Thường
+Medium	Vừa
+Dark	Đậm
+Standard	Tiêu chuẩn
+Swapped	Đảo hai bên
+Always forward	Luôn sang trang
+Search	Tìm kiếm
+%s for “%s”	%s cho “%s”
+Back to reading	Quay lại đọc
+Nothing found in this book.	Không tìm thấy gì trong sách này.
+%d%%, charging %d mA	%d%%, đang sạc %d mA
+%d%%, full %d mA	%d%%, đầy, %d mA
+%d%%, using %d mA	%d%%, đang dùng %d mA
+%d%%, %d of %d mAh	%d%%, %d/%d mAh
+Unknown	Không rõ
+Battery %d°  ·  CPU %d°	Pin %d°  ·  CPU %d°
+Never	Không bao giờ
+Every page	Mỗi trang
+Every %d pages	Mỗi %d trang
+Battery	Pin
+Voltage	Điện áp
+Battery health	Tình trạng pin
+Temperature	Nhiệt độ
+Full refresh	Làm mới toàn màn hình
+Wake history	Lịch sử đánh thức
+Calibrate touch	Hiệu chỉnh cảm ứng
+Sleep	Ngủ
+Device	Thiết bị
+Live readings from the hardware	Số đo trực tiếp từ phần cứng
+Back to Settings	Quay lại Cài đặt
+%s  ·  %ld pages	%s  ·  %ld trang
+Today	Hôm nay
+Last 7 days	7 ngày qua
+All time	Từ trước đến nay
+Days reading	Số ngày đọc
+Books finished	Sách đã đọc xong
+Books in progress	Sách đang đọc
+Clear reading stats	Xóa thống kê đọc
+Reading stats	Thống kê đọc
+Counted as you turn pages	Được tính khi bạn lật trang
+Cover	Bao da
+Power or clock	Nút nguồn hoặc hẹn giờ
+Other	Khác
+When it woke, how long it slept, what woke it	Khi nào thức dậy, ngủ bao lâu, do đâu thức dậy
+Nothing recorded yet	Chưa ghi nhận gì
+Back to Device	Quay lại Thiết bị
+No key	Chưa có khóa
+Low	Thấp
+High	Cao
+Auto: %s	Tự động: %s
+Reading with %s	Đang dùng %s
+Add a key to translate and explain	Thêm khóa để dịch và giải thích
+Claude model	Mô hình Claude
+OpenAI model	Mô hình OpenAI
+Use	Sử dụng
+Claude key	Khóa Claude
+Set	Đã đặt
+Not set	Chưa đặt
+OpenAI key	Khóa OpenAI
+Titles and authors	Tên sách và tác giả
+AI	AI
+Effort	Mức suy nghĩ
+Recommended, selected	Khuyên dùng, đã chọn
+Selected	Đã chọn
+The first is the cheapest, and all most books need.	Mô hình đầu tiên rẻ nhất và đủ cho hầu hết sách.
+Back to AI	Quay lại AI
+%d of %d	%d / %d
+General	Chung
+Wi-Fi	Wi-Fi
+Book sync	Đồng bộ sách
+Syncing	Đang đồng bộ
+On	Bật
+Light	Đèn
+Text size	Cỡ chữ
+USB storage	Bộ nhớ USB
+Notes and highlights	Ghi chú và đánh dấu
+Restart or power off	Khởi động lại hoặc tắt máy
+Unavailable	Không khả dụng
+Incomplete	Chưa đầy đủ
+Cache	Bộ nhớ đệm
+Some files could not be removed.	Không xóa được một số tệp.
+Collections	Bộ sưu tập
+Books in each collection	Sách trong từng bộ sưu tập
+Library options	Tùy chọn thư viện
+Hold a book to organise it	Nhấn giữ một cuốn sách để sắp xếp
+View	Chế độ xem
+List	Danh sách
+Covers	Bìa sách
+Clear filters	Xóa bộ lọc
+Back to library	Quay lại thư viện
+Open	Mở
+Favourite	Yêu thích
+Yes	Có
+No	Không
+Status	Trạng thái
+Show collection	Xem bộ sưu tập
+None	Không có
+Publisher	Nhà xuất bản
+Series	Bộ sách
+Language	Ngôn ngữ
+Synopsis	Tóm tắt
+Delete book	Xóa sách
+Translation paused: no Wi-Fi	Đã tạm dừng dịch: không có Wi-Fi
+Translation: can't reach the server	Dịch: không kết nối được máy chủ
+Translation failed, will try again	Dịch thất bại, sẽ thử lại
+Translating…	Đang dịch…
+Original	Bản gốc
+%.1f GB free   ·   %d books   ·   ink %s	Trống %.1f GB   ·   %d cuốn sách   ·   ink %s
+Settings	Cài đặt
+Bookmark	Dấu trang
+Tap a book, and the number is how many you've kept	Chạm vào một cuốn sách. Con số cho biết bạn đã lưu bao nhiêu mục.
+Nothing yet. Hold a word while reading to highlight it or add a note.	Chưa có gì. Nhấn giữ một từ khi đọc để đánh dấu hoặc thêm ghi chú.
+%d minutes	%d phút
+Time zone	Múi giờ
+UTC	UTC
+Sleep after	Ngủ sau
+Page turns	Lật trang
+Night mode	Chế độ ban đêm
+Colourful mode	Chế độ nhiều màu
+Delete a book	Xóa một cuốn sách
+Resume on startup	Đọc tiếp khi khởi động
+Factory reset	Khôi phục cài đặt gốc
+About	Giới thiệu
+Back to General  ·  page %d of %d	Quay lại Chung  ·  trang %d/%d
+Clocks follow daylight saving. Swipe for more.	Đồng hồ tự theo giờ mùa hè. Vuốt để xem thêm.
+Back to About  ·  page %d of %d	Quay lại Giới thiệu  ·  trang %d/%d
+Back to About	Quay lại Giới thiệu
+Licences	Giấy phép
+ink, and the open-source work it is built on	ink và các dự án mã nguồn mở làm nền tảng cho nó
+Page %d of %d	Trang %d/%d
+%.1f GB free of %.1f	Trống %.1f GB / %.1f
+Version	Phiên bản
+Storage	Bộ nhớ
+Books	Sách
+ink is GPL-3.0-or-later	ink theo giấy phép GPL-3.0-or-later
+Clear cache	Xóa bộ nhớ đệm
+Back to General	Quay lại Chung
+Back to AI  ·  page %d of %d	Quay lại AI  ·  trang %d/%d
+Translate pages into this. Swipe for more.	Dịch các trang sang ngôn ngữ này. Vuốt để xem thêm.
+Swipe for more.	Vuốt để xem thêm.
+Server	Máy chủ
+Username	Tên người dùng
+Password	Mật khẩu
+Sync now	Đồng bộ ngay
+Waiting for Wi-Fi	Đang chờ Wi-Fi
+Add your OPDS catalogue address	Thêm địa chỉ danh mục OPDS của bạn
+Checks every hour on Wi-Fi. New books appear in your library.	Kiểm tra mỗi giờ khi có Wi-Fi. Sách mới sẽ xuất hiện trong thư viện.
+Wi-Fi is off.	Wi-Fi đang tắt.
+No networks found.	Không tìm thấy mạng nào.
+Library	Thư viện
+Password for	Mật khẩu cho
+Catalogue address	Địa chỉ danh mục
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Giờ bạn có thể chép sách vào. Hãy đẩy Kobo ra trên máy tính, rồi chạm Xong hoặc rút cáp.
+Menu	Menu
+Size %d of %d	Cỡ %d/%d
+Remove	Xóa
+Edit note	Sửa ghi chú
+Add note	Thêm ghi chú
+*Learn	*Học
+Select paragraph	Chọn đoạn văn
+%lld min left in book	Còn %lld phút hết sách
+%lld min left in chapter	Còn %lld phút hết chương
+Not now	Để sau
+*Send	*Gửi
+Translate pages	Dịch trang
+Factory reset?	Khôi phục cài đặt gốc?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Thao tác này xóa toàn bộ sách, ghi chú và cài đặt, rồi cài lại hệ thống từ phân vùng khôi phục.
+Cancel	Hủy
+Continue	Tiếp tục
+Erase everything?	Xóa tất cả?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	Không thể hoàn tác. Hãy sao chép trước những gì bạn muốn giữ. Quá trình mất vài phút, sau đó Kobo sẽ tắt.
+Erase	Xóa
+Clear cache?	Xóa bộ nhớ đệm?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Xóa các trang đã giải nén, ảnh bìa, bản tóm tắt và bản dịch. Dịch lại sẽ tốn tiền. Sách, ghi chú và vị trí đọc vẫn được giữ.
+Clear	Xóa
+Delete this book?	Xóa cuốn sách này?
+Delete	Xóa
+Welcome back	Chào mừng trở lại
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Đã vài ngày rồi. Bạn có muốn xem tóm tắt nhanh câu chuyện đến giờ, không tiết lộ nội dung?
+*Catch me up	*Tóm tắt đến đây
+Remove OpenAI key?	Xóa khóa OpenAI?
+Remove Claude key?	Xóa khóa Claude?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink sẽ quên khóa này. Khóa vẫn có hiệu lực trong tài khoản của bạn cho đến khi bạn thu hồi ở đó.
+Clear reading stats?	Xóa thống kê đọc?
+This deletes your reading time and pages for every day. Your books and places are kept.	Thao tác này xóa thời gian đọc và số trang của mọi ngày. Sách và vị trí đọc vẫn được giữ.
+Restart or power off?	Khởi động lại hay tắt máy?
+Your place in the book is saved. Tap outside this box to cancel.	Vị trí đọc đã được lưu. Chạm bên ngoài hộp này để hủy.
+Restart	Khởi động lại
+Power off	Tắt máy
+Connect to computer?	Kết nối với máy tính?
+Your books can't be read here while the Kobo is connected.	Không thể đọc sách trên máy khi Kobo đang kết nối.
+Connect	Kết nối
+OK	OK
+Forget	Quên
+Disconnect	Ngắt kết nối
+Powering off	Đang tắt máy
+Restarting	Đang khởi động lại
+Couldn't restart yet	Chưa thể khởi động lại
+Something is still writing to storage. Wait a moment and try again.	Vẫn đang ghi vào bộ nhớ. Hãy đợi một lát rồi thử lại.
+Shutdown cancelled	Đã hủy tắt máy
+The system is still writing. Please try again.	Hệ thống vẫn đang ghi. Vui lòng thử lại.
+Updating library	Đang cập nhật thư viện
+API key saved	Đã lưu khóa API
+It's now stored in the Kobo's system, and the file is gone from storage.	Khóa giờ được lưu trong hệ thống của Kobo, và tệp đã được xóa khỏi bộ nhớ.
+API keys	Khóa API
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	Kết nối qua USB và đặt mỗi khóa trên một dòng trong ink/anthropic-key.txt hoặc ink/openai-key.txt. ink sẽ lưu khóa và xóa tệp.
+Connecting	Đang kết nối
+Couldn't connect	Không kết nối được
+Check the password and try again.	Hãy kiểm tra mật khẩu rồi thử lại.
+The network didn't respond.	Mạng không phản hồi.
+For example https://books.example.com/opds	Ví dụ: https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	Nhấn giữ một cuốn sách trong thư viện, rồi chọn Xóa sách.
+No server yet	Chưa có máy chủ
+Add your OPDS catalogue address first.	Hãy thêm địa chỉ danh mục OPDS trước.
+Choose a shorter name.	Hãy chọn tên ngắn hơn.
+The first %d matches	%d kết quả đầu tiên
+%d match	%d kết quả
+%d matches	%d kết quả
+The address starts with http:// or https://	Địa chỉ phải bắt đầu bằng http:// hoặc https://
+Not encrypted	Không mã hóa
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Địa chỉ này dùng http, nên bất kỳ ai trong mạng của bạn đều có thể đọc tên người dùng và mật khẩu. Hãy dùng https nếu máy chủ hỗ trợ.
+A Wi-Fi password has 8 to 63 characters.	Mật khẩu Wi-Fi có từ 8 đến 63 ký tự.
+Turning Wi-Fi off	Đang tắt Wi-Fi
+Turning Wi-Fi on	Đang bật Wi-Fi
+Deleting	Đang xóa
+Couldn't delete this book	Không xóa được sách này
+The file could not be removed.	Không xóa được tệp.
+Checking recovery	Đang kiểm tra phân vùng khôi phục
+Can't reset	Không thể khôi phục
+The recovery partition doesn't look complete, so nothing was erased.	Phân vùng khôi phục có vẻ chưa đầy đủ, nên chưa có gì bị xóa.
+Forgetting	Đang xóa mạng
+Disconnecting	Đang ngắt kết nối
+Saved to ink/notes, as plain text.	Đã lưu vào ink/notes dưới dạng văn bản thuần.
+Learn	Học
+Ignores capitals and accents	Không phân biệt chữ hoa và dấu
+Out of memory.	Hết bộ nhớ.
+Leave blank to remove.	Để trống để xóa.
+Remove %.200s from this Kobo? Your notes are kept.	Xóa %.200s khỏi Kobo này? Ghi chú của bạn vẫn được giữ.
+You're connected to this network.	Bạn đang kết nối với mạng này.
+This network is saved.	Mạng này đã được lưu.
+Low battery	Pin yếu
+Connect power now. ink will shut down in 30 seconds.	Hãy cắm sạc ngay. ink sẽ tắt sau 30 giây.
+Please connect your Kobo to power.	Vui lòng cắm sạc cho Kobo.
+Showing the translation	Đang hiển thị bản dịch
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Chạm vào tên ngôn ngữ ở chân trang để xem bản gốc, rồi nhấn giữ một từ để tra nghĩa, đánh dấu, ghi chú hoặc giải thích.
+Calibrate touch: point %d of 4	Hiệu chỉnh cảm ứng: điểm %d/4
+Tap the centre of the cross.	Chạm vào tâm dấu chữ thập.
+Accurate to within %.0f pixels.	Chính xác trong phạm vi %.0f pixel.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Các lần chạm không khớp nên cảm ứng không thay đổi. Hãy thử lại từ Cài đặt.
+Calibration saved	Đã lưu hiệu chỉnh
+Calibration not saved	Chưa lưu hiệu chỉnh
+Title or author	Tên sách hoặc tác giả
+%d book	%d cuốn sách
+%d books	%d cuốn sách
+View   ·   %d of %d	Chế độ xem   ·   %d / %d
+No books match that search.	Không có sách nào khớp với tìm kiếm.
+Your library is empty	Thư viện của bạn trống
+Connect over USB from Settings and copy books across.	Kết nối USB từ Cài đặt và chép sách vào.
+%d of	%d /
+Text	Văn bản
+Go to	Đi tới
+Font	Phông chữ
+Line spacing	Giãn dòng
+Margins	Lề
+Text weight	Độ đậm chữ
+Justified text	Căn đều hai bên
+Hyphenation	Gạch nối từ
+%d suggested fix	%d gợi ý sửa
+%d suggested fixes	%d gợi ý sửa
+Apply	Áp dụng
+Thinking…	Đang suy nghĩ…
+Back to book	Quay lại sách
+Brightness	Độ sáng
+Natural light	Ánh sáng tự nhiên
+Auto, follows the time of day	Tự động, theo giờ trong ngày
+Warmth %d of 10	Độ ấm %d/10
+Auto	Tự động
+Go to page	Đi tới trang
+Page %d of %d  ·  %d%%	Trang %d/%d  ·  %d%%
+Back to page %d	Quay lại trang %d
+Remove bookmark	Xóa dấu trang
+Bookmark page	Thêm dấu trang
+Previous	Trước
+Contents	Mục lục
+Next	Tiếp
+Bookmarks	Dấu trang
+Fit width	Vừa ngang
+Zoom 2x	Phóng to 2x
+Fit page	Vừa trang
+Right to left	Từ phải
+Left to right	Từ trái
+Notes & bookmarks	Ghi chú & dấu trang
+Notes & bookmarks (%d)	Ghi chú & dấu trang (%d)
+Open Go to and choose Bookmark page to save a place.	Mở Đi tới và chọn Thêm dấu trang để lưu vị trí.
+This book has no chapter list. Use the slider on the Go to sheet.	Sách này không có danh sách chương. Hãy dùng thanh trượt trong Đi tới.
+Saved	Đã lưu
+Scan again	Quét lại
+space	dấu cách
+Done	Xong
+Back to Licences	Quay lại Giấy phép
+A recap with no spoilers	Tóm tắt không tiết lộ nội dung
+*Highlights digest	*Tổng hợp đánh dấu
+Your highlights, summarised	Tóm tắt các đoạn bạn đánh dấu
+Translation	Bản dịch
+Sleeping. Press the power button to wake.	Đang ngủ. Nhấn nút nguồn để đánh thức.
+Sleeping	Đang ngủ
+Press the power button to wake	Nhấn nút nguồn để đánh thức
+Connected to computer	Đã kết nối với máy tính

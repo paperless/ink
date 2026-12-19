@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Turkish: ink's interface
+Recommended	Önerilen
+Lovely, likely overkill	Çok iyi, muhtemelen fazlası
+Superb, likely overkill	Mükemmel, muhtemelen fazlası
+A luxury for most books	Çoğu kitap için lüks
+Recent	Son açılan
+Title	Başlık
+Author	Yazar
+Progress	İlerleme
+All books	Tüm kitaplar
+Unread	Okunmamış
+Reading	Okunuyor
+Finished	Okundu
+Favourites	Favoriler
+History	Geçmiş
+Collection	Koleksiyon
+Automatic	Otomatik
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	Kitaplık sınırına ulaşıldı. %d kitap gösteriliyor.
+Off	Kapalı
+Starting Wi-Fi…	Wi-Fi başlatılıyor…
+Connected to %s  ·  %s	Bağlı: %s  ·  %s
+Connected to %s, getting an address…	Bağlandı: %s, adres alınıyor…
+Not connected	Bağlı değil
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Bu özellik, kitabınızdan bölümleri anahtarınızla seçtiğiniz sağlayıcıya gönderir. Yalnızca kamu malı kitaplarda veya bu şekilde kullanma hakkınız olan belgelerde kullanın.
+Compact	Sıkı
+Normal	Normal
+Relaxed	Ferah
+Narrow	Dar
+Wide	Geniş
+Opening	Açılıyor
+Can't open this book	Bu kitap açılamıyor
+The file is damaged, protected or unsupported.	Dosya bozuk, korumalı veya desteklenmiyor.
+%ldh %ldm	%ld sa %ld dk
+%ld min	%ld dk
+%s today	Bugün %s
+Looking for networks	Ağlar aranıyor
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	Anahtarınız kabul edilmedi. Değiştirmek için USB üzerinden ink/%s dosyasına yenisini koyun.%s
+Note	Not
+Highlight	Vurgu
+Selection	Seçim
+English	İngilizce
+Portuguese	Portekizce
+Spanish	İspanyolca
+French	Fransızca
+German	Almanca
+Italian	İtalyanca
+Dutch	Felemenkçe
+Swedish	İsveççe
+Danish	Danca
+Norwegian	Norveççe
+Finnish	Fince
+Russian	Rusça
+Ukrainian	Ukraynaca
+Polish	Lehçe
+Czech	Çekçe
+Romanian	Rumence
+Turkish	Türkçe
+Vietnamese	Vietnamca
+Greek	Yunanca
+Hebrew	İbranice
+Arabic	Arapça
+Persian	Farsça
+Urdu	Urduca
+Chinese (Simplified)	Çince (Basitleştirilmiş)
+Chinese (Traditional)	Çince (Geleneksel)
+Japanese	Japonca
+Korean	Korece
+Hindi	Hintçe
+Bengali	Bengalce
+Marathi	Marathi
+Telugu	Telugu
+Tamil	Tamilce
+Gujarati	Guceratça
+Kannada	Kannada
+Malayalam	Malayalam
+Punjabi	Pencapça
+Odia	Odia
+Bulgarian	Bulgarca
+Serbian (Cyrillic)	Sırpça (Kiril)
+Serbian (Latin)	Sırpça (Latin)
+Croatian	Hırvatça
+Bosnian	Boşnakça
+Slovenian	Slovence
+Slovak	Slovakça
+Macedonian	Makedonca
+Belarusian	Belarusça
+Hungarian	Macarca
+Lithuanian	Litvanca
+Latvian	Letonca
+Estonian	Estonca
+Albanian	Arnavutça
+Icelandic	İzlandaca
+Irish	İrlandaca
+Welsh	Galce
+Scottish Gaelic	İskoç Galcesi
+Breton	Bretonca
+Catalan	Katalanca
+Basque	Baskça
+Galician	Galiçyaca
+Occitan	Oksitanca
+Maltese	Maltaca
+Luxembourgish	Lüksemburgca
+West Frisian	Batı Frizcesi
+Faroese	Faroece
+Armenian	Ermenice
+Georgian	Gürcüce
+Azerbaijani	Azerice
+Yiddish	Yidiş
+Latin	Latince
+Esperanto	Esperanto
+Translation stopped	Çeviri durdu
+ Showing the original text.	 Orijinal metin gösteriliyor.
+The account for this key is out of credit. Showing the original text.	Bu anahtarın hesabında kredi kalmadı. Orijinal metin gösteriliyor.
+Language help	Dil yardımı
+Needs an API key	API anahtarı gerekli
+Needs Wi-Fi	Wi-Fi gerekli
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Önce ink/anthropic-key.txt veya ink/openai-key.txt dosyasına bir API anahtarı ekleyin.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Bunun için Wi-Fi gerekli. Ayarlar'dan açıp tekrar deneyin.
+Up to page %d, with no spoilers	%d. sayfaya kadar, spoiler vermeden
+Catch me up	Hikâyeyi özetle
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Okuduğunuz %d sayfanın tamamını, yaklaşık %ld.000 token'ı kapsar; bu sayfadan sonrasını kapsamaz.
+Highlights digest	Vurgu özeti
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Önce en az 3 vurgu veya not kaydedin. Eklemek için okurken bir kelimeye basılı tutun.
+Your latest highlight is too long to send.	Son vurgunuz gönderilemeyecek kadar uzun.
+From %d highlight	%d vurgudan
+From %d highlights	%d vurgudan
+Fix my library	Kitaplığımı düzelt
+There are no books to check.	Kontrol edilecek kitap yok.
+Checking titles and authors. No book text is sent.	Başlıklar ve yazarlar kontrol ediliyor. Kitap metni gönderilmez.
+Was: %s  ·  %s	Önceki: %s  ·  %s
+Your titles and authors all look right.	Tüm başlıklar ve yazarlar doğru görünüyor.
+Couldn't reach the server. Is Wi-Fi on?	Sunucuya ulaşılamadı. Wi-Fi açık mı?
+The account for this key is out of credit.	Bu anahtarın hesabında kredi kalmadı.
+The service is busy. Please try again.	Hizmet şu an yoğun. Lütfen tekrar deneyin.
+The model declined to answer this one.	Model bunu yanıtlamayı reddetti.
+That didn't work. Please try again.	Bir sorun oluştu. Lütfen tekrar deneyin.
+No server set	Sunucu ayarlanmadı
+Checking server	Sunucu kontrol ediliyor
+Wrong username or password	Kullanıcı adı veya şifre yanlış
+Couldn't reach the server	Sunucuya ulaşılamadı
+That address isn't an OPDS catalogue	Bu adres bir OPDS kataloğu değil
+Storage is nearly full, sync stopped	Depolama neredeyse dolu, eşitleme durdu
+Downloading %d of %d: %.200s	İndiriliyor %d / %d: %.200s
+%d of %d downloads failed, will retry	%d / %d indirme başarısız, yeniden denenecek
+Up to date, %d book on server	Güncel, sunucuda %d kitap
+Up to date, %d books on server	Güncel, sunucuda %d kitap
+Regular	Normal
+Medium	Orta
+Dark	Koyu
+Standard	Standart
+Swapped	Ters
+Always forward	Hep ileri
+Search	Ara
+%s for “%s”	%s: “%s”
+Back to reading	Okumaya dön
+Nothing found in this book.	Bu kitapta bir şey bulunamadı.
+%d%%, charging %d mA	%d%%, şarj oluyor, %d mA
+%d%%, full %d mA	%d%%, dolu, %d mA
+%d%%, using %d mA	%d%%, tüketim %d mA
+%d%%, %d of %d mAh	%d%%, %d / %d mAh
+Unknown	Bilinmiyor
+Battery %d°  ·  CPU %d°	Pil %d°  ·  CPU %d°
+Never	Hiçbir zaman
+Every page	Her sayfada
+Every %d pages	Her %d sayfada
+Battery	Pil
+Voltage	Gerilim
+Battery health	Pil sağlığı
+Temperature	Sıcaklık
+Full refresh	Tam yenileme
+Wake history	Uyanma geçmişi
+Calibrate touch	Dokunmayı kalibre et
+Sleep	Uyku
+Device	Cihaz
+Live readings from the hardware	Donanımdan anlık değerler
+Back to Settings	Ayarlar'a dön
+%s  ·  %ld pages	%s  ·  %ld sayfa
+Today	Bugün
+Last 7 days	Son 7 gün
+All time	Tüm zamanlar
+Days reading	Okuma günleri
+Books finished	Biten kitaplar
+Books in progress	Devam eden kitaplar
+Clear reading stats	İstatistikleri temizle
+Reading stats	Okuma istatistikleri
+Counted as you turn pages	Sayfa çevirdikçe sayılır
+Cover	Kılıf
+Power or clock	Düğme veya zamanlayıcı
+Other	Diğer
+When it woke, how long it slept, what woke it	Ne zaman uyandığı, ne kadar uyuduğu, neyin uyandırdığı
+Nothing recorded yet	Henüz kayıt yok
+Back to Device	Cihaz'a dön
+No key	Anahtar yok
+Low	Düşük
+High	Yüksek
+Auto: %s	Otomatik: %s
+Reading with %s	Kullanılan: %s
+Add a key to translate and explain	Çeviri ve açıklama için bir anahtar ekleyin
+Claude model	Claude modeli
+OpenAI model	OpenAI modeli
+Use	Kullan
+Claude key	Claude anahtarı
+Set	Ayarlı
+Not set	Ayarlanmadı
+OpenAI key	OpenAI anahtarı
+Titles and authors	Başlıklar ve yazarlar
+AI	Yapay zekâ
+Effort	Düşünme düzeyi
+Recommended, selected	Önerilen, seçili
+Selected	Seçili
+The first is the cheapest, and all most books need.	İlki en ucuzu ve çoğu kitap için yeterli.
+Back to AI	Yapay zekâ'ya dön
+%d of %d	%d / %d
+General	Genel
+Wi-Fi	Wi-Fi
+Book sync	Kitap eşitleme
+Syncing	Eşitleniyor
+On	Açık
+Light	Işık
+Text size	Metin boyutu
+USB storage	USB depolama
+Notes and highlights	Notlar ve vurgular
+Restart or power off	Yeniden başlat veya kapat
+Unavailable	Kullanılamıyor
+Incomplete	Eksik
+Cache	Önbellek
+Some files could not be removed.	Bazı dosyalar silinemedi.
+Collections	Koleksiyonlar
+Books in each collection	Her koleksiyondaki kitaplar
+Library options	Kitaplık seçenekleri
+Hold a book to organise it	Düzenlemek için bir kitaba basılı tutun
+View	Görünüm
+List	Liste
+Covers	Kapaklar
+Clear filters	Filtreleri temizle
+Back to library	Kitaplığa dön
+Open	Aç
+Favourite	Favori
+Yes	Evet
+No	Hayır
+Status	Durum
+Show collection	Koleksiyonu göster
+None	Yok
+Publisher	Yayınevi
+Series	Seri
+Language	Dil
+Synopsis	Özet
+Delete book	Kitabı sil
+Translation paused: no Wi-Fi	Çeviri duraklatıldı: Wi-Fi yok
+Translation: can't reach the server	Çeviri: sunucuya ulaşılamıyor
+Translation failed, will try again	Çeviri başarısız, yeniden denenecek
+Translating…	Çevriliyor…
+Original	Orijinal
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB boş   ·   %d kitap   ·   ink %s
+Settings	Ayarlar
+Bookmark	Yer imi
+Tap a book, and the number is how many you've kept	Bir kitaba dokunun. Sayı, kaç tane kaydettiğinizi gösterir.
+Nothing yet. Hold a word while reading to highlight it or add a note.	Henüz bir şey yok. Vurgulamak veya not eklemek için okurken bir kelimeye basılı tutun.
+%d minutes	%d dakika
+Time zone	Saat dilimi
+UTC	UTC
+Sleep after	Uykuya geçme süresi
+Page turns	Sayfa çevirme
+Night mode	Gece modu
+Colourful mode	Renkli mod
+Delete a book	Kitap silme
+Resume on startup	Açılışta devam et
+Factory reset	Fabrika ayarları
+About	Hakkında
+Back to General  ·  page %d of %d	Genel'e dön  ·  sayfa %d / %d
+Clocks follow daylight saving. Swipe for more.	Saatler yaz saatine uyar. Daha fazlası için kaydırın.
+Back to About  ·  page %d of %d	Hakkında'ya dön  ·  sayfa %d / %d
+Back to About	Hakkında'ya dön
+Licences	Lisanslar
+ink, and the open-source work it is built on	ink ve üzerine kurulduğu açık kaynak çalışmalar
+Page %d of %d	Sayfa %d / %d
+%.1f GB free of %.1f	%.1f GB boş, toplam %.1f
+Version	Sürüm
+Storage	Depolama
+Books	Kitaplar
+ink is GPL-3.0-or-later	ink, GPL-3.0-or-later lisanslıdır
+Clear cache	Önbelleği temizle
+Back to General	Genel'e dön
+Back to AI  ·  page %d of %d	Yapay zekâ'ya dön  ·  sayfa %d / %d
+Translate pages into this. Swipe for more.	Sayfalar bu dile çevrilir. Daha fazlası için kaydırın.
+Swipe for more.	Daha fazlası için kaydırın.
+Server	Sunucu
+Username	Kullanıcı adı
+Password	Şifre
+Sync now	Şimdi eşitle
+Waiting for Wi-Fi	Wi-Fi bekleniyor
+Add your OPDS catalogue address	OPDS katalog adresinizi ekleyin
+Checks every hour on Wi-Fi. New books appear in your library.	Wi-Fi'dayken saatte bir kontrol eder. Yeni kitaplar kitaplığınızda görünür.
+Wi-Fi is off.	Wi-Fi kapalı.
+No networks found.	Ağ bulunamadı.
+Library	Kitaplık
+Password for	Ağ şifresi
+Catalogue address	Katalog adresi
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Artık kitapları kopyalayabilirsiniz. Kobo'yu bilgisayarınızda çıkarın, ardından Bitti'ye dokunun veya kabloyu çıkarın.
+Menu	Menü
+Size %d of %d	Boyut %d / %d
+Remove	Kaldır
+Edit note	Notu düzenle
+Add note	Not ekle
+*Learn	*Öğren
+Select paragraph	Paragrafı seç
+%lld min left in book	Kitapta %lld dk kaldı
+%lld min left in chapter	Bölümde %lld dk kaldı
+Not now	Şimdi değil
+*Send	*Gönder
+Translate pages	Sayfaları çevir
+Factory reset?	Fabrika ayarlarına sıfırlansın mı?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Bu işlem tüm kitaplarınızı, notlarınızı ve ayarlarınızı siler ve sistemi kurtarma bölümünden yeniden yükler.
+Cancel	İptal
+Continue	Devam
+Erase everything?	Her şey silinsin mi?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	Bu işlem geri alınamaz. Saklamak istediklerinizi önce kopyalayın. Birkaç dakika sürer, ardından Kobo kapanır.
+Erase	Sil
+Clear cache?	Önbellek temizlensin mi?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Çıkarılan sayfaları, kapakları, özetleri ve çevirileri siler. Yeniden çeviri ücretlidir. Kitaplar, notlar ve konumlar korunur.
+Clear	Temizle
+Delete this book?	Bu kitap silinsin mi?
+Delete	Sil
+Welcome back	Tekrar hoş geldiniz
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Birkaç gün oldu. Şimdiye kadarki hikâyenin spoiler içermeyen kısa bir özetini ister misiniz?
+*Catch me up	*Hikâyeyi özetle
+Remove OpenAI key?	OpenAI anahtarı kaldırılsın mı?
+Remove Claude key?	Claude anahtarı kaldırılsın mı?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink bu anahtarı unutur. Anahtar, siz hesabınızdan iptal edene kadar geçerli kalır.
+Clear reading stats?	Okuma istatistikleri silinsin mi?
+This deletes your reading time and pages for every day. Your books and places are kept.	Bu işlem, tüm günlerin okuma süresini ve sayfalarını siler. Kitaplarınız ve kaldığınız yerler korunur.
+Restart or power off?	Yeniden başlatılsın mı, kapatılsın mı?
+Your place in the book is saved. Tap outside this box to cancel.	Kitaptaki yeriniz kaydedildi. İptal etmek için bu kutunun dışına dokunun.
+Restart	Yeniden başlat
+Power off	Kapat
+Connect to computer?	Bilgisayara bağlanılsın mı?
+Your books can't be read here while the Kobo is connected.	Kobo bağlıyken kitaplarınız burada okunamaz.
+Connect	Bağlan
+OK	Tamam
+Forget	Unut
+Disconnect	Bağlantıyı kes
+Powering off	Kapanıyor
+Restarting	Yeniden başlatılıyor
+Couldn't restart yet	Henüz yeniden başlatılamadı
+Something is still writing to storage. Wait a moment and try again.	Depolamaya hâlâ yazılıyor. Biraz bekleyip tekrar deneyin.
+Shutdown cancelled	Kapatma iptal edildi
+The system is still writing. Please try again.	Sistem hâlâ yazıyor. Lütfen tekrar deneyin.
+Updating library	Kitaplık güncelleniyor
+API key saved	API anahtarı kaydedildi
+It's now stored in the Kobo's system, and the file is gone from storage.	Anahtar artık Kobo'nun sisteminde saklanıyor ve dosya depolamadan silindi.
+API keys	API anahtarları
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	USB ile bağlanın ve her anahtarı tek satır olarak ink/anthropic-key.txt veya ink/openai-key.txt dosyasına koyun. ink anahtarı saklar ve dosyayı siler.
+Connecting	Bağlanılıyor
+Couldn't connect	Bağlanılamadı
+Check the password and try again.	Şifreyi kontrol edip tekrar deneyin.
+The network didn't respond.	Ağ yanıt vermedi.
+For example https://books.example.com/opds	Örneğin https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	Kitaplıkta bir kitaba basılı tutun, ardından Kitabı sil'i seçin.
+No server yet	Henüz sunucu yok
+Add your OPDS catalogue address first.	Önce OPDS katalog adresinizi ekleyin.
+Choose a shorter name.	Daha kısa bir ad seçin.
+The first %d matches	İlk %d eşleşme
+%d match	%d eşleşme
+%d matches	%d eşleşme
+The address starts with http:// or https://	Adres http:// veya https:// ile başlamalı
+Not encrypted	Şifrelenmemiş
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Bu adres http kullanıyor, bu yüzden ağınızdaki herkes kullanıcı adınızı ve şifrenizi okuyabilir. Sunucunuz destekliyorsa https kullanın.
+A Wi-Fi password has 8 to 63 characters.	Wi-Fi şifresi 8 ile 63 karakter arasındadır.
+Turning Wi-Fi off	Wi-Fi kapatılıyor
+Turning Wi-Fi on	Wi-Fi açılıyor
+Deleting	Siliniyor
+Couldn't delete this book	Bu kitap silinemedi
+The file could not be removed.	Dosya silinemedi.
+Checking recovery	Kurtarma bölümü kontrol ediliyor
+Can't reset	Sıfırlanamıyor
+The recovery partition doesn't look complete, so nothing was erased.	Kurtarma bölümü eksik görünüyor, bu yüzden hiçbir şey silinmedi.
+Forgetting	Unutuluyor
+Disconnecting	Bağlantı kesiliyor
+Saved to ink/notes, as plain text.	Düz metin olarak ink/notes klasörüne kaydedildi.
+Learn	Öğren
+Ignores capitals and accents	Büyük harfleri ve aksanları yok sayar
+Out of memory.	Bellek yetersiz.
+Leave blank to remove.	Kaldırmak için boş bırakın.
+Remove %.200s from this Kobo? Your notes are kept.	%.200s bu Kobo'dan kaldırılsın mı? Notlarınız korunur.
+You're connected to this network.	Bu ağa bağlısınız.
+This network is saved.	Bu ağ kayıtlı.
+Low battery	Pil zayıf
+Connect power now. ink will shut down in 30 seconds.	Hemen şarja takın. ink 30 saniye içinde kapanacak.
+Please connect your Kobo to power.	Lütfen Kobo'nuzu şarja takın.
+Showing the translation	Çeviri gösteriliyor
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Orijinal için alttaki dile dokunun; ardından tanımlamak, vurgulamak, not almak veya açıklamak için bir kelimeye basılı tutun.
+Calibrate touch: point %d of 4	Dokunmayı kalibre et: nokta %d / 4
+Tap the centre of the cross.	Artı işaretinin ortasına dokunun.
+Accurate to within %.0f pixels.	%.0f piksel hassasiyetle doğru.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Dokunuşlar örtüşmedi, dokunma ayarı değişmedi. Ayarlar'dan tekrar deneyin.
+Calibration saved	Kalibrasyon kaydedildi
+Calibration not saved	Kalibrasyon kaydedilmedi
+Title or author	Başlık veya yazar
+%d book	%d kitap
+%d books	%d kitap
+View   ·   %d of %d	Görünüm   ·   %d / %d
+No books match that search.	Bu aramayla eşleşen kitap yok.
+Your library is empty	Kitaplığınız boş
+Connect over USB from Settings and copy books across.	Ayarlar'dan USB ile bağlanın ve kitapları kopyalayın.
+%d of	%d /
+Text	Metin
+Go to	Git
+Font	Yazı tipi
+Line spacing	Satır aralığı
+Margins	Kenar boşlukları
+Text weight	Yazı kalınlığı
+Justified text	İki yana yasla
+Hyphenation	Tireleme
+%d suggested fix	%d önerilen düzeltme
+%d suggested fixes	%d önerilen düzeltme
+Apply	Uygula
+Thinking…	Düşünüyor…
+Back to book	Kitaba dön
+Brightness	Parlaklık
+Natural light	Doğal ışık
+Auto, follows the time of day	Otomatik, günün saatine göre
+Warmth %d of 10	Sıcaklık %d / 10
+Auto	Otomatik
+Go to page	Sayfaya git
+Page %d of %d  ·  %d%%	Sayfa %d / %d  ·  %d%%
+Back to page %d	%d. sayfaya dön
+Remove bookmark	Yer imini kaldır
+Bookmark page	Sayfayı işaretle
+Previous	Önceki
+Contents	İçindekiler
+Next	Sonraki
+Bookmarks	Yer imleri
+Fit width	Tam genişlik
+Zoom 2x	2x büyüt
+Fit page	Tam sayfa
+Right to left	Sağdan sola
+Left to right	Soldan sağa
+Notes & bookmarks	Notlar ve yer imleri
+Notes & bookmarks (%d)	Notlar ve yer imleri (%d)
+Open Go to and choose Bookmark page to save a place.	Bir yeri kaydetmek için Git'i açıp Sayfayı işaretle'yi seçin.
+This book has no chapter list. Use the slider on the Go to sheet.	Bu kitapta bölüm listesi yok. Git panelindeki kaydırıcıyı kullanın.
+Saved	Kayıtlı
+Scan again	Yeniden tara
+space	boşluk
+Done	Bitti
+Back to Licences	Lisanslar'a dön
+A recap with no spoilers	Spoiler içermeyen özet
+*Highlights digest	*Vurgu özeti
+Your highlights, summarised	Vurgularınızın özeti
+Translation	Çeviri
+Sleeping. Press the power button to wake.	Uykuda. Uyandırmak için güç düğmesine basın.
+Sleeping	Uykuda
+Press the power button to wake	Uyandırmak için güç düğmesine basın
+Connected to computer	Bilgisayara bağlı

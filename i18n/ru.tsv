@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Russian: ink's interface
+Recommended	Рекомендуется
+Lovely, likely overkill	Отлично, но, скорее всего, избыточно
+Superb, likely overkill	Превосходно, но, скорее всего, избыточно
+A luxury for most books	Роскошь для большинства книг
+Recent	Недавние
+Title	Название
+Author	Автор
+Progress	Прогресс
+All books	Все книги
+Unread	Не прочитано
+Reading	Читаю
+Finished	Прочитано
+Favourites	Избранное
+History	История
+Collection	Коллекция
+Automatic	Автоматически
+%s   ·   %d of %d	%s   ·   %d из %d
+Library limit reached. Showing %d books.	Достигнут предел библиотеки. Показано книг: %d.
+Off	Выкл.
+Starting Wi-Fi…	Запуск Wi-Fi…
+Connected to %s  ·  %s	Подключено к %s  ·  %s
+Connected to %s, getting an address…	Подключено к %s, получение адреса…
+Not connected	Не подключено
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Фрагменты книги будут отправлены выбранному вами сервису с вашим ключом. Используйте это только для общедоступных книг или документов, которые вы вправе так использовать.
+Compact	Компактный
+Normal	Обычный
+Relaxed	Свободный
+Narrow	Маленький
+Wide	Большой
+Opening	Открытие
+Can't open this book	Не удаётся открыть книгу
+The file is damaged, protected or unsupported.	Файл повреждён, защищён или не поддерживается.
+%ldh %ldm	%ld ч %ld мин
+%ld min	%ld мин
+%s today	%s сегодня
+Looking for networks	Поиск сетей
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	Ключ не принят. Чтобы заменить его, положите новый в ink/%s через USB.%s
+Note	Заметка
+Highlight	Выделение
+Selection	Фрагмент
+English	Английский
+Portuguese	Португальский
+Spanish	Испанский
+French	Французский
+German	Немецкий
+Italian	Итальянский
+Dutch	Нидерландский
+Swedish	Шведский
+Danish	Датский
+Norwegian	Норвежский
+Finnish	Финский
+Russian	Русский
+Ukrainian	Украинский
+Polish	Польский
+Czech	Чешский
+Romanian	Румынский
+Turkish	Турецкий
+Vietnamese	Вьетнамский
+Greek	Греческий
+Hebrew	Иврит
+Arabic	Арабский
+Persian	Персидский
+Urdu	Урду
+Chinese (Simplified)	Китайский (упрощённый)
+Chinese (Traditional)	Китайский (традиционный)
+Japanese	Японский
+Korean	Корейский
+Hindi	Хинди
+Bengali	Бенгальский
+Marathi	Маратхи
+Telugu	Телугу
+Tamil	Тамильский
+Gujarati	Гуджарати
+Kannada	Каннада
+Malayalam	Малаялам
+Punjabi	Панджаби
+Odia	Ория
+Bulgarian	Болгарский
+Serbian (Cyrillic)	Сербский (кириллица)
+Serbian (Latin)	Сербский (латиница)
+Croatian	Хорватский
+Bosnian	Боснийский
+Slovenian	Словенский
+Slovak	Словацкий
+Macedonian	Македонский
+Belarusian	Белорусский
+Hungarian	Венгерский
+Lithuanian	Литовский
+Latvian	Латышский
+Estonian	Эстонский
+Albanian	Албанский
+Icelandic	Исландский
+Irish	Ирландский
+Welsh	Валлийский
+Scottish Gaelic	Шотландский гэльский
+Breton	Бретонский
+Catalan	Каталанский
+Basque	Баскский
+Galician	Галисийский
+Occitan	Окситанский
+Maltese	Мальтийский
+Luxembourgish	Люксембургский
+West Frisian	Западнофризский
+Faroese	Фарерский
+Armenian	Армянский
+Georgian	Грузинский
+Azerbaijani	Азербайджанский
+Yiddish	Идиш
+Latin	Латынь
+Esperanto	Эсперанто
+Translation stopped	Перевод остановлен
+ Showing the original text.	 Показан исходный текст.
+The account for this key is out of credit. Showing the original text.	На счёте этого ключа закончились средства. Показан исходный текст.
+Language help	Помощь с языком
+Needs an API key	Нужен ключ API
+Needs Wi-Fi	Нужен Wi-Fi
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Сначала добавьте ключ API в ink/anthropic-key.txt или ink/openai-key.txt.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Нужен Wi-Fi. Включите его в разделе «Настройки» и попробуйте снова.
+Up to page %d, with no spoilers	До стр. %d, без спойлеров
+Catch me up	Напомнить сюжет
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Охватывает все прочитанные страницы (%d), около %ld тыс. токенов, и ничего дальше этой страницы.
+Highlights digest	Сводка выделений
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Сначала сохраните хотя бы 3 выделения или заметки. Чтобы добавить, удерживайте слово при чтении.
+Your latest highlight is too long to send.	Последнее выделение слишком длинное для отправки.
+From %d highlight	Из %d выделения
+From %d highlights	Выделений: %d
+Fix my library	Исправить библиотеку
+There are no books to check.	Нет книг для проверки.
+Checking titles and authors. No book text is sent.	Проверка названий и авторов. Текст книг не отправляется.
+Was: %s  ·  %s	Было: %s  ·  %s
+Your titles and authors all look right.	Все названия и авторы выглядят верно.
+Couldn't reach the server. Is Wi-Fi on?	Не удалось связаться с сервером. Wi-Fi включён?
+The account for this key is out of credit.	На счёте этого ключа закончились средства.
+The service is busy. Please try again.	Сервис перегружен. Попробуйте ещё раз.
+The model declined to answer this one.	Модель отказалась отвечать на этот запрос.
+That didn't work. Please try again.	Не получилось. Попробуйте ещё раз.
+No server set	Сервер не задан
+Checking server	Проверка сервера
+Wrong username or password	Неверное имя пользователя или пароль
+Couldn't reach the server	Не удалось связаться с сервером
+That address isn't an OPDS catalogue	По этому адресу нет каталога OPDS
+Storage is nearly full, sync stopped	Память почти заполнена, синхронизация остановлена
+Downloading %d of %d: %.200s	Загрузка %d из %d: %.200s
+%d of %d downloads failed, will retry	Не загружено %d из %d, будет повтор
+Up to date, %d book on server	Всё актуально, на сервере %d книга
+Up to date, %d books on server	Всё актуально, книг на сервере: %d
+Regular	Обычная
+Medium	Средняя
+Dark	Высокая
+Standard	Стандартно
+Swapped	Наоборот
+Always forward	Всегда вперёд
+Search	Поиск
+%s for “%s”	%s по запросу «%s»
+Back to reading	Назад к чтению
+Nothing found in this book.	В этой книге ничего не найдено.
+%d%%, charging %d mA	%d%%, зарядка %d mA
+%d%%, full %d mA	%d%%, заряжена, %d mA
+%d%%, using %d mA	%d%%, расход %d mA
+%d%%, %d of %d mAh	%d%%, %d из %d mAh
+Unknown	Неизвестно
+Battery %d°  ·  CPU %d°	Батарея %d°  ·  CPU %d°
+Never	Никогда
+Every page	Каждая страница
+Every %d pages	Каждые %d стр.
+Battery	Батарея
+Voltage	Напряжение
+Battery health	Состояние батареи
+Temperature	Температура
+Full refresh	Полное обновление
+Wake history	История пробуждений
+Calibrate touch	Калибровка сенсора
+Sleep	Спящий режим
+Device	Устройство
+Live readings from the hardware	Текущие показания оборудования
+Back to Settings	Назад к настройкам
+%s  ·  %ld pages	%s  ·  %ld стр.
+Today	Сегодня
+Last 7 days	За 7 дней
+All time	За всё время
+Days reading	Дней чтения
+Books finished	Прочитано книг
+Books in progress	Начато книг
+Clear reading stats	Сбросить статистику
+Reading stats	Статистика чтения
+Counted as you turn pages	Считается при перелистывании
+Cover	Чехол
+Power or clock	Кнопка или таймер
+Other	Другое
+When it woke, how long it slept, what woke it	Когда проснулось, сколько спало и что разбудило
+Nothing recorded yet	Пока нет записей
+Back to Device	Назад к устройству
+No key	Нет ключа
+Low	Низкая
+High	Высокая
+Auto: %s	Авто: %s
+Reading with %s	Используется %s
+Add a key to translate and explain	Добавьте ключ для перевода и объяснений
+Claude model	Модель Claude
+OpenAI model	Модель OpenAI
+Use	Использовать
+Claude key	Ключ Claude
+Set	Задан
+Not set	Не задан
+OpenAI key	Ключ OpenAI
+Titles and authors	Названия и авторы
+AI	ИИ
+Effort	Глубина рассуждений
+Recommended, selected	Рекомендуется, выбрана
+Selected	Выбрана
+The first is the cheapest, and all most books need.	Первая — самая дешёвая, и для большинства книг её достаточно.
+Back to AI	Назад к ИИ
+%d of %d	%d из %d
+General	Общие
+Wi-Fi	Wi-Fi
+Book sync	Синхронизация книг
+Syncing	Синхронизация
+On	Вкл.
+Light	Подсветка
+Text size	Размер текста
+USB storage	USB-накопитель
+Notes and highlights	Заметки и выделения
+Restart or power off	Перезапуск или выключение
+Unavailable	Недоступно
+Incomplete	Частично
+Cache	Кэш
+Some files could not be removed.	Не удалось удалить некоторые файлы.
+Collections	Коллекции
+Books in each collection	Книги в каждой коллекции
+Library options	Параметры библиотеки
+Hold a book to organise it	Удерживайте книгу, чтобы упорядочить её
+View	Вид
+List	Список
+Covers	Обложки
+Clear filters	Сбросить фильтры
+Back to library	Назад к библиотеке
+Open	Открыть
+Favourite	В избранном
+Yes	Да
+No	Нет
+Status	Статус
+Show collection	Показать коллекцию
+None	Нет
+Publisher	Издательство
+Series	Серия
+Language	Язык
+Synopsis	Аннотация
+Delete book	Удалить книгу
+Translation paused: no Wi-Fi	Перевод приостановлен: нет Wi-Fi
+Translation: can't reach the server	Перевод: сервер недоступен
+Translation failed, will try again	Ошибка перевода, будет повтор
+Translating…	Перевод…
+Original	Оригинал
+%.1f GB free   ·   %d books   ·   ink %s	Свободно %.1f GB   ·   книг: %d   ·   ink %s
+Settings	Настройки
+Bookmark	Закладка
+Tap a book, and the number is how many you've kept	Выберите книгу. Число — сколько записей сохранено
+Nothing yet. Hold a word while reading to highlight it or add a note.	Пока ничего нет. Удерживайте слово при чтении, чтобы выделить его или добавить заметку.
+%d minutes	%d мин
+Time zone	Часовой пояс
+UTC	UTC
+Sleep after	Спящий режим через
+Page turns	Перелистывание
+Night mode	Ночной режим
+Colourful mode	Цветной режим
+Delete a book	Удалить книгу
+Resume on startup	Возобновлять чтение
+Factory reset	Полный сброс
+About	О программе
+Back to General  ·  page %d of %d	Назад к общим  ·  стр. %d из %d
+Clocks follow daylight saving. Swipe for more.	Часы учитывают летнее время. Листайте, чтобы увидеть больше.
+Back to About  ·  page %d of %d	Назад: О программе  ·  стр. %d из %d
+Back to About	Назад: О программе
+Licences	Лицензии
+ink, and the open-source work it is built on	ink и открытое ПО, на котором он основан
+Page %d of %d	Страница %d из %d
+%.1f GB free of %.1f	Свободно %.1f GB из %.1f
+Version	Версия
+Storage	Память
+Books	Книги
+ink is GPL-3.0-or-later	Лицензия ink: GPL-3.0-or-later
+Clear cache	Очистить кэш
+Back to General	Назад к общим
+Back to AI  ·  page %d of %d	Назад к ИИ  ·  стр. %d из %d
+Translate pages into this. Swipe for more.	Язык перевода страниц. Листайте, чтобы увидеть больше.
+Swipe for more.	Листайте, чтобы увидеть больше.
+Server	Сервер
+Username	Имя пользователя
+Password	Пароль
+Sync now	Синхронизировать
+Waiting for Wi-Fi	Ожидание Wi-Fi
+Add your OPDS catalogue address	Добавьте адрес каталога OPDS
+Checks every hour on Wi-Fi. New books appear in your library.	Проверка каждый час по Wi-Fi. Новые книги появятся в библиотеке.
+Wi-Fi is off.	Wi-Fi выключен.
+No networks found.	Сети не найдены.
+Library	Библиотека
+Password for	Пароль для
+Catalogue address	Адрес каталога
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Теперь можно копировать книги. Извлеките Kobo на компьютере, затем нажмите «Готово» или отключите кабель.
+Menu	Меню
+Size %d of %d	Размер %d из %d
+Remove	Удалить
+Edit note	Изменить заметку
+Add note	Добавить заметку
+*Learn	*Разобрать
+Select paragraph	Весь абзац
+%lld min left in book	До конца книги %lld мин
+%lld min left in chapter	До конца главы %lld мин
+Not now	Не сейчас
+*Send	*Отправить
+Translate pages	Перевод страниц
+Factory reset?	Полный сброс?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Все книги, заметки и настройки будут стёрты, а система переустановлена из раздела восстановления.
+Cancel	Отмена
+Continue	Продолжить
+Erase everything?	Стереть всё?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	Это нельзя отменить. Сначала скопируйте всё, что хотите сохранить. Это займёт несколько минут, затем Kobo выключится.
+Erase	Стереть
+Clear cache?	Очистить кэш?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Удаляет извлечённые страницы, обложки, пересказы и переводы. Повторный перевод платный. Книги, заметки и позиции чтения останутся.
+Clear	Очистить
+Delete this book?	Удалить эту книгу?
+Delete	Удалить
+Welcome back	С возвращением
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Прошло несколько дней. Напомнить, что было раньше, без спойлеров?
+*Catch me up	*Напомнить сюжет
+Remove OpenAI key?	Удалить ключ OpenAI?
+Remove Claude key?	Удалить ключ Claude?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink забудет этот ключ. Он останется действительным в вашем аккаунте, пока вы не отзовёте его там.
+Clear reading stats?	Сбросить статистику?
+This deletes your reading time and pages for every day. Your books and places are kept.	Время чтения и страницы за все дни будут удалены. Книги и места чтения сохранятся.
+Restart or power off?	Перезапустить или выключить?
+Your place in the book is saved. Tap outside this box to cancel.	Место в книге сохранено. Нажмите за пределами окна, чтобы отменить.
+Restart	Перезапустить
+Power off	Выключить
+Connect to computer?	Подключить к компьютеру?
+Your books can't be read here while the Kobo is connected.	Пока Kobo подключён, читать на нём книги нельзя.
+Connect	Подключить
+OK	ОК
+Forget	Забыть
+Disconnect	Отключить
+Powering off	Выключение
+Restarting	Перезапуск
+Couldn't restart yet	Пока не удалось перезапустить
+Something is still writing to storage. Wait a moment and try again.	Ещё идёт запись в память. Подождите немного и попробуйте снова.
+Shutdown cancelled	Выключение отменено
+The system is still writing. Please try again.	Система ещё записывает данные. Попробуйте снова.
+Updating library	Обновление библиотеки
+API key saved	Ключ API сохранён
+It's now stored in the Kobo's system, and the file is gone from storage.	Теперь он хранится в системе Kobo, а файл удалён из памяти.
+API keys	Ключи API
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	Подключитесь по USB и запишите каждый ключ одной строкой в ink/anthropic-key.txt или ink/openai-key.txt. ink сохранит его и удалит файл.
+Connecting	Подключение
+Couldn't connect	Не удалось подключиться
+Check the password and try again.	Проверьте пароль и попробуйте снова.
+The network didn't respond.	Сеть не отвечает.
+For example https://books.example.com/opds	Например, https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	Удерживайте книгу в библиотеке и выберите «Удалить книгу».
+No server yet	Сервер не добавлен
+Add your OPDS catalogue address first.	Сначала добавьте адрес каталога OPDS.
+Choose a shorter name.	Выберите имя покороче.
+The first %d matches	Показаны первые %d
+%d match	%d совпадение
+%d matches	Совпадений: %d
+The address starts with http:// or https://	Адрес начинается с http:// или https://
+Not encrypted	Без шифрования
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Этот адрес использует http, поэтому любой в вашей сети может увидеть имя пользователя и пароль. Используйте https, если сервер его поддерживает.
+A Wi-Fi password has 8 to 63 characters.	Пароль Wi-Fi содержит от 8 до 63 символов.
+Turning Wi-Fi off	Выключение Wi-Fi
+Turning Wi-Fi on	Включение Wi-Fi
+Deleting	Удаление
+Couldn't delete this book	Не удалось удалить книгу
+The file could not be removed.	Не удалось удалить файл.
+Checking recovery	Проверка раздела восстановления
+Can't reset	Сброс невозможен
+The recovery partition doesn't look complete, so nothing was erased.	Раздел восстановления выглядит неполным, поэтому ничего не стёрто.
+Forgetting	Удаление сети
+Disconnecting	Отключение
+Saved to ink/notes, as plain text.	Сохранено в ink/notes как обычный текст.
+Learn	Разобрать
+Ignores capitals and accents	Без учёта регистра и диакритики
+Out of memory.	Недостаточно памяти.
+Leave blank to remove.	Оставьте пустым, чтобы удалить.
+Remove %.200s from this Kobo? Your notes are kept.	Удалить «%.200s» с этого Kobo? Заметки сохранятся.
+You're connected to this network.	Вы подключены к этой сети.
+This network is saved.	Эта сеть сохранена.
+Low battery	Низкий заряд
+Connect power now. ink will shut down in 30 seconds.	Подключите питание. ink выключится через 30 секунд.
+Please connect your Kobo to power.	Подключите Kobo к питанию.
+Showing the translation	Показан перевод
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Нажмите на язык внизу страницы, чтобы увидеть оригинал. Удерживайте слово, чтобы найти его значение, выделить, добавить заметку или получить объяснение.
+Calibrate touch: point %d of 4	Калибровка сенсора: точка %d из 4
+Tap the centre of the cross.	Нажмите на центр крестика.
+Accurate to within %.0f pixels.	Точность до %.0f пикс.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Нажатия не совпали, поэтому сенсор не изменён. Повторите в разделе «Настройки».
+Calibration saved	Калибровка сохранена
+Calibration not saved	Калибровка не сохранена
+Title or author	Название или автор
+%d book	%d книга
+%d books	Книг: %d
+View   ·   %d of %d	Вид   ·   %d из %d
+No books match that search.	Книги не найдены.
+Your library is empty	Библиотека пуста
+Connect over USB from Settings and copy books across.	Подключитесь по USB в разделе «Настройки» и скопируйте книги.
+%d of	%d из
+Text	Текст
+Go to	Перейти
+Font	Шрифт
+Line spacing	Межстрочный интервал
+Margins	Размер полей
+Text weight	Насыщенность
+Justified text	Выравнивание по ширине
+Hyphenation	Переносы
+%d suggested fix	%d исправление
+%d suggested fixes	Исправлений: %d
+Apply	Применить
+Thinking…	Думаю…
+Back to book	Назад к книге
+Brightness	Яркость
+Natural light	Естественный свет
+Auto, follows the time of day	Авто, по времени суток
+Warmth %d of 10	Теплота %d из 10
+Auto	Авто
+Go to page	Перейти к странице
+Page %d of %d  ·  %d%%	Стр. %d из %d  ·  %d%%
+Back to page %d	Назад к стр. %d
+Remove bookmark	Удалить закладку
+Bookmark page	Добавить закладку
+Previous	Назад
+Contents	Оглавление
+Next	Далее
+Bookmarks	Закладки
+Fit width	По ширине
+Zoom 2x	Масштаб 2x
+Fit page	Страница
+Right to left	Справа
+Left to right	Слева
+Notes & bookmarks	Заметки и закладки
+Notes & bookmarks (%d)	Заметки и закладки (%d)
+Open Go to and choose Bookmark page to save a place.	Откройте «Перейти» и выберите «Добавить закладку», чтобы сохранить место.
+This book has no chapter list. Use the slider on the Go to sheet.	В этой книге нет оглавления. Используйте ползунок на панели «Перейти».
+Saved	Сохранена
+Scan again	Искать снова
+space	пробел
+Done	Готово
+Back to Licences	Назад к лицензиям
+A recap with no spoilers	Пересказ без спойлеров
+*Highlights digest	*Сводка выделений
+Your highlights, summarised	Краткий обзор ваших выделений
+Translation	Перевод
+Sleeping. Press the power button to wake.	Спящий режим. Нажмите кнопку питания, чтобы продолжить.
+Sleeping	Спящий режим
+Press the power button to wake	Нажмите кнопку питания, чтобы продолжить
+Connected to computer	Подключено к компьютеру

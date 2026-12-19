@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Japanese: ink's interface
+Recommended	おすすめ
+Lovely, likely overkill	とても良いが、過剰かも
+Superb, likely overkill	最高だが、過剰かも
+A luxury for most books	多くの本には贅沢
+Recent	最近
+Title	タイトル
+Author	著者
+Progress	進捗
+All books	すべての本
+Unread	未読
+Reading	読書中
+Finished	読了
+Favourites	お気に入り
+History	履歴
+Collection	コレクション
+Automatic	自動
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	ライブラリの上限に達しました。%d冊を表示しています。
+Off	オフ
+Starting Wi-Fi…	Wi-Fiを起動中…
+Connected to %s  ·  %s	%sに接続済み  ·  %s
+Connected to %s, getting an address…	%sに接続、アドレスを取得中…
+Not connected	未接続
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	本の一部を、あなたのキーを使って選んだプロバイダに送信します。パブリックドメインの本か、このように使う権利がある文書にだけ使ってください。
+Compact	狭め
+Normal	標準
+Relaxed	広め
+Narrow	狭い
+Wide	広い
+Opening	開いています
+Can't open this book	この本を開けません
+The file is damaged, protected or unsupported.	ファイルが破損しているか、保護されているか、対応していない形式です。
+%ldh %ldm	%ld時間%ld分
+%ld min	%ld分
+%s today	今日 %s
+Looking for networks	ネットワークを検索中
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	キーが受け付けられませんでした。差し替えるには、USB経由で新しいキーをink/%sに置いてください。%s
+Note	メモ
+Highlight	ハイライト
+Selection	選択範囲
+English	英語
+Portuguese	ポルトガル語
+Spanish	スペイン語
+French	フランス語
+German	ドイツ語
+Italian	イタリア語
+Dutch	オランダ語
+Swedish	スウェーデン語
+Danish	デンマーク語
+Norwegian	ノルウェー語
+Finnish	フィンランド語
+Russian	ロシア語
+Ukrainian	ウクライナ語
+Polish	ポーランド語
+Czech	チェコ語
+Romanian	ルーマニア語
+Turkish	トルコ語
+Vietnamese	ベトナム語
+Greek	ギリシャ語
+Hebrew	ヘブライ語
+Arabic	アラビア語
+Persian	ペルシャ語
+Urdu	ウルドゥー語
+Chinese (Simplified)	中国語（簡体字）
+Chinese (Traditional)	中国語（繁体字）
+Japanese	日本語
+Korean	韓国語
+Hindi	ヒンディー語
+Bengali	ベンガル語
+Marathi	マラーティー語
+Telugu	テルグ語
+Tamil	タミル語
+Gujarati	グジャラート語
+Kannada	カンナダ語
+Malayalam	マラヤーラム語
+Punjabi	パンジャブ語
+Odia	オリヤー語
+Bulgarian	ブルガリア語
+Serbian (Cyrillic)	セルビア語（キリル文字）
+Serbian (Latin)	セルビア語（ラテン文字）
+Croatian	クロアチア語
+Bosnian	ボスニア語
+Slovenian	スロベニア語
+Slovak	スロバキア語
+Macedonian	マケドニア語
+Belarusian	ベラルーシ語
+Hungarian	ハンガリー語
+Lithuanian	リトアニア語
+Latvian	ラトビア語
+Estonian	エストニア語
+Albanian	アルバニア語
+Icelandic	アイスランド語
+Irish	アイルランド語
+Welsh	ウェールズ語
+Scottish Gaelic	スコットランド・ゲール語
+Breton	ブルトン語
+Catalan	カタルーニャ語
+Basque	バスク語
+Galician	ガリシア語
+Occitan	オック語
+Maltese	マルタ語
+Luxembourgish	ルクセンブルク語
+West Frisian	西フリジア語
+Faroese	フェロー語
+Armenian	アルメニア語
+Georgian	ジョージア語
+Azerbaijani	アゼルバイジャン語
+Yiddish	イディッシュ語
+Latin	ラテン語
+Esperanto	エスペラント
+Translation stopped	翻訳を停止しました
+ Showing the original text.	 原文を表示しています。
+The account for this key is out of credit. Showing the original text.	このキーのアカウントはクレジットが不足しています。原文を表示しています。
+Language help	言語ヘルプ
+Needs an API key	APIキーが必要
+Needs Wi-Fi	Wi-Fiが必要
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	まずAPIキーをink/anthropic-key.txtかink/openai-key.txtに追加してください。
+This needs Wi-Fi. Turn it on in Settings, then try again.	Wi-Fiが必要です。「設定」でオンにしてから、もう一度お試しください。
+Up to page %d, with no spoilers	%dページまで、ネタバレなし
+Catch me up	これまでのあらすじ
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s 読んだ%dページすべて（約%ld,000トークン）が対象で、このページより先は含みません。
+Highlights digest	ハイライトのまとめ
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	まずハイライトかメモを3つ以上保存してください。読書中に単語を長押しすると追加できます。
+Your latest highlight is too long to send.	最新のハイライトが長すぎて送信できません。
+From %d highlight	%d件のハイライトから
+From %d highlights	%d件のハイライトから
+Fix my library	ライブラリの修正
+There are no books to check.	確認する本がありません。
+Checking titles and authors. No book text is sent.	タイトルと著者を確認しています。本文は送信されません。
+Was: %s  ·  %s	変更前：%s  ·  %s
+Your titles and authors all look right.	タイトルと著者はすべて正しいようです。
+Couldn't reach the server. Is Wi-Fi on?	サーバーに接続できませんでした。Wi-Fiはオンですか？
+The account for this key is out of credit.	このキーのアカウントはクレジットが不足しています。
+The service is busy. Please try again.	サービスが混み合っています。もう一度お試しください。
+The model declined to answer this one.	モデルがこの質問への回答を断りました。
+That didn't work. Please try again.	うまくいきませんでした。もう一度お試しください。
+No server set	サーバー未設定
+Checking server	サーバーを確認中
+Wrong username or password	ユーザー名またはパスワードが違います
+Couldn't reach the server	サーバーに接続できません
+That address isn't an OPDS catalogue	そのアドレスはOPDSカタログではありません
+Storage is nearly full, sync stopped	ストレージがほぼいっぱいのため、同期を停止しました
+Downloading %d of %d: %.200s	ダウンロード中 %d / %d：%.200s
+%d of %d downloads failed, will retry	ダウンロード失敗 %d / %d件、再試行します
+Up to date, %d book on server	最新の状態です。サーバーに%d冊
+Up to date, %d books on server	最新の状態です。サーバーに%d冊
+Regular	標準
+Medium	中
+Dark	濃い
+Standard	標準
+Swapped	左右反転
+Always forward	常に次へ
+Search	検索
+%s for “%s”	%s：「%s」
+Back to reading	読書に戻る
+Nothing found in this book.	この本には見つかりませんでした。
+%d%%, charging %d mA	%d%%、充電中 %d mA
+%d%%, full %d mA	%d%%、満充電 %d mA
+%d%%, using %d mA	%d%%、消費 %d mA
+%d%%, %d of %d mAh	%d%%、%d / %d mAh
+Unknown	不明
+Battery %d°  ·  CPU %d°	バッテリー %d°  ·  CPU %d°
+Never	しない
+Every page	毎ページ
+Every %d pages	%dページごと
+Battery	バッテリー
+Voltage	電圧
+Battery health	バッテリーの状態
+Temperature	温度
+Full refresh	全画面リフレッシュ
+Wake history	スリープ解除の履歴
+Calibrate touch	タッチの調整
+Sleep	スリープ
+Device	デバイス
+Live readings from the hardware	ハードウェアの現在の値
+Back to Settings	設定に戻る
+%s  ·  %ld pages	%s  ·  %ldページ
+Today	今日
+Last 7 days	過去7日間
+All time	全期間
+Days reading	読書した日数
+Books finished	読了した本
+Books in progress	読書中の本
+Clear reading stats	読書記録を消去
+Reading stats	読書記録
+Counted as you turn pages	ページをめくるたびに記録
+Cover	カバー
+Power or clock	電源ボタンかタイマー
+Other	その他
+When it woke, how long it slept, what woke it	解除した時刻、スリープした時間、解除の理由
+Nothing recorded yet	まだ記録がありません
+Back to Device	デバイスに戻る
+No key	キーなし
+Low	低
+High	高
+Auto: %s	自動：%s
+Reading with %s	使用中：%s
+Add a key to translate and explain	翻訳と解説にはキーを追加してください
+Claude model	Claudeのモデル
+OpenAI model	OpenAIのモデル
+Use	使用
+Claude key	Claudeのキー
+Set	設定済み
+Not set	未設定
+OpenAI key	OpenAIのキー
+Titles and authors	タイトルと著者
+AI	AI
+Effort	思考レベル
+Recommended, selected	おすすめ・選択中
+Selected	選択中
+The first is the cheapest, and all most books need.	最初のモデルが最も安く、ほとんどの本にはこれで十分です。
+Back to AI	AIに戻る
+%d of %d	%d / %d
+General	一般
+Wi-Fi	Wi-Fi
+Book sync	本の同期
+Syncing	同期中
+On	オン
+Light	ライト
+Text size	文字サイズ
+USB storage	USBストレージ
+Notes and highlights	メモとハイライト
+Restart or power off	再起動または電源オフ
+Unavailable	利用不可
+Incomplete	不完全
+Cache	キャッシュ
+Some files could not be removed.	一部のファイルを削除できませんでした。
+Collections	コレクション
+Books in each collection	各コレクションの本
+Library options	ライブラリのオプション
+Hold a book to organise it	本を長押しして整理
+View	表示
+List	リスト
+Covers	表紙
+Clear filters	絞り込みを解除
+Back to library	ライブラリに戻る
+Open	開く
+Favourite	お気に入り
+Yes	はい
+No	いいえ
+Status	状態
+Show collection	コレクションを表示
+None	なし
+Publisher	出版社
+Series	シリーズ
+Language	言語
+Synopsis	内容紹介
+Delete book	本を削除
+Translation paused: no Wi-Fi	翻訳を一時停止：Wi-Fiなし
+Translation: can't reach the server	翻訳：サーバーに接続できません
+Translation failed, will try again	翻訳に失敗しました。再試行します
+Translating…	翻訳中…
+Original	原文
+%.1f GB free   ·   %d books   ·   ink %s	空き %.1f GB   ·   %d冊   ·   ink %s
+Settings	設定
+Bookmark	ブックマーク
+Tap a book, and the number is how many you've kept	本をタップして表示。数字は保存した件数です
+Nothing yet. Hold a word while reading to highlight it or add a note.	まだありません。読書中に単語を長押しすると、ハイライトやメモを追加できます。
+%d minutes	%d分
+Time zone	タイムゾーン
+UTC	UTC
+Sleep after	スリープまでの時間
+Page turns	ページめくり
+Night mode	ナイトモード
+Colourful mode	カラフルモード
+Delete a book	本を削除する
+Resume on startup	起動時に続きから
+Factory reset	工場出荷時リセット
+About	情報
+Back to General  ·  page %d of %d	一般に戻る  ·  %d / %dページ
+Clocks follow daylight saving. Swipe for more.	時計は夏時間に合わせて変わります。スワイプで続きを表示。
+Back to About  ·  page %d of %d	情報に戻る  ·  %d / %dページ
+Back to About	情報に戻る
+Licences	ライセンス
+ink, and the open-source work it is built on	inkと、その基盤となったオープンソース
+Page %d of %d	%d / %dページ
+%.1f GB free of %.1f	空き %.1f GB / %.1f GB
+Version	バージョン
+Storage	ストレージ
+Books	本
+ink is GPL-3.0-or-later	inkのライセンスはGPL-3.0-or-later
+Clear cache	キャッシュを消去
+Back to General	一般に戻る
+Back to AI  ·  page %d of %d	AIに戻る  ·  %d / %dページ
+Translate pages into this. Swipe for more.	この言語にページを翻訳します。スワイプで続きを表示。
+Swipe for more.	スワイプで続きを表示。
+Server	サーバー
+Username	ユーザー名
+Password	パスワード
+Sync now	今すぐ同期
+Waiting for Wi-Fi	Wi-Fiを待っています
+Add your OPDS catalogue address	OPDSカタログのアドレスを追加
+Checks every hour on Wi-Fi. New books appear in your library.	Wi-Fi接続中は1時間ごとに確認します。新しい本はライブラリに表示されます。
+Wi-Fi is off.	Wi-Fiはオフです。
+No networks found.	ネットワークが見つかりません。
+Library	ライブラリ
+Password for	Wi-Fiのパスワード
+Catalogue address	カタログのアドレス
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	本をコピーできます。コンピュータでKoboを取り出してから、「完了」をタップするかケーブルを抜いてください。
+Menu	メニュー
+Size %d of %d	サイズ %d / %d
+Remove	削除
+Edit note	メモを編集
+Add note	メモを追加
+*Learn	*学ぶ
+Select paragraph	段落を選択
+%lld min left in book	本の終わりまで%lld分
+%lld min left in chapter	章の終わりまで%lld分
+Not now	後で
+*Send	*送信
+Translate pages	ページを翻訳
+Factory reset?	工場出荷時の状態に戻しますか？
+This erases all your books, notes and settings, and reinstalls the system from recovery.	本、メモ、設定がすべて消去され、リカバリーからシステムが再インストールされます。
+Cancel	キャンセル
+Continue	続ける
+Erase everything?	すべて消去しますか？
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	元に戻せません。残したいものは先にコピーしてください。数分かかり、その後Koboの電源が切れます。
+Erase	消去
+Clear cache?	キャッシュを消去しますか？
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	展開したページ、表紙、あらすじ、翻訳を削除します。再翻訳には料金がかかります。本、メモ、読書位置は残ります。
+Clear	消去
+Delete this book?	この本を削除しますか？
+Delete	削除
+Welcome back	おかえりなさい
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	数日ぶりです。これまでのあらすじを、ネタバレなしで簡単に振り返りますか？
+*Catch me up	*あらすじ
+Remove OpenAI key?	OpenAIのキーを削除しますか？
+Remove Claude key?	Claudeのキーを削除しますか？
+ink forgets this key. It stays valid on your account until you revoke it there.	inkからこのキーを消去します。キーは、アカウント側で無効にするまで有効です。
+Clear reading stats?	読書記録を消去しますか？
+This deletes your reading time and pages for every day. Your books and places are kept.	すべての日の読書時間とページ数を削除します。本と読書位置は残ります。
+Restart or power off?	再起動しますか？電源を切りますか？
+Your place in the book is saved. Tap outside this box to cancel.	読書位置は保存されています。キャンセルするには枠の外をタップしてください。
+Restart	再起動
+Power off	電源オフ
+Connect to computer?	コンピュータに接続しますか？
+Your books can't be read here while the Kobo is connected.	接続中は、Koboで本を読むことはできません。
+Connect	接続
+OK	OK
+Forget	削除
+Disconnect	切断
+Powering off	電源を切っています
+Restarting	再起動中
+Couldn't restart yet	まだ再起動できません
+Something is still writing to storage. Wait a moment and try again.	まだストレージに書き込み中です。少し待ってから、もう一度お試しください。
+Shutdown cancelled	シャットダウンを中止しました
+The system is still writing. Please try again.	システムがまだ書き込み中です。もう一度お試しください。
+Updating library	ライブラリを更新中
+API key saved	APIキーを保存しました
+It's now stored in the Kobo's system, and the file is gone from storage.	キーはKoboのシステムに保存され、ストレージのファイルは削除されました。
+API keys	APIキー
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	USBで接続し、キーを1行でink/anthropic-key.txtかink/openai-key.txtに保存してください。inkがキーを保管し、ファイルを削除します。
+Connecting	接続中
+Couldn't connect	接続できませんでした
+Check the password and try again.	パスワードを確認して、もう一度お試しください。
+The network didn't respond.	ネットワークが応答しませんでした。
+For example https://books.example.com/opds	例：https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	ライブラリで本を長押しして、「本を削除」を選んでください。
+No server yet	サーバーが未設定です
+Add your OPDS catalogue address first.	まずOPDSカタログのアドレスを追加してください。
+Choose a shorter name.	もっと短い名前にしてください。
+The first %d matches	最初の%d件
+%d match	%d件
+%d matches	%d件
+The address starts with http:// or https://	アドレスはhttp://またはhttps://で始まります
+Not encrypted	暗号化されていません
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	このアドレスはhttpを使うため、同じネットワーク上の誰でもユーザー名とパスワードを読み取れます。サーバーが対応していればhttpsを使ってください。
+A Wi-Fi password has 8 to 63 characters.	Wi-Fiのパスワードは8～63文字です。
+Turning Wi-Fi off	Wi-Fiをオフにしています
+Turning Wi-Fi on	Wi-Fiをオンにしています
+Deleting	削除中
+Couldn't delete this book	この本を削除できませんでした
+The file could not be removed.	ファイルを削除できませんでした。
+Checking recovery	リカバリーを確認中
+Can't reset	リセットできません
+The recovery partition doesn't look complete, so nothing was erased.	リカバリー領域が完全ではないようなので、何も消去していません。
+Forgetting	削除中
+Disconnecting	切断中
+Saved to ink/notes, as plain text.	ink/notesにテキスト形式で保存しました。
+Learn	学ぶ
+Ignores capitals and accents	大文字・小文字とアクセントは区別しません
+Out of memory.	メモリが不足しています。
+Leave blank to remove.	空欄にすると削除します。
+Remove %.200s from this Kobo? Your notes are kept.	「%.200s」をこのKoboから削除しますか？メモは残ります。
+You're connected to this network.	このネットワークに接続しています。
+This network is saved.	このネットワークは保存されています。
+Low battery	バッテリー残量低下
+Connect power now. ink will shut down in 30 seconds.	今すぐ電源に接続してください。30秒後にinkが終了します。
+Please connect your Kobo to power.	Koboを電源に接続してください。
+Showing the translation	翻訳を表示中
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	原文を表示するには、下部の言語名をタップします。単語を長押しすると、意味の確認、ハイライト、メモ、解説ができます。
+Calibrate touch: point %d of 4	タッチの調整：%d / 4
+Tap the centre of the cross.	十字の中心をタップしてください。
+Accurate to within %.0f pixels.	誤差は%.0fピクセル以内です。
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	タップ位置が揃わなかったため、タッチ設定は変更していません。「設定」からもう一度お試しください。
+Calibration saved	調整を保存しました
+Calibration not saved	調整は保存されませんでした
+Title or author	タイトルまたは著者
+%d book	%d冊
+%d books	%d冊
+View   ·   %d of %d	表示   ·   %d / %d
+No books match that search.	検索に一致する本はありません。
+Your library is empty	ライブラリは空です
+Connect over USB from Settings and copy books across.	「設定」からUSBで接続して、本をコピーしてください。
+%d of	%d /
+Text	テキスト
+Go to	移動
+Font	フォント
+Line spacing	行間
+Margins	余白
+Text weight	文字の太さ
+Justified text	両端揃え
+Hyphenation	ハイフネーション
+%d suggested fix	修正案 %d件
+%d suggested fixes	修正案 %d件
+Apply	適用
+Thinking…	考え中…
+Back to book	本に戻る
+Brightness	明るさ
+Natural light	ナチュラルライト
+Auto, follows the time of day	自動（時間帯に合わせる）
+Warmth %d of 10	暖かさ %d / 10
+Auto	自動
+Go to page	ページへ移動
+Page %d of %d  ·  %d%%	%d / %dページ  ·  %d%%
+Back to page %d	%dページに戻る
+Remove bookmark	ブックマークを削除
+Bookmark page	ページをブックマーク
+Previous	前へ
+Contents	目次
+Next	次へ
+Bookmarks	ブックマーク
+Fit width	幅に合わせる
+Zoom 2x	2倍ズーム
+Fit page	全体表示
+Right to left	右から左
+Left to right	左から右
+Notes & bookmarks	メモとブックマーク
+Notes & bookmarks (%d)	メモとブックマーク（%d）
+Open Go to and choose Bookmark page to save a place.	「移動」を開いて「ページをブックマーク」を選ぶと、場所を保存できます。
+This book has no chapter list. Use the slider on the Go to sheet.	この本には章の一覧がありません。「移動」のスライダーを使ってください。
+Saved	保存済み
+Scan again	再検索
+space	スペース
+Done	完了
+Back to Licences	ライセンスに戻る
+A recap with no spoilers	ネタバレなしのあらすじ
+*Highlights digest	*ハイライトのまとめ
+Your highlights, summarised	ハイライトを要約
+Translation	翻訳
+Sleeping. Press the power button to wake.	スリープ中です。電源ボタンを押すと復帰します。
+Sleeping	スリープ中
+Press the power button to wake	電源ボタンを押すと復帰します
+Connected to computer	コンピュータに接続中

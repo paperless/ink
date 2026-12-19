@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Catalan: ink's interface
+Recommended	Recomanat
+Lovely, likely overkill	Excel·lent, potser excessiu
+Superb, likely overkill	Magnífic, potser excessiu
+A luxury for most books	Un luxe per a gairebé tots els llibres
+Recent	Recents
+Title	Títol
+Author	Autor
+Progress	Progrés
+All books	Tots els llibres
+Unread	Sense llegir
+Reading	Llegint
+Finished	Acabat
+Favourites	Preferits
+History	Historial
+Collection	Col·lecció
+Automatic	Automàtic
+%s   ·   %d of %d	%s   ·   %d de %d
+Library limit reached. Showing %d books.	La biblioteca és al límit. Es mostren %d llibres.
+Off	Desactivat
+Starting Wi-Fi…	S'està iniciant la Wi-Fi…
+Connected to %s  ·  %s	Connectat a %s  ·  %s
+Connected to %s, getting an address…	Connectat a %s, s'està obtenint l'adreça…
+Not connected	Sense connexió
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Això envia fragments del teu llibre al proveïdor que has triat, amb la teva clau. Fes-ho servir només amb llibres de domini públic o documents que tinguis dret a fer servir així.
+Compact	Compacte
+Normal	Normal
+Relaxed	Ampli
+Narrow	Estrets
+Wide	Amples
+Opening	S'està obrint
+Can't open this book	No es pot obrir aquest llibre
+The file is damaged, protected or unsupported.	El fitxer està malmès, protegit o no és compatible.
+%ldh %ldm	%ld h %ld min
+%ld min	%ld min
+%s today	%s avui
+Looking for networks	S'estan cercant xarxes
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	No s'ha acceptat la clau. Per canviar-la, posa'n una de nova a ink/%s per USB.%s
+Note	Nota
+Highlight	Subratllat
+Selection	Selecció
+English	Anglès
+Portuguese	Portuguès
+Spanish	Espanyol
+French	Francès
+German	Alemany
+Italian	Italià
+Dutch	Neerlandès
+Swedish	Suec
+Danish	Danès
+Norwegian	Noruec
+Finnish	Finès
+Russian	Rus
+Ukrainian	Ucraïnès
+Polish	Polonès
+Czech	Txec
+Romanian	Romanès
+Turkish	Turc
+Vietnamese	Vietnamita
+Greek	Grec
+Hebrew	Hebreu
+Arabic	Àrab
+Persian	Persa
+Urdu	Urdú
+Chinese (Simplified)	Xinès (simplificat)
+Chinese (Traditional)	Xinès (tradicional)
+Japanese	Japonès
+Korean	Coreà
+Hindi	Hindi
+Bengali	Bengalí
+Marathi	Marathi
+Telugu	Telugu
+Tamil	Tàmil
+Gujarati	Gujarati
+Kannada	Kannada
+Malayalam	Malaiàlam
+Punjabi	Panjabi
+Odia	Oriya
+Bulgarian	Búlgar
+Serbian (Cyrillic)	Serbi (ciríl·lic)
+Serbian (Latin)	Serbi (llatí)
+Croatian	Croat
+Bosnian	Bosnià
+Slovenian	Eslovè
+Slovak	Eslovac
+Macedonian	Macedoni
+Belarusian	Bielorús
+Hungarian	Hongarès
+Lithuanian	Lituà
+Latvian	Letó
+Estonian	Estonià
+Albanian	Albanès
+Icelandic	Islandès
+Irish	Irlandès
+Welsh	Gal·lès
+Scottish Gaelic	Gaèlic escocès
+Breton	Bretó
+Catalan	Català
+Basque	Basc
+Galician	Gallec
+Occitan	Occità
+Maltese	Maltès
+Luxembourgish	Luxemburguès
+West Frisian	Frisó occidental
+Faroese	Feroès
+Armenian	Armeni
+Georgian	Georgià
+Azerbaijani	Azerbaidjanès
+Yiddish	Ídix
+Latin	Llatí
+Esperanto	Esperanto
+Translation stopped	Traducció aturada
+ Showing the original text.	 Es mostra el text original.
+The account for this key is out of credit. Showing the original text.	El compte d'aquesta clau s'ha quedat sense crèdit. Es mostra el text original.
+Language help	Ajuda amb l'idioma
+Needs an API key	Cal una clau d'API
+Needs Wi-Fi	Cal Wi-Fi
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Primer afegeix una clau d'API a ink/anthropic-key.txt o ink/openai-key.txt.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Cal la Wi-Fi. Activa-la a Configuració i torna-ho a provar.
+Up to page %d, with no spoilers	Fins a la pàgina %d, sense espòilers
+Catch me up	Posa'm al dia
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Inclou les %d pàgines que has llegit, uns %ld mil tokens, i res més enllà d'aquesta pàgina.
+Highlights digest	Resum de subratllats
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Primer desa almenys 3 subratllats o notes. Mentre llegeixes, mantén premuda una paraula per afegir-ne.
+Your latest highlight is too long to send.	El teu darrer subratllat és massa llarg per enviar-lo.
+From %d highlight	A partir de %d subratllat
+From %d highlights	A partir de %d subratllats
+Fix my library	Corregeix la biblioteca
+There are no books to check.	No hi ha llibres per revisar.
+Checking titles and authors. No book text is sent.	S'estan revisant títols i autors. No s'envia text dels llibres.
+Was: %s  ·  %s	Abans: %s  ·  %s
+Your titles and authors all look right.	Tots els títols i autors semblen correctes.
+Couldn't reach the server. Is Wi-Fi on?	No s'ha pogut connectar amb el servidor. Tens la Wi-Fi activada?
+The account for this key is out of credit.	El compte d'aquesta clau s'ha quedat sense crèdit.
+The service is busy. Please try again.	El servei està saturat. Torna-ho a provar.
+The model declined to answer this one.	El model ha preferit no respondre-hi.
+That didn't work. Please try again.	No ha funcionat. Torna-ho a provar.
+No server set	Cap servidor configurat
+Checking server	S'està comprovant el servidor
+Wrong username or password	Usuari o contrasenya incorrectes
+Couldn't reach the server	No s'ha pogut connectar amb el servidor
+That address isn't an OPDS catalogue	Aquesta adreça no és un catàleg OPDS
+Storage is nearly full, sync stopped	Emmagatzematge gairebé ple, sincronització aturada
+Downloading %d of %d: %.200s	S'està baixant %d de %d: %.200s
+%d of %d downloads failed, will retry	Han fallat %d de %d baixades, es tornarà a provar
+Up to date, %d book on server	Al dia, %d llibre al servidor
+Up to date, %d books on server	Al dia, %d llibres al servidor
+Regular	Normal
+Medium	Mitjà
+Dark	Fosc
+Standard	Estàndard
+Swapped	Invertit
+Always forward	Sempre endavant
+Search	Cerca
+%s for “%s”	%s per a «%s»
+Back to reading	Torna a la lectura
+Nothing found in this book.	No s'ha trobat res en aquest llibre.
+%d%%, charging %d mA	%d%%, carregant a %d mA
+%d%%, full %d mA	%d%%, carregada %d mA
+%d%%, using %d mA	%d%%, consum %d mA
+%d%%, %d of %d mAh	%d%%, %d de %d mAh
+Unknown	Desconegut
+Battery %d°  ·  CPU %d°	Bateria %d°  ·  CPU %d°
+Never	Mai
+Every page	Cada pàgina
+Every %d pages	Cada %d pàgines
+Battery	Bateria
+Voltage	Voltatge
+Battery health	Estat de la bateria
+Temperature	Temperatura
+Full refresh	Actualització completa
+Wake history	Historial d'activació
+Calibrate touch	Calibratge tàctil
+Sleep	Posa en repòs
+Device	Dispositiu
+Live readings from the hardware	Lectures en temps real del maquinari
+Back to Settings	Torna a Configuració
+%s  ·  %ld pages	%s  ·  %ld pàgines
+Today	Avui
+Last 7 days	Últims 7 dies
+All time	Total
+Days reading	Dies de lectura
+Books finished	Llibres acabats
+Books in progress	Llibres en curs
+Clear reading stats	Esborra les estadístiques
+Reading stats	Estadístiques
+Counted as you turn pages	Es compten en passar pàgines
+Cover	Funda
+Power or clock	Botó o temporitzador
+Other	Altres
+When it woke, how long it slept, what woke it	Quan es va despertar, quant va dormir i què el va despertar
+Nothing recorded yet	Encara no hi ha cap registre
+Back to Device	Torna a Dispositiu
+No key	Sense clau
+Low	Baix
+High	Alt
+Auto: %s	Auto: %s
+Reading with %s	Llegint amb %s
+Add a key to translate and explain	Afegeix una clau per traduir i explicar
+Claude model	Model de Claude
+OpenAI model	Model d'OpenAI
+Use	Utilitza
+Claude key	Clau de Claude
+Set	Configurada
+Not set	Sense configurar
+OpenAI key	Clau d'OpenAI
+Titles and authors	Títols i autors
+AI	IA
+Effort	Esforç
+Recommended, selected	Recomanat, seleccionat
+Selected	Seleccionat
+The first is the cheapest, and all most books need.	El primer és el més econòmic i n'hi ha prou per a gairebé tots els llibres.
+Back to AI	Torna a IA
+%d of %d	%d de %d
+General	General
+Wi-Fi	Wi-Fi
+Book sync	Sincronització
+Syncing	Sincronitzant
+On	Activat
+Light	Llum
+Text size	Mida del text
+USB storage	Emmagatzematge USB
+Notes and highlights	Notes i subratllats
+Restart or power off	Reinicia o apaga
+Unavailable	No disponible
+Incomplete	Incomplet
+Cache	Memòria cau
+Some files could not be removed.	No s'han pogut eliminar alguns fitxers.
+Collections	Col·leccions
+Books in each collection	Llibres de cada col·lecció
+Library options	Opcions de la biblioteca
+Hold a book to organise it	Mantén premut un llibre per organitzar-lo
+View	Vista
+List	Llista
+Covers	Portades
+Clear filters	Treu els filtres
+Back to library	Torna a la biblioteca
+Open	Obre
+Favourite	Preferit
+Yes	Sí
+No	No
+Status	Estat
+Show collection	Mostra la col·lecció
+None	Cap
+Publisher	Editorial
+Series	Sèrie
+Language	Idioma
+Synopsis	Sinopsi
+Delete book	Suprimeix el llibre
+Translation paused: no Wi-Fi	Traducció en pausa: sense Wi-Fi
+Translation: can't reach the server	Traducció: no es pot connectar amb el servidor
+Translation failed, will try again	Error de traducció, es tornarà a provar
+Translating…	S'està traduint…
+Original	Original
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB lliures   ·   %d llibres   ·   ink %s
+Settings	Configuració
+Bookmark	Marcador
+Tap a book, and the number is how many you've kept	Toca un llibre; el número indica quants n'has desat
+Nothing yet. Hold a word while reading to highlight it or add a note.	Encara no hi ha res. Mentre llegeixes, mantén premuda una paraula per subratllar-la o afegir-hi una nota.
+%d minutes	%d minuts
+Time zone	Zona horària
+UTC	UTC
+Sleep after	Repòs després de
+Page turns	Pas de pàgina
+Night mode	Mode nocturn
+Colourful mode	Mode colorit
+Delete a book	Suprimeix un llibre
+Resume on startup	Reprèn en iniciar
+Factory reset	Restabliment de fàbrica
+About	Informació
+Back to General  ·  page %d of %d	Torna a General  ·  pàgina %d de %d
+Clocks follow daylight saving. Swipe for more.	Els rellotges segueixen l'horari d'estiu. Llisca per veure'n més.
+Back to About  ·  page %d of %d	Torna a Informació  ·  pàgina %d de %d
+Back to About	Torna a Informació
+Licences	Llicències
+ink, and the open-source work it is built on	ink i el codi obert en què es basa
+Page %d of %d	Pàgina %d de %d
+%.1f GB free of %.1f	%.1f GB lliures de %.1f
+Version	Versió
+Storage	Emmagatzematge
+Books	Llibres
+ink is GPL-3.0-or-later	ink és GPL-3.0-or-later
+Clear cache	Esborra la memòria cau
+Back to General	Torna a General
+Back to AI  ·  page %d of %d	Torna a IA  ·  pàgina %d de %d
+Translate pages into this. Swipe for more.	Idioma al qual es tradueixen les pàgines. Llisca per veure'n més.
+Swipe for more.	Llisca per veure'n més.
+Server	Servidor
+Username	Usuari
+Password	Contrasenya
+Sync now	Sincronitza ara
+Waiting for Wi-Fi	Esperant la Wi-Fi
+Add your OPDS catalogue address	Afegeix l'adreça del teu catàleg OPDS
+Checks every hour on Wi-Fi. New books appear in your library.	Comprova cada hora amb Wi-Fi. Els llibres nous apareixen a la biblioteca.
+Wi-Fi is off.	La Wi-Fi està desactivada.
+No networks found.	No s'ha trobat cap xarxa.
+Library	Biblioteca
+Password for	Contrasenya de
+Catalogue address	Adreça del catàleg
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Ja pots copiar llibres. Expulsa el Kobo a l'ordinador i després toca Fet o desconnecta el cable.
+Menu	Menú
+Size %d of %d	Mida %d de %d
+Remove	Treu
+Edit note	Edita la nota
+Add note	Afegeix una nota
+*Learn	*Aprèn
+Select paragraph	Selecciona el paràgraf
+%lld min left in book	Queden %lld min del llibre
+%lld min left in chapter	Queden %lld min del capítol
+Not now	Ara no
+*Send	*Envia
+Translate pages	Tradueix les pàgines
+Factory reset?	Restabliment de fàbrica?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Això esborra tots els teus llibres, notes i configuració, i reinstal·la el sistema des de la partició de recuperació.
+Cancel	Cancel·la
+Continue	Continua
+Erase everything?	Vols esborrar-ho tot?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	No es pot desfer. Abans, copia el que vulguis conservar. Triga uns minuts i després el Kobo s'apaga.
+Erase	Esborra-ho tot
+Clear cache?	Vols esborrar la memòria cau?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Elimina pàgines extretes, portades, resums i traduccions. Tornar a traduir costa diners. Es conserven els llibres, les notes i les posicions.
+Clear	Esborra
+Delete this book?	Vols suprimir aquest llibre?
+Delete	Suprimeix
+Welcome back	Hola de nou
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Han passat uns dies. Vols un resum breu de la història fins ara, sense espòilers?
+*Catch me up	*Posa'm al dia
+Remove OpenAI key?	Vols treure la clau d'OpenAI?
+Remove Claude key?	Vols treure la clau de Claude?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink oblidarà aquesta clau. Continuarà sent vàlida al teu compte fins que la revoquis allà.
+Clear reading stats?	Vols esborrar les estadístiques?
+This deletes your reading time and pages for every day. Your books and places are kept.	Això esborra el temps i les pàgines de lectura de tots els dies. Es conserven els llibres i les posicions.
+Restart or power off?	Vols reiniciar o apagar?
+Your place in the book is saved. Tap outside this box to cancel.	La posició al llibre queda desada. Toca fora d'aquest quadre per cancel·lar.
+Restart	Reinicia
+Power off	Apaga
+Connect to computer?	Vols connectar-lo a l'ordinador?
+Your books can't be read here while the Kobo is connected.	No podràs llegir els llibres aquí mentre el Kobo estigui connectat.
+Connect	Connecta
+OK	D'acord
+Forget	Oblida
+Disconnect	Desconnecta
+Powering off	S'està apagant
+Restarting	S'està reiniciant
+Couldn't restart yet	Encara no es pot reiniciar
+Something is still writing to storage. Wait a moment and try again.	Encara s'està escrivint a l'emmagatzematge. Espera un moment i torna-ho a provar.
+Shutdown cancelled	Apagada cancel·lada
+The system is still writing. Please try again.	El sistema encara està escrivint. Torna-ho a provar.
+Updating library	S'està actualitzant la biblioteca
+API key saved	Clau d'API desada
+It's now stored in the Kobo's system, and the file is gone from storage.	Ara es guarda al sistema del Kobo i el fitxer s'ha esborrat de l'emmagatzematge.
+API keys	Claus d'API
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	Connecta per USB i posa cada clau, en una sola línia, a ink/anthropic-key.txt o ink/openai-key.txt. ink la desa i esborra el fitxer.
+Connecting	S'està connectant
+Couldn't connect	No s'ha pogut connectar
+Check the password and try again.	Revisa la contrasenya i torna-ho a provar.
+The network didn't respond.	La xarxa no ha respost.
+For example https://books.example.com/opds	Per exemple, https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	Mantén premut un llibre a la biblioteca i tria Suprimeix el llibre.
+No server yet	Encara no hi ha servidor
+Add your OPDS catalogue address first.	Primer afegeix l'adreça del teu catàleg OPDS.
+Choose a shorter name.	Tria un nom més curt.
+The first %d matches	Els primers %d resultats
+%d match	%d resultat
+%d matches	%d resultats
+The address starts with http:// or https://	L'adreça comença per http:// o https://
+Not encrypted	Sense xifrar
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Aquesta adreça fa servir http, així que qualsevol persona de la teva xarxa pot veure el teu usuari i la contrasenya. Fes servir https si el servidor ho admet.
+A Wi-Fi password has 8 to 63 characters.	Una contrasenya Wi-Fi té entre 8 i 63 caràcters.
+Turning Wi-Fi off	S'està desactivant la Wi-Fi
+Turning Wi-Fi on	S'està activant la Wi-Fi
+Deleting	S'està suprimint
+Couldn't delete this book	No s'ha pogut suprimir aquest llibre
+The file could not be removed.	No s'ha pogut eliminar el fitxer.
+Checking recovery	S'està comprovant la recuperació
+Can't reset	No es pot restablir
+The recovery partition doesn't look complete, so nothing was erased.	La partició de recuperació no sembla completa, així que no s'ha esborrat res.
+Forgetting	S'està oblidant
+Disconnecting	S'està desconnectant
+Saved to ink/notes, as plain text.	Desat a ink/notes com a text sense format.
+Learn	Aprèn
+Ignores capitals and accents	No distingeix majúscules ni accents
+Out of memory.	Memòria insuficient.
+Leave blank to remove.	Deixa-ho en blanc per treure-ho.
+Remove %.200s from this Kobo? Your notes are kept.	Vols suprimir %.200s d'aquest Kobo? Les notes es conserven.
+You're connected to this network.	Connectat a aquesta xarxa.
+This network is saved.	Aquesta xarxa està desada.
+Low battery	Bateria baixa
+Connect power now. ink will shut down in 30 seconds.	Connecta el carregador ara. ink s'apagarà d'aquí a 30 segons.
+Please connect your Kobo to power.	Connecta el Kobo al corrent.
+Showing the translation	Es mostra la traducció
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Toca l'idioma al peu de pàgina per veure l'original; mantén premuda una paraula per definir-la, subratllar-la, anotar-la o explicar-la.
+Calibrate touch: point %d of 4	Calibratge tàctil: punt %d de 4
+Tap the centre of the cross.	Toca el centre de la creu.
+Accurate to within %.0f pixels.	Marge d'error: %.0f píxels.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Els tocs no coincideixen, així que el tàctil no canvia. Torna-ho a provar des de Configuració.
+Calibration saved	Calibratge desat
+Calibration not saved	Calibratge no desat
+Title or author	Títol o autor
+%d book	%d llibre
+%d books	%d llibres
+View   ·   %d of %d	Vista   ·   %d de %d
+No books match that search.	Cap llibre coincideix amb la cerca.
+Your library is empty	La biblioteca és buida
+Connect over USB from Settings and copy books across.	Connecta per USB des de Configuració i copia-hi llibres.
+%d of	%d de
+Text	Text
+Go to	Anar a
+Font	Tipus de lletra
+Line spacing	Interlineat
+Margins	Marges
+Text weight	Gruix del text
+Justified text	Text justificat
+Hyphenation	Partició de mots
+%d suggested fix	%d correcció suggerida
+%d suggested fixes	%d correccions suggerides
+Apply	Aplica
+Thinking…	Pensant…
+Back to book	Torna al llibre
+Brightness	Brillantor
+Natural light	Llum càlida
+Auto, follows the time of day	Auto, segons l'hora del dia
+Warmth %d of 10	Calidesa %d de 10
+Auto	Auto
+Go to page	Anar a la pàgina
+Page %d of %d  ·  %d%%	Pàgina %d de %d  ·  %d%%
+Back to page %d	Torna a la pàgina %d
+Remove bookmark	Treu el marcador
+Bookmark page	Marca la pàgina
+Previous	Anterior
+Contents	Índex
+Next	Següent
+Bookmarks	Marcadors
+Fit width	A l'amplada
+Zoom 2x	Zoom 2x
+Fit page	Pàgina
+Right to left	Dreta a esq.
+Left to right	Esq. a dreta
+Notes & bookmarks	Notes i marcadors
+Notes & bookmarks (%d)	Notes i marcadors (%d)
+Open Go to and choose Bookmark page to save a place.	Obre Anar a i tria Marca la pàgina per desar una posició.
+This book has no chapter list. Use the slider on the Go to sheet.	Aquest llibre no té llista de capítols. Fes servir el control lliscant d'Anar a.
+Saved	Desada
+Scan again	Torna a cercar
+space	espai
+Done	Fet
+Back to Licences	Torna a Llicències
+A recap with no spoilers	Un resum sense espòilers
+*Highlights digest	*Resum de subratllats
+Your highlights, summarised	Els teus subratllats, resumits
+Translation	Traducció
+Sleeping. Press the power button to wake.	En repòs. Prem el botó d'engegada per activar-lo.
+Sleeping	En repòs
+Press the power button to wake	Prem el botó d'engegada per activar-lo
+Connected to computer	Connectat a l'ordinador

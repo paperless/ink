@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# German: ink's interface
+Recommended	Empfohlen
+Lovely, likely overkill	Schön, aber wohl zu viel
+Superb, likely overkill	Großartig, aber wohl zu viel
+A luxury for most books	Für die meisten Bücher Luxus
+Recent	Zuletzt
+Title	Titel
+Author	Autor
+Progress	Fortschritt
+All books	Alle Bücher
+Unread	Ungelesen
+Reading	Angefangen
+Finished	Gelesen
+Favourites	Favoriten
+History	Verlauf
+Collection	Sammlung
+Automatic	Automatisch
+%s   ·   %d of %d	%s   ·   %d von %d
+Library limit reached. Showing %d books.	Bibliothek voll. %d Bücher werden angezeigt.
+Off	Aus
+Starting Wi-Fi…	Wi-Fi startet…
+Connected to %s  ·  %s	Verbunden mit %s  ·  %s
+Connected to %s, getting an address…	Verbunden mit %s, Adresse wird abgerufen…
+Not connected	Nicht verbunden
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Dabei werden Passagen aus deinem Buch mit deinem Schlüssel an den gewählten Anbieter gesendet. Nutze das nur für gemeinfreie Bücher oder Dokumente, bei denen du dazu berechtigt bist.
+Compact	Kompakt
+Normal	Normal
+Relaxed	Luftig
+Narrow	Schmal
+Wide	Breit
+Opening	Wird geöffnet
+Can't open this book	Buch lässt sich nicht öffnen
+The file is damaged, protected or unsupported.	Die Datei ist beschädigt, geschützt oder wird nicht unterstützt.
+%ldh %ldm	%ld h %ld min
+%ld min	%ld min
+%s today	%s heute
+Looking for networks	Suche nach Netzwerken
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	Dein Schlüssel wurde nicht akzeptiert. Lege per USB einen neuen in ink/%s ab, um ihn zu ersetzen.%s
+Note	Notiz
+Highlight	Markierung
+Selection	Auswahl
+English	Englisch
+Portuguese	Portugiesisch
+Spanish	Spanisch
+French	Französisch
+German	Deutsch
+Italian	Italienisch
+Dutch	Niederländisch
+Swedish	Schwedisch
+Danish	Dänisch
+Norwegian	Norwegisch
+Finnish	Finnisch
+Russian	Russisch
+Ukrainian	Ukrainisch
+Polish	Polnisch
+Czech	Tschechisch
+Romanian	Rumänisch
+Turkish	Türkisch
+Vietnamese	Vietnamesisch
+Greek	Griechisch
+Hebrew	Hebräisch
+Arabic	Arabisch
+Persian	Persisch
+Urdu	Urdu
+Chinese (Simplified)	Chinesisch (vereinfacht)
+Chinese (Traditional)	Chinesisch (traditionell)
+Japanese	Japanisch
+Korean	Koreanisch
+Hindi	Hindi
+Bengali	Bengalisch
+Marathi	Marathi
+Telugu	Telugu
+Tamil	Tamil
+Gujarati	Gujarati
+Kannada	Kannada
+Malayalam	Malayalam
+Punjabi	Punjabi
+Odia	Odia
+Bulgarian	Bulgarisch
+Serbian (Cyrillic)	Serbisch (kyrillisch)
+Serbian (Latin)	Serbisch (lateinisch)
+Croatian	Kroatisch
+Bosnian	Bosnisch
+Slovenian	Slowenisch
+Slovak	Slowakisch
+Macedonian	Mazedonisch
+Belarusian	Belarussisch
+Hungarian	Ungarisch
+Lithuanian	Litauisch
+Latvian	Lettisch
+Estonian	Estnisch
+Albanian	Albanisch
+Icelandic	Isländisch
+Irish	Irisch
+Welsh	Walisisch
+Scottish Gaelic	Schottisch-Gälisch
+Breton	Bretonisch
+Catalan	Katalanisch
+Basque	Baskisch
+Galician	Galicisch
+Occitan	Okzitanisch
+Maltese	Maltesisch
+Luxembourgish	Luxemburgisch
+West Frisian	Westfriesisch
+Faroese	Färöisch
+Armenian	Armenisch
+Georgian	Georgisch
+Azerbaijani	Aserbaidschanisch
+Yiddish	Jiddisch
+Latin	Latein
+Esperanto	Esperanto
+Translation stopped	Übersetzung gestoppt
+ Showing the original text.	 Der Originaltext wird angezeigt.
+The account for this key is out of credit. Showing the original text.	Das Konto zu diesem Schlüssel hat kein Guthaben mehr. Der Originaltext wird angezeigt.
+Language help	Sprachhilfe
+Needs an API key	API-Schlüssel nötig
+Needs Wi-Fi	Wi-Fi nötig
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Füge zuerst einen API-Schlüssel hinzu, in ink/anthropic-key.txt oder ink/openai-key.txt.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Dafür ist Wi-Fi nötig. Schalte es in den Einstellungen ein und versuche es noch einmal.
+Up to page %d, with no spoilers	Bis Seite %d, ohne Spoiler
+Catch me up	Was bisher geschah
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Es umfasst alle %d gelesenen Seiten, etwa %ld.000 Tokens, und nichts nach dieser Seite.
+Highlights digest	Markierungsüberblick
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Speichere zuerst mindestens 3 Markierungen oder Notizen. Halte beim Lesen ein Wort gedrückt, um eine hinzuzufügen.
+Your latest highlight is too long to send.	Deine letzte Markierung ist zu lang zum Senden.
+From %d highlight	Aus %d Markierung
+From %d highlights	Aus %d Markierungen
+Fix my library	Bibliothek korrigieren
+There are no books to check.	Es gibt keine Bücher zum Prüfen.
+Checking titles and authors. No book text is sent.	Titel und Autoren werden geprüft. Es wird kein Buchtext gesendet.
+Was: %s  ·  %s	Vorher: %s  ·  %s
+Your titles and authors all look right.	Alle Titel und Autoren sehen richtig aus.
+Couldn't reach the server. Is Wi-Fi on?	Server nicht erreichbar. Ist Wi-Fi an?
+The account for this key is out of credit.	Das Konto zu diesem Schlüssel hat kein Guthaben mehr.
+The service is busy. Please try again.	Der Dienst ist ausgelastet. Bitte versuche es noch einmal.
+The model declined to answer this one.	Das Modell wollte darauf nicht antworten.
+That didn't work. Please try again.	Das hat nicht geklappt. Bitte versuche es noch einmal.
+No server set	Kein Server festgelegt
+Checking server	Server wird geprüft
+Wrong username or password	Benutzername oder Passwort falsch
+Couldn't reach the server	Server nicht erreichbar
+That address isn't an OPDS catalogue	Diese Adresse ist kein OPDS-Katalog
+Storage is nearly full, sync stopped	Speicher fast voll, Sync gestoppt
+Downloading %d of %d: %.200s	Lade %d von %d: %.200s
+%d of %d downloads failed, will retry	%d von %d Downloads fehlgeschlagen, neuer Versuch folgt
+Up to date, %d book on server	Aktuell, %d Buch auf dem Server
+Up to date, %d books on server	Aktuell, %d Bücher auf dem Server
+Regular	Normal
+Medium	Mittel
+Dark	Kräftig
+Standard	Standard
+Swapped	Vertauscht
+Always forward	Immer vorwärts
+Search	Suchen
+%s for “%s”	%s für „%s“
+Back to reading	Zurück zum Lesen
+Nothing found in this book.	In diesem Buch nichts gefunden.
+%d%%, charging %d mA	%d%%, lädt mit %d mA
+%d%%, full %d mA	%d%%, voll, %d mA
+%d%%, using %d mA	%d%%, verbraucht %d mA
+%d%%, %d of %d mAh	%d%%, %d von %d mAh
+Unknown	Unbekannt
+Battery %d°  ·  CPU %d°	Akku %d°  ·  CPU %d°
+Never	Nie
+Every page	Jede Seite
+Every %d pages	Alle %d Seiten
+Battery	Akku
+Voltage	Spannung
+Battery health	Akkuzustand
+Temperature	Temperatur
+Full refresh	Volle Aktualisierung
+Wake history	Weckprotokoll
+Calibrate touch	Touch kalibrieren
+Sleep	Ruhemodus
+Device	Gerät
+Live readings from the hardware	Live-Werte der Hardware
+Back to Settings	Zurück zu Einstellungen
+%s  ·  %ld pages	%s  ·  %ld Seiten
+Today	Heute
+Last 7 days	Letzte 7 Tage
+All time	Insgesamt
+Days reading	Lesetage
+Books finished	Gelesene Bücher
+Books in progress	Angefangene Bücher
+Clear reading stats	Lesestatistik löschen
+Reading stats	Lesestatistik
+Counted as you turn pages	Gezählt beim Umblättern
+Cover	Hülle
+Power or clock	Taste oder Timer
+Other	Sonstiges
+When it woke, how long it slept, what woke it	Wann es aufwachte, wie lange es ruhte und wodurch
+Nothing recorded yet	Noch nichts aufgezeichnet
+Back to Device	Zurück zu Gerät
+No key	Kein Schlüssel
+Low	Niedrig
+High	Hoch
+Auto: %s	Auto: %s
+Reading with %s	Im Einsatz: %s
+Add a key to translate and explain	Schlüssel hinzufügen zum Übersetzen und Erklären
+Claude model	Claude-Modell
+OpenAI model	OpenAI-Modell
+Use	Verwenden
+Claude key	Claude-Schlüssel
+Set	Eingerichtet
+Not set	Nicht eingerichtet
+OpenAI key	OpenAI-Schlüssel
+Titles and authors	Titel und Autoren
+AI	KI
+Effort	Aufwand
+Recommended, selected	Empfohlen, ausgewählt
+Selected	Ausgewählt
+The first is the cheapest, and all most books need.	Das erste ist das günstigste und reicht für die meisten Bücher.
+Back to AI	Zurück zu KI
+%d of %d	%d von %d
+General	Allgemein
+Wi-Fi	Wi-Fi
+Book sync	Buch-Sync
+Syncing	Sync läuft
+On	An
+Light	Licht
+Text size	Textgröße
+USB storage	USB-Speicher
+Notes and highlights	Notizen und Markierungen
+Restart or power off	Neustart oder Ausschalten
+Unavailable	Nicht verfügbar
+Incomplete	Unvollständig
+Cache	Cache
+Some files could not be removed.	Einige Dateien konnten nicht entfernt werden.
+Collections	Sammlungen
+Books in each collection	Bücher nach Sammlung
+Library options	Bibliotheksoptionen
+Hold a book to organise it	Halte ein Buch gedrückt, um es zu ordnen
+View	Ansicht
+List	Liste
+Covers	Cover
+Clear filters	Filter löschen
+Back to library	Zurück zur Bibliothek
+Open	Öffnen
+Favourite	Favorit
+Yes	Ja
+No	Nein
+Status	Status
+Show collection	Sammlung zeigen
+None	Keine
+Publisher	Verlag
+Series	Reihe
+Language	Sprache
+Synopsis	Klappentext
+Delete book	Buch löschen
+Translation paused: no Wi-Fi	Übersetzung pausiert: kein Wi-Fi
+Translation: can't reach the server	Übersetzung: Server nicht erreichbar
+Translation failed, will try again	Übersetzung fehlgeschlagen, neuer Versuch folgt
+Translating…	Wird übersetzt…
+Original	Original
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB frei   ·   %d Bücher   ·   ink %s
+Settings	Einstellungen
+Bookmark	Lesezeichen
+Tap a book, and the number is how many you've kept	Tippe auf ein Buch. Die Zahl zeigt, wie viele du gespeichert hast.
+Nothing yet. Hold a word while reading to highlight it or add a note.	Noch nichts. Halte beim Lesen ein Wort gedrückt, um es zu markieren oder eine Notiz hinzuzufügen.
+%d minutes	%d Minuten
+Time zone	Zeitzone
+UTC	UTC
+Sleep after	Ruhemodus nach
+Page turns	Umblättern
+Night mode	Nachtmodus
+Colourful mode	Bunter Modus
+Delete a book	Ein Buch löschen
+Resume on startup	Beim Start fortsetzen
+Factory reset	Werkseinstellungen
+About	Info
+Back to General  ·  page %d of %d	Zurück zu Allgemein  ·  Seite %d von %d
+Clocks follow daylight saving. Swipe for more.	Die Uhr stellt sich auf Sommerzeit um. Wische für mehr.
+Back to About  ·  page %d of %d	Zurück zu Info  ·  Seite %d von %d
+Back to About	Zurück zu Info
+Licences	Lizenzen
+ink, and the open-source work it is built on	ink und die Open-Source-Arbeit, auf der es aufbaut
+Page %d of %d	Seite %d von %d
+%.1f GB free of %.1f	Frei: %.1f GB von %.1f
+Version	Version
+Storage	Speicher
+Books	Bücher
+ink is GPL-3.0-or-later	ink steht unter GPL-3.0-or-later
+Clear cache	Cache leeren
+Back to General	Zurück zu Allgemein
+Back to AI  ·  page %d of %d	Zurück zu KI  ·  Seite %d von %d
+Translate pages into this. Swipe for more.	Seiten in diese Sprache übersetzen. Wische für mehr.
+Swipe for more.	Wische für mehr.
+Server	Server
+Username	Benutzername
+Password	Passwort
+Sync now	Jetzt synchronisieren
+Waiting for Wi-Fi	Warte auf Wi-Fi
+Add your OPDS catalogue address	Füge deine OPDS-Katalogadresse hinzu
+Checks every hour on Wi-Fi. New books appear in your library.	Prüft stündlich über Wi-Fi. Neue Bücher erscheinen in deiner Bibliothek.
+Wi-Fi is off.	Wi-Fi ist aus.
+No networks found.	Keine Netzwerke gefunden.
+Library	Bibliothek
+Password for	Passwort für
+Catalogue address	Katalogadresse
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Du kannst jetzt Bücher kopieren. Wirf den Kobo am Computer aus und tippe dann auf „Fertig“ oder ziehe das Kabel ab.
+Menu	Menü
+Size %d of %d	Größe %d von %d
+Remove	Entfernen
+Edit note	Notiz bearbeiten
+Add note	Notiz hinzufügen
+*Learn	*Lernen
+Select paragraph	Absatz auswählen
+%lld min left in book	Noch %lld min im Buch
+%lld min left in chapter	Noch %lld min im Kapitel
+Not now	Nicht jetzt
+*Send	*Senden
+Translate pages	Seiten übersetzen
+Factory reset?	Auf Werkseinstellungen zurücksetzen?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Dabei werden alle Bücher, Notizen und Einstellungen gelöscht und das System aus der Wiederherstellung neu installiert.
+Cancel	Abbrechen
+Continue	Weiter
+Erase everything?	Alles löschen?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	Das lässt sich nicht rückgängig machen. Kopiere vorher alles, was du behalten möchtest. Es dauert einige Minuten, dann schaltet sich der Kobo aus.
+Erase	Löschen
+Clear cache?	Cache leeren?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Entfernt entpackte Seiten, Cover, Rückblicke und Übersetzungen. Erneutes Übersetzen kostet Geld. Bücher, Notizen und Lesepositionen bleiben.
+Clear	Leeren
+Delete this book?	Dieses Buch löschen?
+Delete	Löschen
+Welcome back	Willkommen zurück
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Es ist ein paar Tage her. Möchtest du einen kurzen Rückblick auf die bisherige Geschichte, ohne Spoiler?
+*Catch me up	*Was bisher geschah
+Remove OpenAI key?	OpenAI-Schlüssel entfernen?
+Remove Claude key?	Claude-Schlüssel entfernen?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink vergisst diesen Schlüssel. Er bleibt in deinem Konto gültig, bis du ihn dort widerrufst.
+Clear reading stats?	Lesestatistik löschen?
+This deletes your reading time and pages for every day. Your books and places are kept.	Dabei werden Lesezeit und Seiten aller Tage gelöscht. Deine Bücher und Lesepositionen bleiben erhalten.
+Restart or power off?	Neu starten oder ausschalten?
+Your place in the book is saved. Tap outside this box to cancel.	Deine Stelle im Buch ist gespeichert. Tippe außerhalb dieses Felds, um abzubrechen.
+Restart	Neu starten
+Power off	Ausschalten
+Connect to computer?	Mit Computer verbinden?
+Your books can't be read here while the Kobo is connected.	Solange der Kobo verbunden ist, kannst du hier keine Bücher lesen.
+Connect	Verbinden
+OK	OK
+Forget	Vergessen
+Disconnect	Trennen
+Powering off	Wird ausgeschaltet
+Restarting	Wird neu gestartet
+Couldn't restart yet	Neustart noch nicht möglich
+Something is still writing to storage. Wait a moment and try again.	Es wird noch auf den Speicher geschrieben. Warte kurz und versuche es noch einmal.
+Shutdown cancelled	Ausschalten abgebrochen
+The system is still writing. Please try again.	Das System schreibt noch. Bitte versuche es noch einmal.
+Updating library	Bibliothek wird aktualisiert
+API key saved	API-Schlüssel gespeichert
+It's now stored in the Kobo's system, and the file is gone from storage.	Er ist jetzt im System des Kobo gespeichert, und die Datei wurde vom Speicher entfernt.
+API keys	API-Schlüssel
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	Verbinde per USB und lege jeden Schlüssel in einer Zeile in ink/anthropic-key.txt oder ink/openai-key.txt ab. ink speichert ihn und löscht die Datei.
+Connecting	Wird verbunden
+Couldn't connect	Verbindung fehlgeschlagen
+Check the password and try again.	Prüfe das Passwort und versuche es noch einmal.
+The network didn't respond.	Das Netzwerk hat nicht geantwortet.
+For example https://books.example.com/opds	Zum Beispiel https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	Halte in der Bibliothek ein Buch gedrückt und wähle dann „Buch löschen“.
+No server yet	Noch kein Server
+Add your OPDS catalogue address first.	Füge zuerst deine OPDS-Katalogadresse hinzu.
+Choose a shorter name.	Wähle einen kürzeren Namen.
+The first %d matches	Die ersten %d Treffer
+%d match	%d Treffer
+%d matches	%d Treffer
+The address starts with http:// or https://	Die Adresse beginnt mit http:// oder https://
+Not encrypted	Nicht verschlüsselt
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Diese Adresse nutzt http, daher kann jeder in deinem Netzwerk Benutzername und Passwort mitlesen. Nutze https, wenn dein Server es unterstützt.
+A Wi-Fi password has 8 to 63 characters.	Ein Wi-Fi-Passwort hat 8 bis 63 Zeichen.
+Turning Wi-Fi off	Wi-Fi wird ausgeschaltet
+Turning Wi-Fi on	Wi-Fi wird eingeschaltet
+Deleting	Wird gelöscht
+Couldn't delete this book	Buch konnte nicht gelöscht werden
+The file could not be removed.	Die Datei konnte nicht entfernt werden.
+Checking recovery	Wiederherstellung wird geprüft
+Can't reset	Zurücksetzen nicht möglich
+The recovery partition doesn't look complete, so nothing was erased.	Die Wiederherstellungspartition scheint unvollständig zu sein, daher wurde nichts gelöscht.
+Forgetting	Wird entfernt
+Disconnecting	Wird getrennt
+Saved to ink/notes, as plain text.	Als reiner Text in ink/notes gespeichert.
+Learn	Lernen
+Ignores capitals and accents	Ignoriert Groß-/Kleinschreibung und Akzente
+Out of memory.	Nicht genug Arbeitsspeicher.
+Leave blank to remove.	Leer lassen zum Entfernen.
+Remove %.200s from this Kobo? Your notes are kept.	%.200s von diesem Kobo entfernen? Deine Notizen bleiben erhalten.
+You're connected to this network.	Du bist mit diesem Netzwerk verbunden.
+This network is saved.	Dieses Netzwerk ist gespeichert.
+Low battery	Akku schwach
+Connect power now. ink will shut down in 30 seconds.	Schließe jetzt ein Ladegerät an. ink schaltet sich in 30 Sekunden aus.
+Please connect your Kobo to power.	Bitte schließe deinen Kobo an den Strom an.
+Showing the translation	Übersetzung wird angezeigt
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Tippe unten auf die Sprache für das Original. Halte dann ein Wort gedrückt, um es nachzuschlagen, zu markieren, zu notieren oder erklären zu lassen.
+Calibrate touch: point %d of 4	Touch kalibrieren: Punkt %d von 4
+Tap the centre of the cross.	Tippe auf die Mitte des Kreuzes.
+Accurate to within %.0f pixels.	Genau auf %.0f Pixel.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Die Tipps passten nicht zusammen, daher bleibt Touch unverändert. Versuche es in den Einstellungen noch einmal.
+Calibration saved	Kalibrierung gespeichert
+Calibration not saved	Kalibrierung nicht gespeichert
+Title or author	Titel oder Autor
+%d book	%d Buch
+%d books	%d Bücher
+View   ·   %d of %d	Ansicht   ·   %d von %d
+No books match that search.	Keine Bücher passen zu dieser Suche.
+Your library is empty	Deine Bibliothek ist leer
+Connect over USB from Settings and copy books across.	Verbinde per USB über die Einstellungen und kopiere Bücher hinüber.
+%d of	%d von
+Text	Text
+Go to	Gehe zu
+Font	Schrift
+Line spacing	Zeilenabstand
+Margins	Ränder
+Text weight	Schriftstärke
+Justified text	Blocksatz
+Hyphenation	Silbentrennung
+%d suggested fix	%d Korrekturvorschlag
+%d suggested fixes	%d Korrekturvorschläge
+Apply	Übernehmen
+Thinking…	Denkt nach…
+Back to book	Zurück zum Buch
+Brightness	Helligkeit
+Natural light	Natürliches Licht
+Auto, follows the time of day	Auto, folgt der Tageszeit
+Warmth %d of 10	Wärme %d von 10
+Auto	Auto
+Go to page	Gehe zu Seite
+Page %d of %d  ·  %d%%	Seite %d von %d  ·  %d%%
+Back to page %d	Zurück zu Seite %d
+Remove bookmark	Lesezeichen entfernen
+Bookmark page	Seite merken
+Previous	Zurück
+Contents	Inhalt
+Next	Weiter
+Bookmarks	Lesezeichen
+Fit width	Breite
+Zoom 2x	Zoom 2x
+Fit page	Ganze Seite
+Right to left	Von rechts
+Left to right	Von links
+Notes & bookmarks	Notizen & Lesezeichen
+Notes & bookmarks (%d)	Notizen & Lesezeichen (%d)
+Open Go to and choose Bookmark page to save a place.	Öffne „Gehe zu“ und wähle „Seite merken“, um eine Stelle zu speichern.
+This book has no chapter list. Use the slider on the Go to sheet.	Dieses Buch hat kein Inhaltsverzeichnis. Nutze den Schieberegler unter „Gehe zu“.
+Saved	Gespeichert
+Scan again	Erneut suchen
+space	Leerzeichen
+Done	Fertig
+Back to Licences	Zurück zu Lizenzen
+A recap with no spoilers	Ein Rückblick ohne Spoiler
+*Highlights digest	*Markierungsüberblick
+Your highlights, summarised	Deine Markierungen, zusammengefasst
+Translation	Übersetzung
+Sleeping. Press the power button to wake.	Ruhemodus. Drücke die Ein-/Aus-Taste zum Aufwecken.
+Sleeping	Ruhemodus
+Press the power button to wake	Drücke die Ein-/Aus-Taste zum Aufwecken
+Connected to computer	Mit Computer verbunden

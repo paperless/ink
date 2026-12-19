@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+KERNEL=="usb_host", RUN+="/usr/local/ink/bin/ink-plug.sh"
+KERNEL=="11211000.usb", ACTION=="offline", RUN+="/usr/local/ink/bin/ink-plug.sh"

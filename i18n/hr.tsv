@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Croatian: ink's interface
+Recommended	Preporučeno
+Lovely, likely overkill	Odličan, vjerojatno i previše
+Superb, likely overkill	Vrhunski, vjerojatno i previše
+A luxury for most books	Luksuz za većinu knjiga
+Recent	Nedavno
+Title	Naslov
+Author	Autor
+Progress	Napredak
+All books	Sve knjige
+Unread	Nepročitano
+Reading	U tijeku
+Finished	Pročitano
+Favourites	Omiljeno
+History	Povijest
+Collection	Zbirka
+Automatic	Automatski
+%s   ·   %d of %d	%s   ·   %d od %d
+Library limit reached. Showing %d books.	Dosegnuto je ograničenje knjižnice. Prikazano knjiga: %d.
+Off	Isključeno
+Starting Wi-Fi…	Pokretanje Wi-Fi veze…
+Connected to %s  ·  %s	Povezano: %s  ·  %s
+Connected to %s, getting an address…	Povezano: %s, dohvaćanje adrese…
+Not connected	Nije povezano
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	Ovo šalje odlomke iz vaše knjige odabranom pružatelju usluge, uz vaš ključ. Koristite samo za knjige koje su javno dobro ili dokumente koje smijete tako koristiti.
+Compact	Zbijeno
+Normal	Normalno
+Relaxed	Prozračno
+Narrow	Usko
+Wide	Široko
+Opening	Otvaranje
+Can't open this book	Knjiga se ne može otvoriti
+The file is damaged, protected or unsupported.	Datoteka je oštećena, zaštićena ili nije podržana.
+%ldh %ldm	%ld h %ld min
+%ld min	%ld min
+%s today	%s danas
+Looking for networks	Traženje mreža
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	Ključ nije prihvaćen. Da biste ga zamijenili, putem USB-a stavite novi u ink/%s.%s
+Note	Bilješka
+Highlight	Isticanje
+Selection	Odabir
+English	Engleski
+Portuguese	Portugalski
+Spanish	Španjolski
+French	Francuski
+German	Njemački
+Italian	Talijanski
+Dutch	Nizozemski
+Swedish	Švedski
+Danish	Danski
+Norwegian	Norveški
+Finnish	Finski
+Russian	Ruski
+Ukrainian	Ukrajinski
+Polish	Poljski
+Czech	Češki
+Romanian	Rumunjski
+Turkish	Turski
+Vietnamese	Vijetnamski
+Greek	Grčki
+Hebrew	Hebrejski
+Arabic	Arapski
+Persian	Perzijski
+Urdu	Urdski
+Chinese (Simplified)	Kineski (pojednostavljeni)
+Chinese (Traditional)	Kineski (tradicionalni)
+Japanese	Japanski
+Korean	Korejski
+Hindi	Hindski
+Bengali	Bengalski
+Marathi	Marathski
+Telugu	Teluški
+Tamil	Tamilski
+Gujarati	Gudžaratski
+Kannada	Kannadski
+Malayalam	Malajalamski
+Punjabi	Pandžapski
+Odia	Orijski
+Bulgarian	Bugarski
+Serbian (Cyrillic)	Srpski (ćirilica)
+Serbian (Latin)	Srpski (latinica)
+Croatian	Hrvatski
+Bosnian	Bosanski
+Slovenian	Slovenski
+Slovak	Slovački
+Macedonian	Makedonski
+Belarusian	Bjeloruski
+Hungarian	Mađarski
+Lithuanian	Litavski
+Latvian	Latvijski
+Estonian	Estonski
+Albanian	Albanski
+Icelandic	Islandski
+Irish	Irski
+Welsh	Velški
+Scottish Gaelic	Škotski gaelski
+Breton	Bretonski
+Catalan	Katalonski
+Basque	Baskijski
+Galician	Galicijski
+Occitan	Okcitanski
+Maltese	Malteški
+Luxembourgish	Luksemburški
+West Frisian	Zapadnofrizijski
+Faroese	Ferojski
+Armenian	Armenski
+Georgian	Gruzijski
+Azerbaijani	Azerbajdžanski
+Yiddish	Jidiš
+Latin	Latinski
+Esperanto	Esperanto
+Translation stopped	Prijevod je zaustavljen
+ Showing the original text.	 Prikazuje se izvorni tekst.
+The account for this key is out of credit. Showing the original text.	Na računu za ovaj ključ nema više kredita. Prikazuje se izvorni tekst.
+Language help	Pomoć s jezikom
+Needs an API key	Potreban je API ključ
+Needs Wi-Fi	Potreban je Wi-Fi
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	Najprije dodajte API ključ u ink/anthropic-key.txt ili ink/openai-key.txt.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Za ovo je potreban Wi-Fi. Otvorite Postavke, uključite ga i pokušajte ponovno.
+Up to page %d, with no spoilers	Do stranice %d, bez spojlera
+Catch me up	Podsjeti me
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s Obuhvaća sve što ste pročitali (stranica: %d, oko %ld.000 tokena) i ništa nakon ove stranice.
+Highlights digest	Sažetak isticanja
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	Najprije spremite barem 3 isticanja ili bilješke. Za dodavanje tijekom čitanja zadržite prst na riječi.
+Your latest highlight is too long to send.	Vaše posljednje isticanje predugo je za slanje.
+From %d highlight	Iz %d isticanja
+From %d highlights	Iz %d isticanja
+Fix my library	Sredi knjižnicu
+There are no books to check.	Nema knjiga za provjeru.
+Checking titles and authors. No book text is sent.	Provjera naslova i autora. Tekst knjiga ne šalje se.
+Was: %s  ·  %s	Prije: %s  ·  %s
+Your titles and authors all look right.	Svi naslovi i autori izgledaju ispravno.
+Couldn't reach the server. Is Wi-Fi on?	Poslužitelj nije dostupan. Je li Wi-Fi uključen?
+The account for this key is out of credit.	Na računu za ovaj ključ nema više kredita.
+The service is busy. Please try again.	Usluga je zauzeta. Pokušajte ponovno.
+The model declined to answer this one.	Model je odbio odgovoriti na ovo.
+That didn't work. Please try again.	Nije uspjelo. Pokušajte ponovno.
+No server set	Poslužitelj nije postavljen
+Checking server	Provjera poslužitelja
+Wrong username or password	Pogrešno korisničko ime ili lozinka
+Couldn't reach the server	Poslužitelj nije dostupan
+That address isn't an OPDS catalogue	Ta adresa nije OPDS katalog
+Storage is nearly full, sync stopped	Pohrana je gotovo puna, sinkronizacija je zaustavljena
+Downloading %d of %d: %.200s	Preuzimanje %d od %d: %.200s
+%d of %d downloads failed, will retry	Neuspjela preuzimanja: %d od %d, novi pokušaj kasnije
+Up to date, %d book on server	Ažurno, %d knjiga na poslužitelju
+Up to date, %d books on server	Ažurno, broj knjiga na poslužitelju: %d
+Regular	Obično
+Medium	Srednje
+Dark	Tamno
+Standard	Standardno
+Swapped	Zamijenjeno
+Always forward	Uvijek naprijed
+Search	Pretraži
+%s for “%s”	%s za „%s“
+Back to reading	Natrag na čitanje
+Nothing found in this book.	U ovoj knjizi ništa nije pronađeno.
+%d%%, charging %d mA	%d%%, punjenje %d mA
+%d%%, full %d mA	%d%%, puna %d mA
+%d%%, using %d mA	%d%%, potrošnja %d mA
+%d%%, %d of %d mAh	%d%%, %d od %d mAh
+Unknown	Nepoznato
+Battery %d°  ·  CPU %d°	Baterija %d°  ·  CPU %d°
+Never	Nikad
+Every page	Svaka stranica
+Every %d pages	Svaka %d. stranica
+Battery	Baterija
+Voltage	Napon
+Battery health	Stanje baterije
+Temperature	Temperatura
+Full refresh	Potpuno osvježavanje
+Wake history	Povijest buđenja
+Calibrate touch	Kalibracija dodira
+Sleep	Mirovanje
+Device	Uređaj
+Live readings from the hardware	Trenutačna očitanja hardvera
+Back to Settings	Natrag na Postavke
+%s  ·  %ld pages	%s  ·  %ld str.
+Today	Danas
+Last 7 days	Zadnjih 7 dana
+All time	Ukupno
+Days reading	Dani čitanja
+Books finished	Pročitane knjige
+Books in progress	Knjige u tijeku
+Clear reading stats	Izbriši statistiku čitanja
+Reading stats	Statistika čitanja
+Counted as you turn pages	Bilježi se dok listate stranice
+Cover	Navlaka
+Power or clock	Tipka ili sat
+Other	Ostalo
+When it woke, how long it slept, what woke it	Kada se probudio, koliko je mirovao i što ga je probudilo
+Nothing recorded yet	Još ništa nije zabilježeno
+Back to Device	Natrag na Uređaj
+No key	Nema ključa
+Low	Nisko
+High	Visoko
+Auto: %s	Automatski: %s
+Reading with %s	Koristi se %s
+Add a key to translate and explain	Dodajte ključ za prevođenje i objašnjenja
+Claude model	Model Claude
+OpenAI model	Model OpenAI
+Use	Koristi se
+Claude key	Ključ za Claude
+Set	Postavljeno
+Not set	Nije postavljeno
+OpenAI key	Ključ za OpenAI
+Titles and authors	Naslovi i autori
+AI	UI
+Effort	Razmišljanje
+Recommended, selected	Preporučeno, odabrano
+Selected	Odabrano
+The first is the cheapest, and all most books need.	Prvi je najjeftiniji i dovoljan je za većinu knjiga.
+Back to AI	Natrag na UI
+%d of %d	%d od %d
+General	Općenito
+Wi-Fi	Wi-Fi
+Book sync	Sinkronizacija knjiga
+Syncing	Sinkronizira se
+On	Uključeno
+Light	Svjetlo
+Text size	Veličina teksta
+USB storage	USB pohrana
+Notes and highlights	Bilješke i isticanja
+Restart or power off	Ponovno pokreni ili isključi
+Unavailable	Nedostupno
+Incomplete	Nepotpuno
+Cache	Predmemorija
+Some files could not be removed.	Neke datoteke nije bilo moguće ukloniti.
+Collections	Zbirke
+Books in each collection	Knjige u svakoj zbirci
+Library options	Mogućnosti knjižnice
+Hold a book to organise it	Za organiziranje zadržite prst na knjizi
+View	Prikaz
+List	Popis
+Covers	Naslovnice
+Clear filters	Očisti filtre
+Back to library	Natrag na knjižnicu
+Open	Otvori
+Favourite	Omiljeno
+Yes	Da
+No	Ne
+Status	Status
+Show collection	Prikaži zbirku
+None	Nijedna
+Publisher	Izdavač
+Series	Serijal
+Language	Jezik
+Synopsis	Opis
+Delete book	Izbriši knjigu
+Translation paused: no Wi-Fi	Prijevod je pauziran: nema Wi-Fi veze
+Translation: can't reach the server	Prijevod: poslužitelj nije dostupan
+Translation failed, will try again	Prijevod nije uspio, novi pokušaj kasnije
+Translating…	Prevođenje…
+Original	Izvornik
+%.1f GB free   ·   %d books   ·   ink %s	Slobodno %.1f GB   ·   knjige: %d   ·   ink %s
+Settings	Postavke
+Bookmark	Oznaka
+Tap a book, and the number is how many you've kept	Dodirnite knjigu. Broj pokazuje spremljene bilješke i isticanja.
+Nothing yet. Hold a word while reading to highlight it or add a note.	Još ništa. Tijekom čitanja zadržite prst na riječi da biste je istaknuli ili dodali bilješku.
+%d minutes	%d min
+Time zone	Vremenska zona
+UTC	UTC
+Sleep after	Mirovanje nakon
+Page turns	Listanje stranica
+Night mode	Noćni način
+Colourful mode	Šareni način
+Delete a book	Brisanje knjige
+Resume on startup	Nastavak pri pokretanju
+Factory reset	Vraćanje na tvorničke postavke
+About	Informacije
+Back to General  ·  page %d of %d	Natrag na Općenito  ·  stranica %d od %d
+Clocks follow daylight saving. Swipe for more.	Satovi prate ljetno računanje vremena. Povucite za više.
+Back to About  ·  page %d of %d	Natrag na Informacije  ·  stranica %d od %d
+Back to About	Natrag na Informacije
+Licences	Licence
+ink, and the open-source work it is built on	ink i projekti otvorenog koda na kojima se temelji
+Page %d of %d	Stranica %d od %d
+%.1f GB free of %.1f	Slobodno %.1f GB od %.1f
+Version	Verzija
+Storage	Pohrana
+Books	Knjige
+ink is GPL-3.0-or-later	ink je pod licencom GPL-3.0-or-later
+Clear cache	Očisti predmemoriju
+Back to General	Natrag na Općenito
+Back to AI  ·  page %d of %d	Natrag na UI  ·  stranica %d od %d
+Translate pages into this. Swipe for more.	Odaberite jezik na koji se prevode stranice. Povucite za više.
+Swipe for more.	Povucite za više.
+Server	Poslužitelj
+Username	Korisničko ime
+Password	Lozinka
+Sync now	Sinkroniziraj sada
+Waiting for Wi-Fi	Čeka se Wi-Fi
+Add your OPDS catalogue address	Dodajte adresu OPDS kataloga
+Checks every hour on Wi-Fi. New books appear in your library.	Provjerava svaki sat dok je Wi-Fi uključen. Nove knjige pojavljuju se u knjižnici.
+Wi-Fi is off.	Wi-Fi je isključen.
+No networks found.	Nije pronađena nijedna mreža.
+Library	Knjižnica
+Password for	Lozinka za
+Catalogue address	Adresa kataloga
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	Sada možete kopirati knjige. Izbacite Kobo na računalu, a zatim dodirnite „Gotovo“ ili iskopčajte kabel.
+Menu	Izbornik
+Size %d of %d	Veličina %d od %d
+Remove	Ukloni
+Edit note	Uredi bilješku
+Add note	Dodaj bilješku
+*Learn	*Nauči
+Select paragraph	Odaberi odlomak
+%lld min left in book	Do kraja knjige: %lld min
+%lld min left in chapter	Do kraja poglavlja: %lld min
+Not now	Ne sada
+*Send	*Pošalji
+Translate pages	Prevođenje stranica
+Factory reset?	Vratiti na tvorničke postavke?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	Time se brišu sve vaše knjige, bilješke i postavke, a sustav se ponovno instalira s particije za oporavak.
+Cancel	Odustani
+Continue	Nastavi
+Erase everything?	Izbrisati sve?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	Ovo se ne može poništiti. Najprije kopirajte sve što želite zadržati. Traje nekoliko minuta, a zatim se Kobo isključuje.
+Erase	Izbriši
+Clear cache?	Očistiti predmemoriju?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	Uklanja raspakirane stranice, naslovnice, sažetke i prijevode. Ponovno prevođenje stoji novca. Knjige, bilješke i mjesta čitanja ostaju.
+Clear	Očisti
+Delete this book?	Izbrisati ovu knjigu?
+Delete	Izbriši
+Welcome back	Dobro došli natrag
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	Prošlo je nekoliko dana. Želite li kratak podsjetnik na dosadašnju radnju, bez spojlera?
+*Catch me up	*Podsjeti me
+Remove OpenAI key?	Ukloniti ključ za OpenAI?
+Remove Claude key?	Ukloniti ključ za Claude?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink zaboravlja ovaj ključ. On ostaje važeći na vašem računu dok ga tamo ne opozovete.
+Clear reading stats?	Izbrisati statistiku čitanja?
+This deletes your reading time and pages for every day. Your books and places are kept.	Time se briše vrijeme čitanja i broj stranica za svaki dan. Knjige i mjesta čitanja ostaju.
+Restart or power off?	Ponovno pokrenuti ili isključiti?
+Your place in the book is saved. Tap outside this box to cancel.	Mjesto u knjizi je spremljeno. Za odustajanje dodirnite izvan ovog okvira.
+Restart	Ponovno pokreni
+Power off	Isključi
+Connect to computer?	Povezati s računalom?
+Your books can't be read here while the Kobo is connected.	Dok je Kobo povezan, knjige se na njemu ne mogu čitati.
+Connect	Poveži
+OK	U redu
+Forget	Zaboravi
+Disconnect	Prekini vezu
+Powering off	Isključivanje
+Restarting	Ponovno pokretanje
+Couldn't restart yet	Ponovno pokretanje još nije moguće
+Something is still writing to storage. Wait a moment and try again.	Nešto još zapisuje u pohranu. Pričekajte trenutak i pokušajte ponovno.
+Shutdown cancelled	Isključivanje je otkazano
+The system is still writing. Please try again.	Sustav još zapisuje. Pokušajte ponovno.
+Updating library	Ažuriranje knjižnice
+API key saved	API ključ je spremljen
+It's now stored in the Kobo's system, and the file is gone from storage.	Sada je pohranjen u sustavu uređaja, a datoteka je uklonjena iz pohrane.
+API keys	API ključevi
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	Povežite se putem USB-a i stavite svaki ključ, u jednom retku, u ink/anthropic-key.txt ili ink/openai-key.txt. ink ga sprema i briše datoteku.
+Connecting	Povezivanje
+Couldn't connect	Povezivanje nije uspjelo
+Check the password and try again.	Provjerite lozinku i pokušajte ponovno.
+The network didn't respond.	Mreža se nije odazvala.
+For example https://books.example.com/opds	Na primjer https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	U knjižnici zadržite prst na knjizi, a zatim odaberite „Izbriši knjigu“.
+No server yet	Još nema poslužitelja
+Add your OPDS catalogue address first.	Najprije dodajte adresu OPDS kataloga.
+Choose a shorter name.	Odaberite kraći naziv.
+The first %d matches	Prvih %d rezultata
+%d match	%d rezultat
+%d matches	Rezultati: %d
+The address starts with http:// or https://	Adresa počinje s http:// ili https://
+Not encrypted	Nije šifrirano
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	Ova adresa koristi http, pa svatko na vašoj mreži može pročitati vaše korisničko ime i lozinku. Koristite https ako ga vaš poslužitelj podržava.
+A Wi-Fi password has 8 to 63 characters.	Lozinka za Wi-Fi ima od 8 do 63 znaka.
+Turning Wi-Fi off	Isključivanje Wi-Fi veze
+Turning Wi-Fi on	Uključivanje Wi-Fi veze
+Deleting	Brisanje
+Couldn't delete this book	Knjigu nije moguće izbrisati
+The file could not be removed.	Datoteku nije bilo moguće ukloniti.
+Checking recovery	Provjera particije za oporavak
+Can't reset	Vraćanje nije moguće
+The recovery partition doesn't look complete, so nothing was erased.	Particija za oporavak ne izgleda potpuno, pa ništa nije izbrisano.
+Forgetting	Zaboravljanje
+Disconnecting	Prekidanje veze
+Saved to ink/notes, as plain text.	Spremljeno u ink/notes kao običan tekst.
+Learn	Nauči
+Ignores capitals and accents	Zanemaruje velika slova i dijakritičke znakove
+Out of memory.	Nema dovoljno memorije.
+Leave blank to remove.	Ostavite prazno za uklanjanje.
+Remove %.200s from this Kobo? Your notes are kept.	Ukloniti %.200s s ovog uređaja? Bilješke ostaju sačuvane.
+You're connected to this network.	Povezani ste s ovom mrežom.
+This network is saved.	Ova mreža je spremljena.
+Low battery	Baterija je slaba
+Connect power now. ink will shut down in 30 seconds.	Odmah priključite napajanje. ink će se isključiti za 30 sekundi.
+Please connect your Kobo to power.	Priključite Kobo na napajanje.
+Showing the translation	Prikazuje se prijevod
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	Za izvornik dodirnite jezik u podnožju, a zatim zadržite prst na riječi za definiciju, isticanje, bilješku ili objašnjenje.
+Calibrate touch: point %d of 4	Kalibracija dodira: točka %d od 4
+Tap the centre of the cross.	Dodirnite središte križića.
+Accurate to within %.0f pixels.	Točnost: do %.0f piksela.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	Dodiri se nisu poklopili pa dodir nije promijenjen. Pokušajte ponovno iz izbornika Postavke.
+Calibration saved	Kalibracija je spremljena
+Calibration not saved	Kalibracija nije spremljena
+Title or author	Naslov ili autor
+%d book	%d knjiga
+%d books	Knjige: %d
+View   ·   %d of %d	Prikaz   ·   %d od %d
+No books match that search.	Nijedna knjiga ne odgovara pretrazi.
+Your library is empty	Knjižnica je prazna
+Connect over USB from Settings and copy books across.	Otvorite Postavke, povežite se putem USB-a i kopirajte knjige.
+%d of	%d od
+Text	Tekst
+Go to	Idi na
+Font	Font
+Line spacing	Prored
+Margins	Margine
+Text weight	Debljina teksta
+Justified text	Obostrano poravnanje
+Hyphenation	Rastavljanje riječi
+%d suggested fix	%d predloženi ispravak
+%d suggested fixes	Predloženi ispravci: %d
+Apply	Primijeni
+Thinking…	Razmišljanje…
+Back to book	Natrag na knjigu
+Brightness	Svjetlina
+Natural light	Prirodno svjetlo
+Auto, follows the time of day	Automatski, prema dobu dana
+Warmth %d of 10	Toplina %d od 10
+Auto	Automatski
+Go to page	Idi na stranicu
+Page %d of %d  ·  %d%%	Stranica %d od %d  ·  %d%%
+Back to page %d	Natrag na stranicu %d
+Remove bookmark	Ukloni oznaku
+Bookmark page	Označi stranicu
+Previous	Prethodno
+Contents	Sadržaj
+Next	Sljedeće
+Bookmarks	Oznake
+Fit width	Po širini
+Zoom 2x	Uvećanje 2x
+Fit page	Stranica
+Right to left	Zdesna
+Left to right	Slijeva
+Notes & bookmarks	Bilješke i oznake
+Notes & bookmarks (%d)	Bilješke i oznake (%d)
+Open Go to and choose Bookmark page to save a place.	Za spremanje mjesta otvorite „Idi na“ i odaberite „Označi stranicu“.
+This book has no chapter list. Use the slider on the Go to sheet.	Ova knjiga nema popis poglavlja. Koristite klizač u izborniku „Idi na“.
+Saved	Spremljeno
+Scan again	Traži ponovno
+space	razmak
+Done	Gotovo
+Back to Licences	Natrag na Licence
+A recap with no spoilers	Sažetak bez spojlera
+*Highlights digest	*Sažetak isticanja
+Your highlights, summarised	Vaša isticanja, ukratko
+Translation	Prijevod
+Sleeping. Press the power button to wake.	U mirovanju. Za buđenje pritisnite tipku za uključivanje.
+Sleeping	U mirovanju
+Press the power button to wake	Za buđenje pritisnite tipku za uključivanje
+Connected to computer	Povezano s računalom

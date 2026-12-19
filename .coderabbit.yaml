@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# SPDX-License-Identifier: GPL-3.0-or-later
+# CodeRabbit reads AGENTS.md on its own, so the rules live there. This only adds where to look hardest.
+language: en-GB
+reviews:
+  profile: chill
+  high_level_summary: true
+  poem: false
+  sequence_diagrams: false
+  collapse_walkthrough: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!docs/screens/**"
+    - "!assets/**"
+    - "!i18n/*.tsv"
+  path_instructions:
+    - path: "src/**"
+      instructions: |
+        ink runs as root on an e-reader, and EPUB, PDF, CBZ, OPDS, network and AI responses and files on USB storage
+        are hostile. Check bounds and sizes before every copy, allocation and index, and size arithmetic for overflow.
+        A path from a book must stay inside its directory. Flag anything that logs keys, Wi-Fi passwords, OPDS URLs or
+        keyboard tap positions, and any interface text not wrapped in L() or N_().
+    - path: "tools/*.sh"
+      instructions: |
+        These scripts run on the device as root, some at boot. A mistake can brick it: check that they back out and
+        leave stock boot untouched when something is unexpected, clean up /tmp, and never use reboot -f.

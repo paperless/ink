@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Hindi: ink's interface
+Recommended	सुझाया गया
+Lovely, likely overkill	बढ़िया, शायद ज़रूरत से ज़्यादा
+Superb, likely overkill	शानदार, शायद ज़रूरत से ज़्यादा
+A luxury for most books	ज़्यादातर किताबों के लिए महँगा शौक़
+Recent	हाल के
+Title	शीर्षक
+Author	लेखक
+Progress	प्रगति
+All books	सभी किताबें
+Unread	बिना पढ़ी
+Reading	पढ़ रहे हैं
+Finished	पूरी हुई
+Favourites	पसंदीदा
+History	इतिहास
+Collection	कलेक्शन
+Automatic	अपने-आप
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	लाइब्रेरी की सीमा पूरी हो गई। %d किताबें दिख रही हैं।
+Off	बंद
+Starting Wi-Fi…	Wi-Fi शुरू हो रहा है…
+Connected to %s  ·  %s	%s से कनेक्ट है  ·  %s
+Connected to %s, getting an address…	%s से कनेक्ट है, पता लिया जा रहा है…
+Not connected	कनेक्ट नहीं है
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	यह आपकी किताब के अंश, आपकी कुंजी से, आपके चुने प्रोवाइडर को भेजता है। इसे सिर्फ़ पब्लिक डोमेन किताबों या ऐसे दस्तावेज़ों पर इस्तेमाल करें जिनका इस तरह इस्तेमाल करने का आपको अधिकार है।
+Compact	कम
+Normal	सामान्य
+Relaxed	ज़्यादा
+Narrow	पतले
+Wide	चौड़े
+Opening	खुल रही है
+Can't open this book	यह किताब नहीं खुल रही
+The file is damaged, protected or unsupported.	फ़ाइल खराब है, लॉक है या समर्थित नहीं है।
+%ldh %ldm	%ld घं %ld मि
+%ld min	%ld मिनट
+%s today	आज %s
+Looking for networks	नेटवर्क ढूँढ़ रहे हैं
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	आपकी कुंजी स्वीकार नहीं हुई। इसे बदलने के लिए, USB से ink/%s में नई कुंजी रखें।%s
+Note	नोट
+Highlight	हाइलाइट
+Selection	चुना गया टेक्स्ट
+English	अंग्रेज़ी
+Portuguese	पुर्तगाली
+Spanish	स्पेनिश
+French	फ़्रेंच
+German	जर्मन
+Italian	इतालवी
+Dutch	डच
+Swedish	स्वीडिश
+Danish	डेनिश
+Norwegian	नॉर्वेजियन
+Finnish	फ़िनिश
+Russian	रूसी
+Ukrainian	यूक्रेनियन
+Polish	पोलिश
+Czech	चेक
+Romanian	रोमानियाई
+Turkish	तुर्की
+Vietnamese	वियतनामी
+Greek	यूनानी
+Hebrew	हिब्रू
+Arabic	अरबी
+Persian	फ़ारसी
+Urdu	उर्दू
+Chinese (Simplified)	चीनी (सरलीकृत)
+Chinese (Traditional)	चीनी (पारंपरिक)
+Japanese	जापानी
+Korean	कोरियाई
+Hindi	हिन्दी
+Bengali	बांग्ला
+Marathi	मराठी
+Telugu	तेलुगु
+Tamil	तमिल
+Gujarati	गुजराती
+Kannada	कन्नड़
+Malayalam	मलयालम
+Punjabi	पंजाबी
+Odia	ओड़िया
+Bulgarian	बल्गेरियाई
+Serbian (Cyrillic)	सर्बियाई (सिरिलिक)
+Serbian (Latin)	सर्बियाई (लैटिन)
+Croatian	क्रोएशियाई
+Bosnian	बोस्नियाई
+Slovenian	स्लोवेनियाई
+Slovak	स्लोवाक
+Macedonian	मैसेडोनियाई
+Belarusian	बेलारूसी
+Hungarian	हंगेरियाई
+Lithuanian	लिथुआनियाई
+Latvian	लातवियाई
+Estonian	एस्टोनियाई
+Albanian	अल्बानियाई
+Icelandic	आइसलैंडिक
+Irish	आयरिश
+Welsh	वेल्श
+Scottish Gaelic	स्कॉटिश गेलिक
+Breton	ब्रेटन
+Catalan	कैटलन
+Basque	बास्क
+Galician	गैलिशियन
+Occitan	ऑक्सिटन
+Maltese	माल्टीज़
+Luxembourgish	लग्ज़मबर्गिश
+West Frisian	पश्चिमी फ़्रिसियन
+Faroese	फ़ैरोइज़
+Armenian	आर्मेनियाई
+Georgian	जॉर्जियाई
+Azerbaijani	अज़रबैजानी
+Yiddish	यिडिश
+Latin	लैटिन
+Esperanto	एस्पेरांतो
+Translation stopped	अनुवाद रुक गया
+ Showing the original text.	 मूल टेक्स्ट दिख रहा है।
+The account for this key is out of credit. Showing the original text.	इस कुंजी के खाते में क्रेडिट खत्म हो गया है। मूल टेक्स्ट दिख रहा है।
+Language help	भाषा सहायता
+Needs an API key	API कुंजी चाहिए
+Needs Wi-Fi	Wi-Fi चाहिए
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	पहले ink/anthropic-key.txt या ink/openai-key.txt में API कुंजी जोड़ें।
+This needs Wi-Fi. Turn it on in Settings, then try again.	इसके लिए Wi-Fi चाहिए। सेटिंग्स में इसे चालू करें, फिर दोबारा कोशिश करें।
+Up to page %d, with no spoilers	पेज %d तक, बिना स्पॉइलर
+Catch me up	अब तक की कहानी
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s इसमें आपके पढ़े सभी %d पेज शामिल हैं, लगभग %ld,000 टोकन, और इस पेज के आगे का कुछ नहीं।
+Highlights digest	हाइलाइट्स का सार
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	पहले कम से कम 3 हाइलाइट या नोट सेव करें। जोड़ने के लिए पढ़ते समय किसी शब्द को दबाकर रखें।
+Your latest highlight is too long to send.	आपका नया हाइलाइट भेजने के लिए बहुत लंबा है।
+From %d highlight	%d हाइलाइट से
+From %d highlights	%d हाइलाइट्स से
+Fix my library	लाइब्रेरी ठीक करें
+There are no books to check.	जाँचने के लिए कोई किताब नहीं है।
+Checking titles and authors. No book text is sent.	शीर्षक और लेखक जाँच रहे हैं। किताब का टेक्स्ट नहीं भेजा जाता।
+Was: %s  ·  %s	पहले: %s  ·  %s
+Your titles and authors all look right.	आपके सभी शीर्षक और लेखक सही लगते हैं।
+Couldn't reach the server. Is Wi-Fi on?	सर्वर तक नहीं पहुँच सके। क्या Wi-Fi चालू है?
+The account for this key is out of credit.	इस कुंजी के खाते में क्रेडिट खत्म हो गया है।
+The service is busy. Please try again.	सेवा अभी व्यस्त है। कृपया दोबारा कोशिश करें।
+The model declined to answer this one.	मॉडल ने इसका जवाब देने से मना कर दिया।
+That didn't work. Please try again.	यह नहीं हो पाया। कृपया दोबारा कोशिश करें।
+No server set	कोई सर्वर सेट नहीं
+Checking server	सर्वर जाँच रहे हैं
+Wrong username or password	गलत यूज़रनेम या पासवर्ड
+Couldn't reach the server	सर्वर तक नहीं पहुँच सके
+That address isn't an OPDS catalogue	यह पता OPDS कैटलॉग नहीं है
+Storage is nearly full, sync stopped	स्टोरेज लगभग भर गया, सिंक रुक गया
+Downloading %d of %d: %.200s	डाउनलोड हो रही है %d / %d: %.200s
+%d of %d downloads failed, will retry	%d / %d डाउनलोड नहीं हुए, फिर कोशिश होगी
+Up to date, %d book on server	अप टू डेट, सर्वर पर %d किताब
+Up to date, %d books on server	अप टू डेट, सर्वर पर %d किताबें
+Regular	सामान्य
+Medium	मध्यम
+Dark	गहरा
+Standard	स्टैंडर्ड
+Swapped	उलटा
+Always forward	हमेशा आगे
+Search	खोजें
+%s for “%s”	%s: “%s”
+Back to reading	पढ़ने पर वापस
+Nothing found in this book.	इस किताब में कुछ नहीं मिला।
+%d%%, charging %d mA	%d%%, चार्ज हो रही है %d mA
+%d%%, full %d mA	%d%%, पूरी भरी %d mA
+%d%%, using %d mA	%d%%, खपत %d mA
+%d%%, %d of %d mAh	%d%%, %d / %d mAh
+Unknown	अज्ञात
+Battery %d°  ·  CPU %d°	बैटरी %d°  ·  CPU %d°
+Never	कभी नहीं
+Every page	हर पेज
+Every %d pages	हर %d पेज
+Battery	बैटरी
+Voltage	वोल्टेज
+Battery health	बैटरी की सेहत
+Temperature	तापमान
+Full refresh	पूरा रिफ़्रेश
+Wake history	जागने का इतिहास
+Calibrate touch	टच कैलिब्रेट करें
+Sleep	स्लीप
+Device	डिवाइस
+Live readings from the hardware	हार्डवेयर से लाइव रीडिंग
+Back to Settings	सेटिंग्स पर वापस
+%s  ·  %ld pages	%s  ·  %ld पेज
+Today	आज
+Last 7 days	पिछले 7 दिन
+All time	अब तक
+Days reading	पढ़ने के दिन
+Books finished	पूरी हुई किताबें
+Books in progress	चल रही किताबें
+Clear reading stats	पढ़ने के आँकड़े मिटाएँ
+Reading stats	पढ़ने के आँकड़े
+Counted as you turn pages	पेज पलटने पर गिने जाते हैं
+Cover	कवर
+Power or clock	पावर या घड़ी
+Other	अन्य
+When it woke, how long it slept, what woke it	कब जागा, कितनी देर सोया, किसने जगाया
+Nothing recorded yet	अभी कुछ दर्ज नहीं
+Back to Device	डिवाइस पर वापस
+No key	कुंजी नहीं
+Low	कम
+High	ज़्यादा
+Auto: %s	ऑटो: %s
+Reading with %s	%s से पढ़ रहे हैं
+Add a key to translate and explain	अनुवाद और व्याख्या के लिए कुंजी जोड़ें
+Claude model	Claude मॉडल
+OpenAI model	OpenAI मॉडल
+Use	इस्तेमाल करें
+Claude key	Claude कुंजी
+Set	सेट है
+Not set	सेट नहीं
+OpenAI key	OpenAI कुंजी
+Titles and authors	शीर्षक और लेखक
+AI	AI
+Effort	मेहनत
+Recommended, selected	सुझाया गया, चुना गया
+Selected	चुना गया
+The first is the cheapest, and all most books need.	पहला सबसे सस्ता है, और ज़्यादातर किताबों के लिए काफ़ी है।
+Back to AI	AI पर वापस
+%d of %d	%d / %d
+General	सामान्य
+Wi-Fi	Wi-Fi
+Book sync	किताब सिंक
+Syncing	सिंक हो रहा है
+On	चालू
+Light	लाइट
+Text size	टेक्स्ट साइज़
+USB storage	USB स्टोरेज
+Notes and highlights	नोट्स और हाइलाइट्स
+Restart or power off	रीस्टार्ट या बंद करें
+Unavailable	उपलब्ध नहीं
+Incomplete	अधूरा
+Cache	कैश
+Some files could not be removed.	कुछ फ़ाइलें हटाई नहीं जा सकीं।
+Collections	कलेक्शन
+Books in each collection	हर कलेक्शन में किताबें
+Library options	लाइब्रेरी विकल्प
+Hold a book to organise it	व्यवस्थित करने के लिए किताब को दबाकर रखें
+View	व्यू
+List	सूची
+Covers	कवर
+Clear filters	फ़िल्टर हटाएँ
+Back to library	लाइब्रेरी पर वापस
+Open	खोलें
+Favourite	पसंदीदा
+Yes	हाँ
+No	नहीं
+Status	स्थिति
+Show collection	कलेक्शन दिखाएँ
+None	कोई नहीं
+Publisher	प्रकाशक
+Series	सीरीज़
+Language	भाषा
+Synopsis	सारांश
+Delete book	किताब डिलीट करें
+Translation paused: no Wi-Fi	अनुवाद रुका: Wi-Fi नहीं
+Translation: can't reach the server	अनुवाद: सर्वर तक नहीं पहुँच सके
+Translation failed, will try again	अनुवाद नहीं हुआ, फिर कोशिश होगी
+Translating…	अनुवाद हो रहा है…
+Original	मूल
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB खाली   ·   %d किताबें   ·   ink %s
+Settings	सेटिंग्स
+Bookmark	बुकमार्क
+Tap a book, and the number is how many you've kept	किताब पर टैप करें। संख्या बताती है कि आपने कितने सेव किए हैं
+Nothing yet. Hold a word while reading to highlight it or add a note.	अभी कुछ नहीं। हाइलाइट करने या नोट जोड़ने के लिए पढ़ते समय किसी शब्द को दबाकर रखें।
+%d minutes	%d मिनट
+Time zone	टाइम ज़ोन
+UTC	UTC
+Sleep after	स्लीप का समय
+Page turns	पेज पलटना
+Night mode	नाइट मोड
+Colourful mode	रंगीन मोड
+Delete a book	कोई किताब डिलीट करें
+Resume on startup	चालू होने पर वहीं से पढ़ें
+Factory reset	फ़ैक्टरी रीसेट
+About	जानकारी
+Back to General  ·  page %d of %d	सामान्य पर वापस  ·  पेज %d / %d
+Clocks follow daylight saving. Swipe for more.	घड़ी डेलाइट सेविंग के हिसाब से चलती है। और देखने के लिए स्वाइप करें।
+Back to About  ·  page %d of %d	जानकारी पर वापस  ·  पेज %d / %d
+Back to About	जानकारी पर वापस
+Licences	लाइसेंस
+ink, and the open-source work it is built on	ink, और वह ओपन-सोर्स काम जिस पर यह बना है
+Page %d of %d	पेज %d / %d
+%.1f GB free of %.1f	%.1f GB खाली, कुल %.1f
+Version	वर्शन
+Storage	स्टोरेज
+Books	किताबें
+ink is GPL-3.0-or-later	ink GPL-3.0-or-later है
+Clear cache	कैश साफ़ करें
+Back to General	सामान्य पर वापस
+Back to AI  ·  page %d of %d	AI पर वापस  ·  पेज %d / %d
+Translate pages into this. Swipe for more.	पेजों का इस भाषा में अनुवाद करें। और देखने के लिए स्वाइप करें।
+Swipe for more.	और देखने के लिए स्वाइप करें।
+Server	सर्वर
+Username	यूज़रनेम
+Password	पासवर्ड
+Sync now	अभी सिंक करें
+Waiting for Wi-Fi	Wi-Fi का इंतज़ार
+Add your OPDS catalogue address	अपने OPDS कैटलॉग का पता जोड़ें
+Checks every hour on Wi-Fi. New books appear in your library.	Wi-Fi पर हर घंटे जाँच करता है। नई किताबें आपकी लाइब्रेरी में दिखेंगी।
+Wi-Fi is off.	Wi-Fi बंद है।
+No networks found.	कोई नेटवर्क नहीं मिला।
+Library	लाइब्रेरी
+Password for	पासवर्ड:
+Catalogue address	कैटलॉग का पता
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	अब आप किताबें कॉपी कर सकते हैं। अपने कंप्यूटर पर Kobo को इजेक्ट करें, फिर “हो गया” पर टैप करें या केबल निकाल दें।
+Menu	मेन्यू
+Size %d of %d	साइज़ %d / %d
+Remove	हटाएँ
+Edit note	नोट बदलें
+Add note	नोट जोड़ें
+*Learn	*सीखें
+Select paragraph	पूरा पैराग्राफ़ चुनें
+%lld min left in book	किताब में %lld मिनट बाकी
+%lld min left in chapter	अध्याय में %lld मिनट बाकी
+Not now	अभी नहीं
+*Send	*भेजें
+Translate pages	पेजों का अनुवाद करें
+Factory reset?	फ़ैक्टरी रीसेट करें?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	इससे आपकी सभी किताबें, नोट्स और सेटिंग्स मिट जाएँगी, और रिकवरी से सिस्टम फिर से इंस्टॉल होगा।
+Cancel	रद्द करें
+Continue	जारी रखें
+Erase everything?	सब कुछ मिटाएँ?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	इसे वापस नहीं किया जा सकता। जो रखना है, पहले उसकी कॉपी बना लें। इसमें कुछ मिनट लगते हैं, फिर Kobo बंद हो जाता है।
+Erase	मिटाएँ
+Clear cache?	कैश साफ़ करें?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	निकाले गए पेज, कवर, सार और अनुवाद हट जाएँगे। दोबारा अनुवाद करने में पैसे लगते हैं। किताबें, नोट्स और पढ़ने की जगह बनी रहेंगी।
+Clear	साफ़ करें
+Delete this book?	यह किताब डिलीट करें?
+Delete	डिलीट करें
+Welcome back	फिर से स्वागत है
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	कुछ दिन हो गए। अब तक की कहानी का छोटा सा सार चाहिए, बिना स्पॉइलर के?
+*Catch me up	*अब तक की कहानी
+Remove OpenAI key?	OpenAI कुंजी हटाएँ?
+Remove Claude key?	Claude कुंजी हटाएँ?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink यह कुंजी भूल जाएगा। जब तक आप इसे अपने खाते में रद्द नहीं करते, यह वहाँ मान्य रहेगी।
+Clear reading stats?	पढ़ने के आँकड़े मिटाएँ?
+This deletes your reading time and pages for every day. Your books and places are kept.	इससे हर दिन का पढ़ने का समय और पेज मिट जाएँगे। आपकी किताबें और पढ़ने की जगह बनी रहेंगी।
+Restart or power off?	रीस्टार्ट या बंद करें?
+Your place in the book is saved. Tap outside this box to cancel.	किताब में आपकी जगह सेव है। रद्द करने के लिए इस बॉक्स के बाहर टैप करें।
+Restart	रीस्टार्ट करें
+Power off	बंद करें
+Connect to computer?	कंप्यूटर से कनेक्ट करें?
+Your books can't be read here while the Kobo is connected.	Kobo कनेक्ट रहने तक यहाँ किताबें नहीं पढ़ी जा सकतीं।
+Connect	कनेक्ट करें
+OK	ठीक है
+Forget	भूल जाएँ
+Disconnect	डिस्कनेक्ट करें
+Powering off	बंद हो रहा है
+Restarting	रीस्टार्ट हो रहा है
+Couldn't restart yet	अभी रीस्टार्ट नहीं हो सका
+Something is still writing to storage. Wait a moment and try again.	स्टोरेज में अभी भी कुछ लिखा जा रहा है। थोड़ा रुककर दोबारा कोशिश करें।
+Shutdown cancelled	बंद करना रद्द हुआ
+The system is still writing. Please try again.	सिस्टम अभी भी लिख रहा है। कृपया दोबारा कोशिश करें।
+Updating library	लाइब्रेरी अपडेट हो रही है
+API key saved	API कुंजी सेव हुई
+It's now stored in the Kobo's system, and the file is gone from storage.	अब यह Kobo के सिस्टम में रखी है, और फ़ाइल स्टोरेज से हटा दी गई है।
+API keys	API कुंजियाँ
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	USB से कनेक्ट करें और हर कुंजी को एक लाइन में ink/anthropic-key.txt या ink/openai-key.txt में रखें। ink उसे सेव करके फ़ाइल डिलीट कर देता है।
+Connecting	कनेक्ट हो रहा है
+Couldn't connect	कनेक्ट नहीं हो सका
+Check the password and try again.	पासवर्ड जाँचें और दोबारा कोशिश करें।
+The network didn't respond.	नेटवर्क ने जवाब नहीं दिया।
+For example https://books.example.com/opds	उदाहरण: https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	लाइब्रेरी में किसी किताब को दबाकर रखें, फिर “किताब डिलीट करें” चुनें।
+No server yet	अभी कोई सर्वर नहीं
+Add your OPDS catalogue address first.	पहले अपने OPDS कैटलॉग का पता जोड़ें।
+Choose a shorter name.	छोटा नाम चुनें।
+The first %d matches	पहले %d नतीजे
+%d match	%d नतीजा
+%d matches	%d नतीजे
+The address starts with http:// or https://	पता http:// या https:// से शुरू होता है
+Not encrypted	एन्क्रिप्टेड नहीं
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	यह पता http इस्तेमाल करता है, इसलिए आपके नेटवर्क पर कोई भी आपका यूज़रनेम और पासवर्ड पढ़ सकता है। अगर आपके सर्वर में https है, तो वही इस्तेमाल करें।
+A Wi-Fi password has 8 to 63 characters.	Wi-Fi पासवर्ड में 8 से 63 अक्षर होते हैं।
+Turning Wi-Fi off	Wi-Fi बंद हो रहा है
+Turning Wi-Fi on	Wi-Fi चालू हो रहा है
+Deleting	डिलीट हो रही है
+Couldn't delete this book	यह किताब डिलीट नहीं हो सकी
+The file could not be removed.	फ़ाइल हटाई नहीं जा सकी।
+Checking recovery	रिकवरी जाँच रहे हैं
+Can't reset	रीसेट नहीं हो सकता
+The recovery partition doesn't look complete, so nothing was erased.	रिकवरी पार्टीशन पूरा नहीं लगता, इसलिए कुछ भी नहीं मिटाया गया।
+Forgetting	भूल रहे हैं
+Disconnecting	डिस्कनेक्ट हो रहा है
+Saved to ink/notes, as plain text.	ink/notes में सादे टेक्स्ट के रूप में सेव हुआ।
+Learn	सीखें
+Ignores capitals and accents	बड़े-छोटे अक्षरों और एक्सेंट पर ध्यान नहीं देता
+Out of memory.	मेमोरी खत्म हो गई।
+Leave blank to remove.	हटाने के लिए खाली छोड़ें।
+Remove %.200s from this Kobo? Your notes are kept.	%.200s को इस Kobo से हटाएँ? आपके नोट्स बने रहेंगे।
+You're connected to this network.	आप इस नेटवर्क से कनेक्ट हैं।
+This network is saved.	यह नेटवर्क सेव है।
+Low battery	बैटरी कम है
+Connect power now. ink will shut down in 30 seconds.	अभी चार्जर लगाएँ। ink 30 सेकंड में बंद हो जाएगा।
+Please connect your Kobo to power.	कृपया अपने Kobo को चार्जर से लगाएँ।
+Showing the translation	अनुवाद दिख रहा है
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	मूल के लिए नीचे भाषा के नाम पर टैप करें, फिर किसी शब्द का अर्थ देखने, हाइलाइट करने, नोट लिखने या समझने के लिए उसे दबाकर रखें।
+Calibrate touch: point %d of 4	टच कैलिब्रेट करें: पॉइंट %d / 4
+Tap the centre of the cross.	क्रॉस के बीच में टैप करें।
+Accurate to within %.0f pixels.	%.0f पिक्सेल तक सटीक।
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	वे टैप मेल नहीं खाए, इसलिए टच नहीं बदला। सेटिंग्स से दोबारा कोशिश करें।
+Calibration saved	कैलिब्रेशन सेव हुआ
+Calibration not saved	कैलिब्रेशन सेव नहीं हुआ
+Title or author	शीर्षक या लेखक
+%d book	%d किताब
+%d books	%d किताबें
+View   ·   %d of %d	व्यू   ·   %d / %d
+No books match that search.	इस खोज से कोई किताब नहीं मिली।
+Your library is empty	आपकी लाइब्रेरी खाली है
+Connect over USB from Settings and copy books across.	सेटिंग्स से USB पर कनेक्ट करें और किताबें कॉपी करें।
+%d of	%d /
+Text	टेक्स्ट
+Go to	यहाँ जाएँ
+Font	फ़ॉन्ट
+Line spacing	लाइन स्पेसिंग
+Margins	मार्जिन
+Text weight	टेक्स्ट की मोटाई
+Justified text	जस्टिफ़ाइड टेक्स्ट
+Hyphenation	हाइफ़नेशन
+%d suggested fix	%d सुझाया गया सुधार
+%d suggested fixes	%d सुझाए गए सुधार
+Apply	लागू करें
+Thinking…	सोच रहा है…
+Back to book	किताब पर वापस
+Brightness	चमक
+Natural light	नैचुरल लाइट
+Auto, follows the time of day	ऑटो, दिन के समय के हिसाब से
+Warmth %d of 10	गर्माहट %d / 10
+Auto	ऑटो
+Go to page	पेज पर जाएँ
+Page %d of %d  ·  %d%%	पेज %d / %d  ·  %d%%
+Back to page %d	पेज %d पर वापस
+Remove bookmark	बुकमार्क हटाएँ
+Bookmark page	पेज बुकमार्क करें
+Previous	पिछला
+Contents	विषय-सूची
+Next	अगला
+Bookmarks	बुकमार्क
+Fit width	चौड़ाई में फ़िट
+Zoom 2x	2x ज़ूम
+Fit page	पेज में फ़िट
+Right to left	दाएँ से बाएँ
+Left to right	बाएँ से दाएँ
+Notes & bookmarks	नोट्स और बुकमार्क
+Notes & bookmarks (%d)	नोट्स और बुकमार्क (%d)
+Open Go to and choose Bookmark page to save a place.	जगह सेव करने के लिए “यहाँ जाएँ” खोलें और “पेज बुकमार्क करें” चुनें।
+This book has no chapter list. Use the slider on the Go to sheet.	इस किताब में अध्यायों की सूची नहीं है। “यहाँ जाएँ” में स्लाइडर इस्तेमाल करें।
+Saved	सेव है
+Scan again	फिर से स्कैन करें
+space	स्पेस
+Done	हो गया
+Back to Licences	लाइसेंस पर वापस
+A recap with no spoilers	बिना स्पॉइलर के सार
+*Highlights digest	*हाइलाइट्स का सार
+Your highlights, summarised	आपके हाइलाइट्स, संक्षेप में
+Translation	अनुवाद
+Sleeping. Press the power button to wake.	स्लीप में है। जगाने के लिए पावर बटन दबाएँ।
+Sleeping	स्लीप में
+Press the power button to wake	जगाने के लिए पावर बटन दबाएँ
+Connected to computer	कंप्यूटर से कनेक्टेड

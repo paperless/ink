@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Korean: ink's interface
+Recommended	추천
+Lovely, likely overkill	훌륭하지만 대개 과해요
+Superb, likely overkill	최고지만 대개 과해요
+A luxury for most books	대부분의 책에는 사치예요
+Recent	최근
+Title	제목
+Author	저자
+Progress	진행률
+All books	모든 책
+Unread	읽지 않음
+Reading	읽는 중
+Finished	다 읽음
+Favourites	즐겨찾기
+History	기록
+Collection	컬렉션
+Automatic	자동
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	서재 한도에 도달했어요. 책 %d권을 표시해요.
+Off	끔
+Starting Wi-Fi…	Wi-Fi 켜는 중…
+Connected to %s  ·  %s	%s에 연결됨  ·  %s
+Connected to %s, getting an address…	%s에 연결됨, 주소 받는 중…
+Not connected	연결 안 됨
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	내 키를 사용해 책의 일부를 선택한 제공업체로 보내요. 퍼블릭 도메인 책이나 이렇게 사용할 권리가 있는 문서에만 사용하세요.
+Compact	좁게
+Normal	보통
+Relaxed	넓게
+Narrow	좁음
+Wide	넓음
+Opening	여는 중
+Can't open this book	이 책을 열 수 없어요
+The file is damaged, protected or unsupported.	파일이 손상되었거나 보호되어 있거나 지원되지 않는 형식이에요.
+%ldh %ldm	%ld시간 %ld분
+%ld min	%ld분
+%s today	오늘 %s
+Looking for networks	네트워크 찾는 중
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	키가 거부되었어요. 바꾸려면 USB로 새 키를 ink/%s에 넣으세요.%s
+Note	메모
+Highlight	하이라이트
+Selection	선택한 텍스트
+English	영어
+Portuguese	포르투갈어
+Spanish	스페인어
+French	프랑스어
+German	독일어
+Italian	이탈리아어
+Dutch	네덜란드어
+Swedish	스웨덴어
+Danish	덴마크어
+Norwegian	노르웨이어
+Finnish	핀란드어
+Russian	러시아어
+Ukrainian	우크라이나어
+Polish	폴란드어
+Czech	체코어
+Romanian	루마니아어
+Turkish	튀르키예어
+Vietnamese	베트남어
+Greek	그리스어
+Hebrew	히브리어
+Arabic	아랍어
+Persian	페르시아어
+Urdu	우르두어
+Chinese (Simplified)	중국어(간체)
+Chinese (Traditional)	중국어(번체)
+Japanese	일본어
+Korean	한국어
+Hindi	힌디어
+Bengali	벵골어
+Marathi	마라티어
+Telugu	텔루구어
+Tamil	타밀어
+Gujarati	구자라트어
+Kannada	칸나다어
+Malayalam	말라얄람어
+Punjabi	펀자브어
+Odia	오리야어
+Bulgarian	불가리아어
+Serbian (Cyrillic)	세르비아어(키릴 문자)
+Serbian (Latin)	세르비아어(로마자)
+Croatian	크로아티아어
+Bosnian	보스니아어
+Slovenian	슬로베니아어
+Slovak	슬로바키아어
+Macedonian	마케도니아어
+Belarusian	벨라루스어
+Hungarian	헝가리어
+Lithuanian	리투아니아어
+Latvian	라트비아어
+Estonian	에스토니아어
+Albanian	알바니아어
+Icelandic	아이슬란드어
+Irish	아일랜드어
+Welsh	웨일스어
+Scottish Gaelic	스코틀랜드 게일어
+Breton	브르타뉴어
+Catalan	카탈루냐어
+Basque	바스크어
+Galician	갈리시아어
+Occitan	오크어
+Maltese	몰타어
+Luxembourgish	룩셈부르크어
+West Frisian	서프리지아어
+Faroese	페로어
+Armenian	아르메니아어
+Georgian	조지아어
+Azerbaijani	아제르바이잔어
+Yiddish	이디시어
+Latin	라틴어
+Esperanto	에스페란토
+Translation stopped	번역이 중단되었어요
+ Showing the original text.	 원문을 표시해요.
+The account for this key is out of credit. Showing the original text.	이 키의 계정에 크레딧이 부족해요. 원문을 표시해요.
+Language help	언어 도우미
+Needs an API key	API 키 필요
+Needs Wi-Fi	Wi-Fi 필요
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	먼저 ink/anthropic-key.txt 또는 ink/openai-key.txt에 API 키를 추가하세요.
+This needs Wi-Fi. Turn it on in Settings, then try again.	Wi-Fi가 필요해요. ‘설정’에서 켠 다음 다시 시도하세요.
+Up to page %d, with no spoilers	%d페이지까지, 스포일러 없이
+Catch me up	지난 줄거리
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s 지금까지 읽은 %d페이지 전체(약 %ld,000토큰)가 대상이고, 이 페이지 뒤의 내용은 포함하지 않아요.
+Highlights digest	하이라이트 요약
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	먼저 하이라이트나 메모를 3개 이상 저장하세요. 읽는 중에 단어를 길게 누르면 추가할 수 있어요.
+Your latest highlight is too long to send.	최근 하이라이트가 너무 길어서 보낼 수 없어요.
+From %d highlight	하이라이트 %d개 기준
+From %d highlights	하이라이트 %d개 기준
+Fix my library	서재 바로잡기
+There are no books to check.	확인할 책이 없어요.
+Checking titles and authors. No book text is sent.	제목과 저자를 확인하고 있어요. 책 본문은 보내지 않아요.
+Was: %s  ·  %s	이전: %s  ·  %s
+Your titles and authors all look right.	제목과 저자가 모두 올바른 것 같아요.
+Couldn't reach the server. Is Wi-Fi on?	서버에 연결할 수 없어요. Wi-Fi가 켜져 있나요?
+The account for this key is out of credit.	이 키의 계정에 크레딧이 부족해요.
+The service is busy. Please try again.	서비스가 혼잡해요. 다시 시도하세요.
+The model declined to answer this one.	모델이 이 질문에 답하지 않았어요.
+That didn't work. Please try again.	제대로 되지 않았어요. 다시 시도하세요.
+No server set	서버 미설정
+Checking server	서버 확인 중
+Wrong username or password	사용자 이름 또는 비밀번호가 틀려요
+Couldn't reach the server	서버에 연결할 수 없어요
+That address isn't an OPDS catalogue	이 주소는 OPDS 카탈로그가 아니에요
+Storage is nearly full, sync stopped	저장 공간이 거의 가득 차서 동기화를 멈췄어요
+Downloading %d of %d: %.200s	다운로드 중 %d / %d: %.200s
+%d of %d downloads failed, will retry	다운로드 실패 %d / %d건, 다시 시도할게요
+Up to date, %d book on server	최신 상태예요. 서버에 책 %d권
+Up to date, %d books on server	최신 상태예요. 서버에 책 %d권
+Regular	보통
+Medium	중간
+Dark	진하게
+Standard	기본
+Swapped	좌우 바꿈
+Always forward	항상 다음으로
+Search	검색
+%s for “%s”	%s: “%s”
+Back to reading	읽기로 돌아가기
+Nothing found in this book.	이 책에서 찾지 못했어요.
+%d%%, charging %d mA	%d%%, 충전 중 %d mA
+%d%%, full %d mA	%d%%, 완충 %d mA
+%d%%, using %d mA	%d%%, 사용 중 %d mA
+%d%%, %d of %d mAh	%d%%, %d / %d mAh
+Unknown	알 수 없음
+Battery %d°  ·  CPU %d°	배터리 %d°  ·  CPU %d°
+Never	안 함
+Every page	매 페이지
+Every %d pages	%d페이지마다
+Battery	배터리
+Voltage	전압
+Battery health	배터리 상태
+Temperature	온도
+Full refresh	전체 새로고침
+Wake history	절전 해제 기록
+Calibrate touch	터치 보정
+Sleep	절전
+Device	기기
+Live readings from the hardware	하드웨어 실시간 측정값
+Back to Settings	설정으로 돌아가기
+%s  ·  %ld pages	%s  ·  %ld페이지
+Today	오늘
+Last 7 days	최근 7일
+All time	전체 기간
+Days reading	읽은 날
+Books finished	다 읽은 책
+Books in progress	읽는 중인 책
+Clear reading stats	독서 통계 지우기
+Reading stats	독서 통계
+Counted as you turn pages	페이지를 넘길 때마다 기록해요
+Cover	커버
+Power or clock	전원 버튼 또는 타이머
+Other	기타
+When it woke, how long it slept, what woke it	깨어난 시각, 절전 시간, 깨운 원인
+Nothing recorded yet	아직 기록이 없어요
+Back to Device	기기로 돌아가기
+No key	키 없음
+Low	낮음
+High	높음
+Auto: %s	자동: %s
+Reading with %s	사용 중: %s
+Add a key to translate and explain	번역과 설명을 쓰려면 키를 추가하세요
+Claude model	Claude 모델
+OpenAI model	OpenAI 모델
+Use	사용
+Claude key	Claude 키
+Set	설정됨
+Not set	설정 안 됨
+OpenAI key	OpenAI 키
+Titles and authors	제목과 저자
+AI	AI
+Effort	사고 수준
+Recommended, selected	추천, 선택됨
+Selected	선택됨
+The first is the cheapest, and all most books need.	첫 번째가 가장 저렴하고, 대부분의 책에는 이걸로 충분해요.
+Back to AI	AI로 돌아가기
+%d of %d	%d / %d
+General	일반
+Wi-Fi	Wi-Fi
+Book sync	도서 동기화
+Syncing	동기화 중
+On	켬
+Light	조명
+Text size	글자 크기
+USB storage	USB 저장소
+Notes and highlights	메모와 하이라이트
+Restart or power off	다시 시작 또는 전원 끄기
+Unavailable	사용할 수 없음
+Incomplete	불완전
+Cache	캐시
+Some files could not be removed.	일부 파일을 삭제하지 못했어요.
+Collections	컬렉션
+Books in each collection	컬렉션별 책
+Library options	서재 옵션
+Hold a book to organise it	책을 길게 눌러 정리하세요
+View	보기
+List	목록
+Covers	표지
+Clear filters	필터 지우기
+Back to library	서재로 돌아가기
+Open	열기
+Favourite	즐겨찾기
+Yes	예
+No	아니요
+Status	상태
+Show collection	컬렉션 보기
+None	없음
+Publisher	출판사
+Series	시리즈
+Language	언어
+Synopsis	책 소개
+Delete book	책 삭제
+Translation paused: no Wi-Fi	번역 일시 중지: Wi-Fi 없음
+Translation: can't reach the server	번역: 서버에 연결할 수 없어요
+Translation failed, will try again	번역 실패, 다시 시도할게요
+Translating…	번역 중…
+Original	원문
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB 남음   ·   책 %d권   ·   ink %s
+Settings	설정
+Bookmark	북마크
+Tap a book, and the number is how many you've kept	책을 탭하세요. 숫자는 저장한 개수예요
+Nothing yet. Hold a word while reading to highlight it or add a note.	아직 없어요. 읽는 중에 단어를 길게 누르면 하이라이트나 메모를 추가할 수 있어요.
+%d minutes	%d분
+Time zone	시간대
+UTC	UTC
+Sleep after	자동 절전
+Page turns	페이지 넘기기
+Night mode	야간 모드
+Colourful mode	컬러풀 모드
+Delete a book	책 삭제하기
+Resume on startup	시작할 때 이어 읽기
+Factory reset	공장 초기화
+About	정보
+Back to General  ·  page %d of %d	일반으로 돌아가기  ·  %d / %d페이지
+Clocks follow daylight saving. Swipe for more.	시계는 서머타임을 따라요. 밀어서 더 보기.
+Back to About  ·  page %d of %d	정보로 돌아가기  ·  %d / %d페이지
+Back to About	정보로 돌아가기
+Licences	라이선스
+ink, and the open-source work it is built on	ink와 그 바탕이 된 오픈 소스
+Page %d of %d	%d / %d페이지
+%.1f GB free of %.1f	%.1f GB 남음 / %.1f GB
+Version	버전
+Storage	저장 공간
+Books	책
+ink is GPL-3.0-or-later	ink의 라이선스는 GPL-3.0-or-later
+Clear cache	캐시 지우기
+Back to General	일반으로 돌아가기
+Back to AI  ·  page %d of %d	AI로 돌아가기  ·  %d / %d페이지
+Translate pages into this. Swipe for more.	페이지를 이 언어로 번역해요. 밀어서 더 보기.
+Swipe for more.	밀어서 더 보기.
+Server	서버
+Username	사용자 이름
+Password	비밀번호
+Sync now	지금 동기화
+Waiting for Wi-Fi	Wi-Fi 기다리는 중
+Add your OPDS catalogue address	OPDS 카탈로그 주소를 추가하세요
+Checks every hour on Wi-Fi. New books appear in your library.	Wi-Fi에 연결되면 1시간마다 확인해요. 새 책은 서재에 표시돼요.
+Wi-Fi is off.	Wi-Fi가 꺼져 있어요.
+No networks found.	네트워크를 찾지 못했어요.
+Library	서재
+Password for	Wi-Fi 비밀번호
+Catalogue address	카탈로그 주소
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	이제 책을 복사할 수 있어요. 컴퓨터에서 Kobo를 꺼낸 다음 ‘완료’를 탭하거나 케이블을 뽑으세요.
+Menu	메뉴
+Size %d of %d	크기 %d / %d
+Remove	삭제
+Edit note	메모 편집
+Add note	메모 추가
+*Learn	*배우기
+Select paragraph	문단 선택
+%lld min left in book	책 끝까지 %lld분
+%lld min left in chapter	장 끝까지 %lld분
+Not now	나중에
+*Send	*보내기
+Translate pages	페이지 번역
+Factory reset?	공장 초기화할까요?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	책, 메모, 설정이 모두 지워지고 복구 영역에서 시스템을 다시 설치해요.
+Cancel	취소
+Continue	계속
+Erase everything?	모두 지울까요?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	되돌릴 수 없어요. 보관할 것은 먼저 복사하세요. 몇 분 걸리며, 그다음 Kobo가 꺼져요.
+Erase	지우기
+Clear cache?	캐시를 지울까요?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	추출한 페이지, 표지, 줄거리 요약, 번역을 삭제해요. 다시 번역하면 비용이 들어요. 책, 메모, 읽던 위치는 남아요.
+Clear	지우기
+Delete this book?	이 책을 삭제할까요?
+Delete	삭제
+Welcome back	다시 오셨네요
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	며칠 만이에요. 지금까지의 줄거리를 스포일러 없이 짧게 정리해 드릴까요?
+*Catch me up	*지난 줄거리
+Remove OpenAI key?	OpenAI 키를 삭제할까요?
+Remove Claude key?	Claude 키를 삭제할까요?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink에서 이 키를 지워요. 키는 계정에서 취소하기 전까지 계속 유효해요.
+Clear reading stats?	독서 통계를 지울까요?
+This deletes your reading time and pages for every day. Your books and places are kept.	모든 날짜의 독서 시간과 페이지 수를 삭제해요. 책과 읽던 위치는 남아요.
+Restart or power off?	다시 시작하거나 전원을 끌까요?
+Your place in the book is saved. Tap outside this box to cancel.	읽던 위치는 저장되어 있어요. 취소하려면 이 상자 바깥을 탭하세요.
+Restart	다시 시작
+Power off	전원 끄기
+Connect to computer?	컴퓨터에 연결할까요?
+Your books can't be read here while the Kobo is connected.	연결된 동안에는 Kobo에서 책을 읽을 수 없어요.
+Connect	연결
+OK	확인
+Forget	삭제
+Disconnect	연결 해제
+Powering off	전원 끄는 중
+Restarting	다시 시작하는 중
+Couldn't restart yet	아직 다시 시작할 수 없어요
+Something is still writing to storage. Wait a moment and try again.	아직 저장 공간에 쓰는 중이에요. 잠시 후 다시 시도하세요.
+Shutdown cancelled	종료를 취소했어요
+The system is still writing. Please try again.	시스템이 아직 쓰는 중이에요. 다시 시도하세요.
+Updating library	서재 업데이트 중
+API key saved	API 키를 저장했어요
+It's now stored in the Kobo's system, and the file is gone from storage.	키는 이제 Kobo 시스템에 저장되었고, 저장 공간의 파일은 삭제됐어요.
+API keys	API 키
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	USB로 연결하고 각 키를 한 줄로 ink/anthropic-key.txt 또는 ink/openai-key.txt에 넣으세요. ink가 키를 보관하고 파일을 삭제해요.
+Connecting	연결 중
+Couldn't connect	연결할 수 없어요
+Check the password and try again.	비밀번호를 확인하고 다시 시도하세요.
+The network didn't respond.	네트워크가 응답하지 않았어요.
+For example https://books.example.com/opds	예: https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	서재에서 책을 길게 누른 다음 ‘책 삭제’를 선택하세요.
+No server yet	아직 서버가 없어요
+Add your OPDS catalogue address first.	먼저 OPDS 카탈로그 주소를 추가하세요.
+Choose a shorter name.	더 짧은 이름을 사용하세요.
+The first %d matches	처음 %d건
+%d match	%d건
+%d matches	%d건
+The address starts with http:// or https://	주소는 http:// 또는 https://로 시작해요
+Not encrypted	암호화되지 않음
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	이 주소는 http를 사용해서 같은 네트워크의 누구나 사용자 이름과 비밀번호를 볼 수 있어요. 서버가 지원하면 https를 사용하세요.
+A Wi-Fi password has 8 to 63 characters.	Wi-Fi 비밀번호는 8~63자예요.
+Turning Wi-Fi off	Wi-Fi 끄는 중
+Turning Wi-Fi on	Wi-Fi 켜는 중
+Deleting	삭제 중
+Couldn't delete this book	이 책을 삭제할 수 없어요
+The file could not be removed.	파일을 삭제하지 못했어요.
+Checking recovery	복구 영역 확인 중
+Can't reset	초기화할 수 없어요
+The recovery partition doesn't look complete, so nothing was erased.	복구 파티션이 완전하지 않은 것 같아서 아무것도 지우지 않았어요.
+Forgetting	삭제 중
+Disconnecting	연결 해제 중
+Saved to ink/notes, as plain text.	ink/notes에 일반 텍스트로 저장했어요.
+Learn	배우기
+Ignores capitals and accents	대소문자와 악센트는 구분하지 않아요
+Out of memory.	메모리가 부족해요.
+Leave blank to remove.	비워 두면 삭제돼요.
+Remove %.200s from this Kobo? Your notes are kept.	이 Kobo에서 ‘%.200s’을(를) 삭제할까요? 메모는 남아요.
+You're connected to this network.	이 네트워크에 연결되어 있어요.
+This network is saved.	이 네트워크는 저장되어 있어요.
+Low battery	배터리 부족
+Connect power now. ink will shut down in 30 seconds.	지금 전원을 연결하세요. 30초 후 ink가 종료돼요.
+Please connect your Kobo to power.	Kobo를 전원에 연결하세요.
+Showing the translation	번역 표시 중
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	원문을 보려면 하단의 언어 이름을 탭하세요. 단어를 길게 누르면 뜻 찾기, 하이라이트, 메모, 설명을 할 수 있어요.
+Calibrate touch: point %d of 4	터치 보정: %d / 4
+Tap the centre of the cross.	십자 표시의 가운데를 탭하세요.
+Accurate to within %.0f pixels.	오차는 %.0f픽셀 이내예요.
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	탭 위치가 맞지 않아 터치 설정을 바꾸지 않았어요. ‘설정’에서 다시 시도하세요.
+Calibration saved	보정을 저장했어요
+Calibration not saved	보정을 저장하지 않았어요
+Title or author	제목 또는 저자
+%d book	책 %d권
+%d books	책 %d권
+View   ·   %d of %d	보기   ·   %d / %d
+No books match that search.	검색과 일치하는 책이 없어요.
+Your library is empty	서재가 비어 있어요
+Connect over USB from Settings and copy books across.	‘설정’에서 USB로 연결해 책을 복사하세요.
+%d of	%d /
+Text	텍스트
+Go to	이동
+Font	글꼴
+Line spacing	줄 간격
+Margins	여백
+Text weight	글자 굵기
+Justified text	양쪽 정렬
+Hyphenation	하이픈 넣기
+%d suggested fix	수정 제안 %d개
+%d suggested fixes	수정 제안 %d개
+Apply	적용
+Thinking…	생각하는 중…
+Back to book	책으로 돌아가기
+Brightness	밝기
+Natural light	자연광
+Auto, follows the time of day	자동, 시간대에 맞춰 조절
+Warmth %d of 10	따뜻함 %d / 10
+Auto	자동
+Go to page	페이지로 이동
+Page %d of %d  ·  %d%%	%d / %d페이지  ·  %d%%
+Back to page %d	%d페이지로 돌아가기
+Remove bookmark	북마크 삭제
+Bookmark page	이 페이지 북마크
+Previous	이전
+Contents	목차
+Next	다음
+Bookmarks	북마크
+Fit width	너비 맞춤
+Zoom 2x	2배 확대
+Fit page	페이지 맞춤
+Right to left	오른쪽부터
+Left to right	왼쪽부터
+Notes & bookmarks	메모와 북마크
+Notes & bookmarks (%d)	메모와 북마크(%d)
+Open Go to and choose Bookmark page to save a place.	‘이동’을 열고 ‘이 페이지 북마크’를 선택하면 위치를 저장할 수 있어요.
+This book has no chapter list. Use the slider on the Go to sheet.	이 책에는 장 목록이 없어요. ‘이동’의 슬라이더를 사용하세요.
+Saved	저장됨
+Scan again	다시 검색
+space	스페이스
+Done	완료
+Back to Licences	라이선스로 돌아가기
+A recap with no spoilers	스포일러 없는 줄거리 요약
+*Highlights digest	*하이라이트 요약
+Your highlights, summarised	내 하이라이트 요약
+Translation	번역
+Sleeping. Press the power button to wake.	절전 중이에요. 전원 버튼을 눌러 깨우세요.
+Sleeping	절전 중
+Press the power button to wake	전원 버튼을 눌러 깨우세요
+Connected to computer	컴퓨터에 연결됨

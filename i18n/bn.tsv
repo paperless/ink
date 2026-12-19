@@ -1,0 +1,456 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Bengali: ink's interface
+Recommended	প্রস্তাবিত
+Lovely, likely overkill	চমৎকার, তবে সম্ভবত বাড়াবাড়ি
+Superb, likely overkill	অসাধারণ, তবে সম্ভবত বাড়াবাড়ি
+A luxury for most books	বেশিরভাগ বইয়ের জন্য বিলাসিতা
+Recent	সাম্প্রতিক
+Title	শিরোনাম
+Author	লেখক
+Progress	অগ্রগতি
+All books	সব বই
+Unread	অপঠিত
+Reading	পড়ছি
+Finished	শেষ
+Favourites	প্রিয়
+History	ইতিহাস
+Collection	সংগ্রহ
+Automatic	স্বয়ংক্রিয়
+%s   ·   %d of %d	%s   ·   %d / %d
+Library limit reached. Showing %d books.	লাইব্রেরির সীমা পূর্ণ। %dটি বই দেখানো হচ্ছে।
+Off	বন্ধ
+Starting Wi-Fi…	Wi-Fi চালু হচ্ছে…
+Connected to %s  ·  %s	%s-এ সংযুক্ত  ·  %s
+Connected to %s, getting an address…	%s-এ সংযুক্ত, ঠিকানা নেওয়া হচ্ছে…
+Not connected	সংযুক্ত নয়
+This sends passages from your book to the provider you chose, using your key. Only use it on public-domain books or documents you have the right to use this way.	এটি আপনার কী দিয়ে বইয়ের অংশ আপনার বেছে নেওয়া পরিষেবায় পাঠায়। শুধু পাবলিক ডোমেইনের বই বা যেসব নথি এভাবে ব্যবহারের অধিকার আপনার আছে, সেগুলিতে ব্যবহার করুন।
+Compact	ঘন
+Normal	সাধারণ
+Relaxed	ছড়ানো
+Narrow	সরু
+Wide	চওড়া
+Opening	খোলা হচ্ছে
+Can't open this book	বইটি খোলা যাচ্ছে না
+The file is damaged, protected or unsupported.	ফাইলটি ক্ষতিগ্রস্ত, সুরক্ষিত বা অসমর্থিত।
+%ldh %ldm	%ld ঘ %ld মি
+%ld min	%ld মিনিট
+%s today	আজ %s
+Looking for networks	নেটওয়ার্ক খোঁজা হচ্ছে
+Your key wasn't accepted. To replace it, put a new one in ink/%s over USB.%s	আপনার কী গ্রহণ করা হয়নি। বদলাতে USB দিয়ে ink/%s-এ নতুন কী রাখুন।%s
+Note	নোট
+Highlight	হাইলাইট
+Selection	নির্বাচিত অংশ
+English	ইংরেজি
+Portuguese	পর্তুগিজ
+Spanish	স্প্যানিশ
+French	ফরাসি
+German	জার্মান
+Italian	ইতালীয়
+Dutch	ডাচ
+Swedish	সুইডিশ
+Danish	ড্যানিশ
+Norwegian	নরওয়েজীয়
+Finnish	ফিনিশ
+Russian	রুশ
+Ukrainian	ইউক্রেনীয়
+Polish	পোলিশ
+Czech	চেক
+Romanian	রোমানীয়
+Turkish	তুর্কি
+Vietnamese	ভিয়েতনামি
+Greek	গ্রিক
+Hebrew	হিব্রু
+Arabic	আরবি
+Persian	ফারসি
+Urdu	উর্দু
+Chinese (Simplified)	চীনা (সরলীকৃত)
+Chinese (Traditional)	চীনা (প্রথাগত)
+Japanese	জাপানি
+Korean	কোরীয়
+Hindi	হিন্দি
+Bengali	বাংলা
+Marathi	মারাঠি
+Telugu	তেলুগু
+Tamil	তামিল
+Gujarati	গুজরাটি
+Kannada	কন্নড়
+Malayalam	মালয়ালম
+Punjabi	পাঞ্জাবি
+Odia	ওড়িয়া
+Bulgarian	বুলগেরীয়
+Serbian (Cyrillic)	সার্বীয় (সিরিলিক)
+Serbian (Latin)	সার্বীয় (লাতিন)
+Croatian	ক্রোয়েশীয়
+Bosnian	বসনীয়
+Slovenian	স্লোভেনীয়
+Slovak	স্লোভাক
+Macedonian	ম্যাসিডোনীয়
+Belarusian	বেলারুশীয়
+Hungarian	হাঙ্গেরীয়
+Lithuanian	লিথুয়ানীয়
+Latvian	লাটভীয়
+Estonian	এস্তোনীয়
+Albanian	আলবেনীয়
+Icelandic	আইসল্যান্ডীয়
+Irish	আইরিশ
+Welsh	ওয়েলশ
+Scottish Gaelic	স্কটিশ গেলিক
+Breton	ব্রেটন
+Catalan	কাতালান
+Basque	বাস্ক
+Galician	গ্যালিসীয়
+Occitan	অক্সিটান
+Maltese	মাল্টিজ
+Luxembourgish	লুক্সেমবার্গীয়
+West Frisian	পশ্চিম ফ্রিজীয়
+Faroese	ফ্যারোজ
+Armenian	আর্মেনীয়
+Georgian	জর্জীয়
+Azerbaijani	আজারবাইজানি
+Yiddish	ইদ্দিশ
+Latin	লাতিন
+Esperanto	এস্পেরান্তো
+Translation stopped	অনুবাদ বন্ধ হয়েছে
+ Showing the original text.	 মূল লেখা দেখানো হচ্ছে।
+The account for this key is out of credit. Showing the original text.	এই কী-এর অ্যাকাউন্টে ক্রেডিট শেষ। মূল লেখা দেখানো হচ্ছে।
+Language help	ভাষা সহায়তা
+Needs an API key	API কী লাগবে
+Needs Wi-Fi	Wi-Fi লাগবে
+Add an API key first, in ink/anthropic-key.txt or ink/openai-key.txt.	আগে ink/anthropic-key.txt বা ink/openai-key.txt-এ একটি API কী যোগ করুন।
+This needs Wi-Fi. Turn it on in Settings, then try again.	এর জন্য Wi-Fi লাগবে। সেটিংস থেকে চালু করে আবার চেষ্টা করুন।
+Up to page %d, with no spoilers	পৃষ্ঠা %d পর্যন্ত, কোনো স্পয়লার ছাড়া
+Catch me up	এ পর্যন্ত গল্প
+%s It covers all %d pages you've read, about %ld,000 tokens, and nothing past this page.	%s এতে আপনার পড়া সব %d পৃষ্ঠা আছে, প্রায় %ld,000 টোকেন, এই পৃষ্ঠার পরের কিছু নয়।
+Highlights digest	হাইলাইটের সারাংশ
+Save at least 3 highlights or notes first. Hold a word while reading to add one.	আগে অন্তত 3টি হাইলাইট বা নোট সেভ করুন। যোগ করতে পড়ার সময় কোনো শব্দে চেপে ধরুন।
+Your latest highlight is too long to send.	আপনার সর্বশেষ হাইলাইটটি পাঠানোর জন্য খুব লম্বা।
+From %d highlight	%dটি হাইলাইট থেকে
+From %d highlights	%dটি হাইলাইট থেকে
+Fix my library	লাইব্রেরি ঠিক করুন
+There are no books to check.	যাচাই করার মতো কোনো বই নেই।
+Checking titles and authors. No book text is sent.	শিরোনাম ও লেখক যাচাই হচ্ছে। বইয়ের কোনো লেখা পাঠানো হয় না।
+Was: %s  ·  %s	আগে ছিল: %s  ·  %s
+Your titles and authors all look right.	সব শিরোনাম ও লেখক ঠিক আছে বলে মনে হচ্ছে।
+Couldn't reach the server. Is Wi-Fi on?	সার্ভারে পৌঁছানো যায়নি। Wi-Fi চালু আছে কি?
+The account for this key is out of credit.	এই কী-এর অ্যাকাউন্টে ক্রেডিট শেষ।
+The service is busy. Please try again.	পরিষেবাটি এখন ব্যস্ত। আবার চেষ্টা করুন।
+The model declined to answer this one.	মডেলটি এর উত্তর দিতে রাজি হয়নি।
+That didn't work. Please try again.	কাজটি হয়নি। আবার চেষ্টা করুন।
+No server set	কোনো সার্ভার সেট করা নেই
+Checking server	সার্ভার যাচাই হচ্ছে
+Wrong username or password	ভুল ইউজারনেম বা পাসওয়ার্ড
+Couldn't reach the server	সার্ভারে পৌঁছানো যায়নি
+That address isn't an OPDS catalogue	এই ঠিকানাটি OPDS ক্যাটালগ নয়
+Storage is nearly full, sync stopped	স্টোরেজ প্রায় পূর্ণ, সিঙ্ক বন্ধ হয়েছে
+Downloading %d of %d: %.200s	ডাউনলোড হচ্ছে %d/%d: %.200s
+%d of %d downloads failed, will retry	%dটি ডাউনলোড ব্যর্থ (মোট %d), আবার চেষ্টা হবে
+Up to date, %d book on server	সব আপডেটেড, সার্ভারে %dটি বই
+Up to date, %d books on server	সব আপডেটেড, সার্ভারে %dটি বই
+Regular	সাধারণ
+Medium	মাঝারি
+Dark	গাঢ়
+Standard	স্ট্যান্ডার্ড
+Swapped	উল্টানো
+Always forward	সবসময় সামনে
+Search	খুঁজুন
+%s for “%s”	%s: “%s”
+Back to reading	পড়ায় ফিরুন
+Nothing found in this book.	এই বইয়ে কিছু পাওয়া যায়নি।
+%d%%, charging %d mA	%d%%, চার্জ হচ্ছে %d mA
+%d%%, full %d mA	%d%%, পূর্ণ %d mA
+%d%%, using %d mA	%d%%, খরচ %d mA
+%d%%, %d of %d mAh	%d%%, %d/%d mAh
+Unknown	অজানা
+Battery %d°  ·  CPU %d°	ব্যাটারি %d°  ·  CPU %d°
+Never	কখনো না
+Every page	প্রতি পৃষ্ঠায়
+Every %d pages	প্রতি %d পৃষ্ঠায়
+Battery	ব্যাটারি
+Voltage	ভোল্টেজ
+Battery health	ব্যাটারির অবস্থা
+Temperature	তাপমাত্রা
+Full refresh	সম্পূর্ণ রিফ্রেশ
+Wake history	জাগার ইতিহাস
+Calibrate touch	টাচ ক্যালিব্রেট
+Sleep	স্লিপ
+Device	ডিভাইস
+Live readings from the hardware	হার্ডওয়্যারের সরাসরি তথ্য
+Back to Settings	সেটিংসে ফিরুন
+%s  ·  %ld pages	%s  ·  %ld পৃষ্ঠা
+Today	আজ
+Last 7 days	গত 7 দিন
+All time	সব সময়
+Days reading	পড়ার দিন
+Books finished	শেষ করা বই
+Books in progress	চলতি বই
+Clear reading stats	পড়ার পরিসংখ্যান মুছুন
+Reading stats	পড়ার পরিসংখ্যান
+Counted as you turn pages	পৃষ্ঠা ওল্টানোর সাথে গোনা হয়
+Cover	কভার
+Power or clock	পাওয়ার বা টাইমার
+Other	অন্যান্য
+When it woke, how long it slept, what woke it	কখন জেগেছে, কতক্ষণ ঘুমিয়েছে, কীসে জেগেছে
+Nothing recorded yet	এখনও কিছু রেকর্ড হয়নি
+Back to Device	ডিভাইসে ফিরুন
+No key	কী নেই
+Low	কম
+High	বেশি
+Auto: %s	অটো: %s
+Reading with %s	%s ব্যবহার হচ্ছে
+Add a key to translate and explain	অনুবাদ ও ব্যাখ্যার জন্য একটি কী যোগ করুন
+Claude model	Claude মডেল
+OpenAI model	OpenAI মডেল
+Use	ব্যবহার
+Claude key	Claude কী
+Set	সেট করা
+Not set	সেট করা নেই
+OpenAI key	OpenAI কী
+Titles and authors	শিরোনাম ও লেখক
+AI	AI
+Effort	চিন্তার মাত্রা
+Recommended, selected	প্রস্তাবিত, নির্বাচিত
+Selected	নির্বাচিত
+The first is the cheapest, and all most books need.	প্রথমটি সবচেয়ে সস্তা, আর বেশিরভাগ বইয়ের জন্য এটুকুই যথেষ্ট।
+Back to AI	AI-তে ফিরুন
+%d of %d	%d / %d
+General	সাধারণ
+Wi-Fi	Wi-Fi
+Book sync	বই সিঙ্ক
+Syncing	সিঙ্ক হচ্ছে
+On	চালু
+Light	আলো
+Text size	লেখার আকার
+USB storage	USB স্টোরেজ
+Notes and highlights	নোট ও হাইলাইট
+Restart or power off	রিস্টার্ট বা বন্ধ
+Unavailable	উপলভ্য নয়
+Incomplete	অসম্পূর্ণ
+Cache	ক্যাশে
+Some files could not be removed.	কিছু ফাইল মোছা যায়নি।
+Collections	সংগ্রহ
+Books in each collection	প্রতিটি সংগ্রহের বই
+Library options	লাইব্রেরির বিকল্প
+Hold a book to organise it	গোছাতে কোনো বইয়ে চেপে ধরুন
+View	দেখার ধরন
+List	তালিকা
+Covers	প্রচ্ছদ
+Clear filters	ফিল্টার মুছুন
+Back to library	লাইব্রেরিতে ফিরুন
+Open	খুলুন
+Favourite	প্রিয়
+Yes	হ্যাঁ
+No	না
+Status	অবস্থা
+Show collection	সংগ্রহ দেখুন
+None	নেই
+Publisher	প্রকাশক
+Series	সিরিজ
+Language	ভাষা
+Synopsis	সারসংক্ষেপ
+Delete book	বই মুছুন
+Translation paused: no Wi-Fi	অনুবাদ থেমে আছে: Wi-Fi নেই
+Translation: can't reach the server	অনুবাদ: সার্ভারে পৌঁছানো যাচ্ছে না
+Translation failed, will try again	অনুবাদ ব্যর্থ, আবার চেষ্টা হবে
+Translating…	অনুবাদ হচ্ছে…
+Original	মূল
+%.1f GB free   ·   %d books   ·   ink %s	%.1f GB খালি   ·   %dটি বই   ·   ink %s
+Settings	সেটিংস
+Bookmark	বুকমার্ক
+Tap a book, and the number is how many you've kept	বইয়ে ট্যাপ করুন। সংখ্যাটি দেখায় কতগুলো রেখেছেন
+Nothing yet. Hold a word while reading to highlight it or add a note.	এখনও কিছু নেই। হাইলাইট বা নোট যোগ করতে পড়ার সময় কোনো শব্দে চেপে ধরুন।
+%d minutes	%d মিনিট
+Time zone	সময় অঞ্চল
+UTC	UTC
+Sleep after	স্বয়ংক্রিয় স্লিপ
+Page turns	পৃষ্ঠা ওল্টানো
+Night mode	নাইট মোড
+Colourful mode	রঙিন মোড
+Delete a book	বই মুছুন
+Resume on startup	চালু হলে শেষ বই খুলুন
+Factory reset	ফ্যাক্টরি রিসেট
+About	পরিচিতি
+Back to General  ·  page %d of %d	সাধারণে ফিরুন  ·  পৃষ্ঠা %d/%d
+Clocks follow daylight saving. Swipe for more.	ঘড়ি ডেলাইট সেভিং মেনে চলে। আরও দেখতে সোয়াইপ করুন।
+Back to About  ·  page %d of %d	পরিচিতিতে ফিরুন  ·  পৃষ্ঠা %d/%d
+Back to About	পরিচিতিতে ফিরুন
+Licences	লাইসেন্স
+ink, and the open-source work it is built on	ink এবং যে ওপেন-সোর্স কাজের উপর এটি তৈরি
+Page %d of %d	পৃষ্ঠা %d/%d
+%.1f GB free of %.1f	%.1f GB খালি, মোট %.1f
+Version	সংস্করণ
+Storage	স্টোরেজ
+Books	বই
+ink is GPL-3.0-or-later	ink-এর লাইসেন্স GPL-3.0-or-later
+Clear cache	ক্যাশে মুছুন
+Back to General	সাধারণে ফিরুন
+Back to AI  ·  page %d of %d	AI-তে ফিরুন  ·  পৃষ্ঠা %d/%d
+Translate pages into this. Swipe for more.	পৃষ্ঠাগুলো এই ভাষায় অনুবাদ হবে। আরও দেখতে সোয়াইপ করুন।
+Swipe for more.	আরও দেখতে সোয়াইপ করুন।
+Server	সার্ভার
+Username	ইউজারনেম
+Password	পাসওয়ার্ড
+Sync now	এখন সিঙ্ক করুন
+Waiting for Wi-Fi	Wi-Fi-এর অপেক্ষায়
+Add your OPDS catalogue address	আপনার OPDS ক্যাটালগের ঠিকানা যোগ করুন
+Checks every hour on Wi-Fi. New books appear in your library.	Wi-Fi থাকলে প্রতি ঘণ্টায় দেখে। নতুন বই আপনার লাইব্রেরিতে চলে আসে।
+Wi-Fi is off.	Wi-Fi বন্ধ।
+No networks found.	কোনো নেটওয়ার্ক পাওয়া যায়নি।
+Library	লাইব্রেরি
+Password for	Wi-Fi পাসওয়ার্ড
+Catalogue address	ক্যাটালগের ঠিকানা
+You can copy books across now. Eject the Kobo on your computer, then tap Done or unplug the cable.	এখন বই কপি করতে পারেন। কম্পিউটারে Kobo ইজেক্ট করুন, তারপর “হয়ে গেছে” ট্যাপ করুন বা কেবল খুলে ফেলুন।
+Menu	মেনু
+Size %d of %d	আকার %d/%d
+Remove	সরান
+Edit note	নোট সম্পাদনা
+Add note	নোট যোগ করুন
+*Learn	*শিখুন
+Select paragraph	অনুচ্ছেদ নির্বাচন
+%lld min left in book	বইয়ে বাকি %lld মিনিট
+%lld min left in chapter	অধ্যায়ে বাকি %lld মিনিট
+Not now	এখন না
+*Send	*পাঠান
+Translate pages	পৃষ্ঠা অনুবাদ
+Factory reset?	ফ্যাক্টরি রিসেট করবেন?
+This erases all your books, notes and settings, and reinstalls the system from recovery.	এটি আপনার সব বই, নোট ও সেটিংস মুছে দেয় এবং রিকভারি থেকে সিস্টেম আবার ইনস্টল করে।
+Cancel	বাতিল
+Continue	চালিয়ে যান
+Erase everything?	সবকিছু মুছবেন?
+This can't be undone. Copy anything you want to keep first. It takes a few minutes, then the Kobo powers off.	এটি আর ফেরানো যাবে না। যা রাখতে চান, আগে কপি করে নিন। কয়েক মিনিট লাগে, তারপর Kobo বন্ধ হয়ে যায়।
+Erase	মুছুন
+Clear cache?	ক্যাশে মুছবেন?
+Removes extracted pages, covers, recaps and translations. Translating again costs money. Books, notes and positions stay.	এক্সট্র্যাক্ট করা পৃষ্ঠা, প্রচ্ছদ, সারাংশ ও অনুবাদ মুছে যায়। আবার অনুবাদ করতে টাকা লাগে। বই, নোট ও পড়ার জায়গা থেকে যায়।
+Clear	মুছুন
+Delete this book?	বইটি মুছবেন?
+Delete	মুছুন
+Welcome back	আবার স্বাগতম
+It's been a few days. Want a quick recap of the story so far, with no spoilers?	কয়েক দিন হয়ে গেল। এ পর্যন্ত গল্পের একটি ছোট সারাংশ চান, কোনো স্পয়লার ছাড়া?
+*Catch me up	*এ পর্যন্ত গল্প
+Remove OpenAI key?	OpenAI কী সরাবেন?
+Remove Claude key?	Claude কী সরাবেন?
+ink forgets this key. It stays valid on your account until you revoke it there.	ink এই কী ভুলে যাবে। আপনার অ্যাকাউন্ট থেকে বাতিল না করা পর্যন্ত এটি বৈধ থাকবে।
+Clear reading stats?	পড়ার পরিসংখ্যান মুছবেন?
+This deletes your reading time and pages for every day. Your books and places are kept.	এটি প্রতিদিনের পড়ার সময় ও পৃষ্ঠার হিসাব মুছে দেয়। আপনার বই ও পড়ার জায়গা থেকে যায়।
+Restart or power off?	রিস্টার্ট না বন্ধ করবেন?
+Your place in the book is saved. Tap outside this box to cancel.	বইয়ে আপনার জায়গা সেভ করা আছে। বাতিল করতে এই বাক্সের বাইরে ট্যাপ করুন।
+Restart	রিস্টার্ট
+Power off	বন্ধ করুন
+Connect to computer?	কম্পিউটারে সংযোগ করবেন?
+Your books can't be read here while the Kobo is connected.	Kobo সংযুক্ত থাকার সময় এখানে বই পড়া যাবে না।
+Connect	সংযোগ করুন
+OK	ঠিক আছে
+Forget	ভুলে যান
+Disconnect	সংযোগ বিচ্ছিন্ন
+Powering off	বন্ধ হচ্ছে
+Restarting	রিস্টার্ট হচ্ছে
+Couldn't restart yet	এখনও রিস্টার্ট করা যায়নি
+Something is still writing to storage. Wait a moment and try again.	কিছু এখনও স্টোরেজে লিখছে। একটু অপেক্ষা করে আবার চেষ্টা করুন।
+Shutdown cancelled	বন্ধ করা বাতিল হয়েছে
+The system is still writing. Please try again.	সিস্টেম এখনও লিখছে। আবার চেষ্টা করুন।
+Updating library	লাইব্রেরি আপডেট হচ্ছে
+API key saved	API কী সেভ হয়েছে
+It's now stored in the Kobo's system, and the file is gone from storage.	এটি এখন Kobo-র সিস্টেমে রাখা আছে, আর ফাইলটি স্টোরেজ থেকে সরানো হয়েছে।
+API keys	API কী
+Connect over USB and put each key, on one line, in ink/anthropic-key.txt or ink/openai-key.txt. ink stores it and deletes the file.	USB দিয়ে সংযোগ করুন এবং প্রতিটি কী এক লাইনে ink/anthropic-key.txt বা ink/openai-key.txt-এ রাখুন। ink কী-টি রেখে ফাইলটি মুছে দেয়।
+Connecting	সংযোগ হচ্ছে
+Couldn't connect	সংযোগ করা যায়নি
+Check the password and try again.	পাসওয়ার্ড দেখে আবার চেষ্টা করুন।
+The network didn't respond.	নেটওয়ার্ক সাড়া দেয়নি।
+For example https://books.example.com/opds	যেমন https://books.example.com/opds
+Hold a book in the library, then choose Delete book.	লাইব্রেরিতে কোনো বইয়ে চেপে ধরুন, তারপর “বই মুছুন” বেছে নিন।
+No server yet	এখনও সার্ভার নেই
+Add your OPDS catalogue address first.	আগে আপনার OPDS ক্যাটালগের ঠিকানা যোগ করুন।
+Choose a shorter name.	আরও ছোট নাম দিন।
+The first %d matches	প্রথম %dটি ফলাফল
+%d match	%dটি ফলাফল
+%d matches	%dটি ফলাফল
+The address starts with http:// or https://	ঠিকানা http:// বা https:// দিয়ে শুরু হয়
+Not encrypted	এনক্রিপ্ট করা নয়
+This address uses http, so anyone on your network can read your username and password. Use https if your server has it.	এই ঠিকানা http ব্যবহার করে, তাই আপনার নেটওয়ার্কের যে কেউ আপনার ইউজারনেম ও পাসওয়ার্ড দেখতে পারে। সার্ভারে https থাকলে সেটি ব্যবহার করুন।
+A Wi-Fi password has 8 to 63 characters.	Wi-Fi পাসওয়ার্ডে 8 থেকে 63টি অক্ষর থাকে।
+Turning Wi-Fi off	Wi-Fi বন্ধ হচ্ছে
+Turning Wi-Fi on	Wi-Fi চালু হচ্ছে
+Deleting	মোছা হচ্ছে
+Couldn't delete this book	বইটি মোছা যায়নি
+The file could not be removed.	ফাইলটি মোছা যায়নি।
+Checking recovery	রিকভারি যাচাই হচ্ছে
+Can't reset	রিসেট করা যাবে না
+The recovery partition doesn't look complete, so nothing was erased.	রিকভারি পার্টিশন সম্পূর্ণ মনে হচ্ছে না, তাই কিছুই মোছা হয়নি।
+Forgetting	ভুলে যাওয়া হচ্ছে
+Disconnecting	সংযোগ বিচ্ছিন্ন হচ্ছে
+Saved to ink/notes, as plain text.	সাধারণ টেক্সট হিসেবে ink/notes-এ সেভ হয়েছে।
+Learn	শিখুন
+Ignores capitals and accents	বড়-ছোট হাতের অক্ষর ও অ্যাকসেন্ট বাদ দেয়
+Out of memory.	মেমরি শেষ।
+Leave blank to remove.	সরাতে খালি রাখুন।
+Remove %.200s from this Kobo? Your notes are kept.	এই Kobo থেকে %.200s সরাবেন? আপনার নোট থেকে যাবে।
+You're connected to this network.	আপনি এই নেটওয়ার্কে সংযুক্ত।
+This network is saved.	এই নেটওয়ার্কটি সেভ করা আছে।
+Low battery	ব্যাটারি কম
+Connect power now. ink will shut down in 30 seconds.	এখনই চার্জার লাগান। 30 সেকেন্ডের মধ্যে ink বন্ধ হয়ে যাবে।
+Please connect your Kobo to power.	আপনার Kobo চার্জে লাগান।
+Showing the translation	অনুবাদ দেখানো হচ্ছে
+Tap the language in the footer for the original, then hold a word to define, highlight, note or explain it.	মূল লেখা দেখতে নিচের ভাষার নামে ট্যাপ করুন। অর্থ, হাইলাইট, নোট বা ব্যাখ্যার জন্য কোনো শব্দে চেপে ধরুন।
+Calibrate touch: point %d of 4	টাচ ক্যালিব্রেট: বিন্দু %d/4
+Tap the centre of the cross.	ক্রস চিহ্নের মাঝখানে ট্যাপ করুন।
+Accurate to within %.0f pixels.	%.0f পিক্সেলের মধ্যে নির্ভুল।
+Those taps didn't line up, so touch is unchanged. Try again from Settings.	ট্যাপগুলো মেলেনি, তাই টাচ বদলানো হয়নি। সেটিংস থেকে আবার চেষ্টা করুন।
+Calibration saved	ক্যালিব্রেশন সেভ হয়েছে
+Calibration not saved	ক্যালিব্রেশন সেভ হয়নি
+Title or author	শিরোনাম বা লেখক
+%d book	%dটি বই
+%d books	%dটি বই
+View   ·   %d of %d	দেখার ধরন   ·   %d / %d
+No books match that search.	এই খোঁজের সাথে কোনো বই মেলেনি।
+Your library is empty	আপনার লাইব্রেরি খালি
+Connect over USB from Settings and copy books across.	সেটিংস থেকে USB দিয়ে সংযোগ করে বই কপি করুন।
+%d of	%d /
+Text	লেখা
+Go to	যান
+Font	ফন্ট
+Line spacing	লাইনের ফাঁক
+Margins	মার্জিন
+Text weight	লেখার গাঢ়তা
+Justified text	জাস্টিফাইড লেখা
+Hyphenation	হাইফেনেশন
+%d suggested fix	%dটি প্রস্তাবিত সংশোধন
+%d suggested fixes	%dটি প্রস্তাবিত সংশোধন
+Apply	প্রয়োগ করুন
+Thinking…	ভাবছে…
+Back to book	বইয়ে ফিরুন
+Brightness	উজ্জ্বলতা
+Natural light	উষ্ণ আলো
+Auto, follows the time of day	অটো, দিনের সময় অনুযায়ী
+Warmth %d of 10	উষ্ণতা %d/10
+Auto	অটো
+Go to page	পৃষ্ঠায় যান
+Page %d of %d  ·  %d%%	পৃষ্ঠা %d/%d  ·  %d%%
+Back to page %d	পৃষ্ঠা %d-এ ফিরুন
+Remove bookmark	বুকমার্ক সরান
+Bookmark page	বুকমার্ক করুন
+Previous	আগের অধ্যায়
+Contents	সূচিপত্র
+Next	পরের অধ্যায়
+Bookmarks	বুকমার্ক
+Fit width	প্রস্থে মানান
+Zoom 2x	2x জুম
+Fit page	পৃষ্ঠায় মানান
+Right to left	ডান থেকে বাঁয়ে
+Left to right	বাঁ থেকে ডানে
+Notes & bookmarks	নোট ও বুকমার্ক
+Notes & bookmarks (%d)	নোট ও বুকমার্ক (%d)
+Open Go to and choose Bookmark page to save a place.	জায়গা সেভ করতে “যান” খুলে “বুকমার্ক করুন” বেছে নিন।
+This book has no chapter list. Use the slider on the Go to sheet.	এই বইয়ে অধ্যায়ের তালিকা নেই। “যান” প্যানেলের স্লাইডার ব্যবহার করুন।
+Saved	সেভ করা
+Scan again	আবার খুঁজুন
+space	স্পেস
+Done	হয়ে গেছে
+Back to Licences	লাইসেন্সে ফিরুন
+A recap with no spoilers	স্পয়লার ছাড়া সারাংশ
+*Highlights digest	*হাইলাইটের সারাংশ
+Your highlights, summarised	আপনার হাইলাইটের সংক্ষিপ্ত রূপ
+Translation	অনুবাদ
+Sleeping. Press the power button to wake.	স্লিপে আছে। জাগাতে পাওয়ার বাটন চাপুন।
+Sleeping	স্লিপে আছে
+Press the power button to wake	জাগাতে পাওয়ার বাটন চাপুন
+Connected to computer	কম্পিউটারে সংযুক্ত

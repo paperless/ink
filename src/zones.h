@@ -1,0 +1,51 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Time zones for Settings > General, west to east: a place people recognise, the rules as a POSIX TZ string,
+ * and standard time in minutes from UTC. The name is what's saved, so rename with care. hosttest checks each
+ * string against its offset. */
+#ifndef ZONES_H
+#define ZONES_H
+static const struct { const char *name, *posix; int std_min; } ZONES[] = {
+    { "Hawaii", "HST10", -600 },
+    { "Alaska", "AKST9AKDT,M3.2.0,M11.1.0", -540 },
+    { "Los Angeles, Vancouver", "PST8PDT,M3.2.0,M11.1.0", -480 },
+    { "Denver, Calgary", "MST7MDT,M3.2.0,M11.1.0", -420 },
+    { "Phoenix", "MST7", -420 },
+    { "Chicago, Winnipeg", "CST6CDT,M3.2.0,M11.1.0", -360 },
+    { "Mexico City", "CST6", -360 },
+    { "New York, Toronto", "EST5EDT,M3.2.0,M11.1.0", -300 },
+    { "Bogota, Lima", "<-05>5", -300 },
+    { "Halifax", "AST4ADT,M3.2.0,M11.1.0", -240 },
+    { "Santo Domingo, La Paz", "AST4", -240 },
+    { "St John's", "NST3:30NDT,M3.2.0,M11.1.0", -210 },
+    { "Sao Paulo, Buenos Aires", "<-03>3", -180 },
+    { "Azores", "<-01>1<+00>,M3.5.0/0,M10.5.0/1", -60 },
+    { "UTC", "UTC0", 0 },
+    { "Reykjavik, Accra", "GMT0", 0 },
+    { "London, Lisbon, Dublin", "GMT0BST,M3.5.0/1,M10.5.0", 0 },
+    { "Paris, Berlin, Madrid, Rome", "CET-1CEST,M3.5.0,M10.5.0/3", 60 },
+    { "Lagos, Algiers", "<+01>-1", 60 },
+    { "Athens, Sofia, Kyiv, Helsinki", "EET-2EEST,M3.5.0/3,M10.5.0/4", 120 },
+    { "Cairo", "EET-2EEST,M4.5.5/0,M10.5.4/24", 120 },
+    { "Jerusalem", "IST-2IDT,M3.4.4/26,M10.5.0", 120 },
+    { "Johannesburg", "SAST-2", 120 },
+    { "Istanbul, Riyadh, Nairobi", "<+03>-3", 180 },
+    { "Moscow", "MSK-3", 180 },
+    { "Tehran", "<+0330>-3:30", 210 },
+    { "Dubai, Baku, Yerevan, Tbilisi", "<+04>-4", 240 },
+    { "Kabul", "<+0430>-4:30", 270 },
+    { "Karachi, Tashkent", "<+05>-5", 300 },
+    { "India, Sri Lanka", "IST-5:30", 330 },
+    { "Kathmandu", "<+0545>-5:45", 345 },
+    { "Dhaka", "<+06>-6", 360 },
+    { "Yangon", "<+0630>-6:30", 390 },
+    { "Bangkok, Jakarta, Hanoi", "<+07>-7", 420 },
+    { "China, Singapore, Perth", "<+08>-8", 480 },
+    { "Japan, Korea", "<+09>-9", 540 },
+    { "Darwin", "ACST-9:30", 570 },
+    { "Adelaide", "ACST-9:30ACDT,M10.1.0,M4.1.0/3", 570 },
+    { "Brisbane", "AEST-10", 600 },
+    { "Sydney, Melbourne", "AEST-10AEDT,M10.1.0,M4.1.0/3", 600 },
+    { "Auckland", "NZST-12NZDT,M9.5.0,M4.1.0/3", 720 },
+};
+#define ZONES_N ((int)(sizeof ZONES / sizeof *ZONES))
+#endif
