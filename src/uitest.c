@@ -300,13 +300,13 @@ int main(int argc, char **argv) {
     clear();
     {   /* the interface language list, at the page with the current language, as SC_UILANG draws it */
         enum { PER = 9 };
-        int first = ui_lang() / PER * PER, n = 0;
+        int first = ui_lang() / PER * PER, nl = 0;
         UiRow lr[PER];
-        for (int i = first; i < ui_lang_count() && n < PER; i++, n++)
-            lr[n] = (UiRow){ i == ui_lang() ? ICO_CHECK : UI_ICON_NONE, ui_lang_name(i), "", 0 };
+        for (int i = first; i < ui_lang_count() && nl < PER; i++, nl++)
+            lr[nl] = (UiRow){ i == ui_lang() ? ICO_CHECK : UI_ICON_NONE, ui_lang_name(i), "", 0 };
         char foot[160];
         snprintf(foot, sizeof foot, L("Back to General  \xB7  page %d of %d"), first / PER + 1, (ui_lang_count() + PER - 1) / PER);
-        ui_settings(&S, L("Language"), L("Swipe for more."), lr, n, foot, &st); save(dir, "uilang");
+        ui_settings(&S, L("Language"), L("Swipe for more."), lr, nl, foot, &st); save(dir, "uilang");
     }
     clear();
     UiRow rs[]={{ICO_LIST,L("Server"),"calibre.home.lan",1},{ICO_INFO,L("Username"),"reader",1},{ICO_LOCK,L("Password"),L("Set"),1},{ICO_REFRESH,L("Sync now"),"",0}};
