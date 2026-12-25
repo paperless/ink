@@ -1041,7 +1041,9 @@ static char g_dlg_title[200], g_dlg_body[1400];
 static char g_dlg_net_raw[128]; static int g_dlg_net_connected = 0;
 static int  g_grid_page = 0;
 static char g_cur[800];
-static int g_detail;
+static int g_detail, g_detail_marks;
+enum { DET_OPEN, DET_NOTES, DET_FAVOURITE, DET_STATUS, DET_COLLECTION, DET_SHOW, DET_PUBLISHER, DET_SERIES, DET_LANGUAGE,
+       DET_SYNOPSIS, DET_DELETE, DET_ROWS };
 static EpubInfo g_info;
 static char g_size[48];
 
@@ -2472,23 +2474,28 @@ static void ex_tick(void) {
 #define NOTEBOOK_MAX 300
 static int g_nb_book[NOTEBOOK_MAX], g_nb_count[NOTEBOOK_MAX], g_nnb, g_nb_first;
 
+/* How many bookmarks, highlights and notes a book has, without opening it. */
+static int notes_count(const char *base) {
+    char save[sizeof g_cur], p[320];
+    snprintf(save, sizeof save, "%s", g_cur);
+    snprintf(g_cur, sizeof g_cur, "%s", base);
+    notes_path(p, sizeof p);
+    snprintf(g_cur, sizeof g_cur, "%s", save);
+    char *t = slurp(p, 0);
+    if (!t) return 0;
+    Mark *m = 0;
+    int n = notes_parse(t, &m);
+    notes_free(m, n);
+    free(t);
+    return n;
+}
+
 static void notebooks_open(void) {
     g_nnb = 0; g_nb_first = 0;
-    char save[sizeof g_cur];
-    snprintf(save, sizeof save, "%s", g_cur);
     for (int i = 0; i < g_nbooks && g_nnb < NOTEBOOK_MAX; i++) {
-        char p[320];
-        snprintf(g_cur, sizeof g_cur, "%s", g_books[i].base);
-        notes_path(p, sizeof p);
-        char *t = slurp(p, 0);
-        if (!t) continue;
-        Mark *m = 0;
-        int n = notes_parse(t, &m);
-        notes_free(m, n);
-        free(t);
+        int n = notes_count(g_books[i].base);
         if (n > 0) { g_nb_book[g_nnb] = i; g_nb_count[g_nnb] = n; g_nnb++; }
     }
-    snprintf(g_cur, sizeof g_cur, "%s", save);
     g_screen = SC_NOTEBOOKS;
     invalidate(MODE_SCREEN);
 }
@@ -3117,16 +3124,22 @@ static void render_base(void) {
     }
     case SC_DETAILS: {
         Book *b=&g_books[g_detail];
-        char *collection=enc(b->collection);
-        UiRow r[]={
-            {ICO_BOOK,L("Open"),g_size,1},{ICO_CHECK,L("Favourite"),b->favourite?L("Yes"):L("No"),0},
-            {ICO_BOOK,L("Status"),ui_label(STATUS[b->status]),0},{ICO_LIST,L("Collection"),collection,1},
-            {ICO_LIST,L("Show collection"),b->collection[0]?"":ui_label("None"),1},
-            {ICO_INFO,L("Publisher"),g_info.publisher,0},{ICO_INFO,L("Series"),g_info.series,0},
-            {ICO_INFO,L("Language"),g_info.language,0},{ICO_BOOK,L("Synopsis"),g_info.synopsis[0]?"":ui_label("Unavailable"),1},
-            {ICO_TRASH,L("Delete book"),"",1}
+        char *collection=enc(b->collection), marks[16];
+        snprintf(marks,sizeof marks,"%d",g_detail_marks);
+        UiRow r[DET_ROWS]={
+            [DET_OPEN]={ICO_BOOK,L("Open"),g_size,1},
+            [DET_NOTES]={ICO_LIST,L("Notes & bookmarks"),g_detail_marks?marks:ui_label("None"),1},
+            [DET_FAVOURITE]={ICO_CHECK,L("Favourite"),b->favourite?L("Yes"):L("No"),0},
+            [DET_STATUS]={ICO_BOOK,L("Status"),ui_label(STATUS[b->status]),0},
+            [DET_COLLECTION]={ICO_LIST,L("Collection"),collection,1},
+            [DET_SHOW]={ICO_LIST,L("Show collection"),b->collection[0]?"":ui_label("None"),1},
+            [DET_PUBLISHER]={ICO_INFO,L("Publisher"),g_info.publisher,0},
+            [DET_SERIES]={ICO_INFO,L("Series"),g_info.series,0},
+            [DET_LANGUAGE]={ICO_INFO,L("Language"),g_info.language,0},
+            [DET_SYNOPSIS]={ICO_BOOK,L("Synopsis"),g_info.synopsis[0]?"":ui_label("Unavailable"),1},
+            [DET_DELETE]={ICO_TRASH,L("Delete book"),"",1}
         };
-        ui_settings(s,b->title,b->author,r,10,L("Back to library"),&st);
+        ui_settings(s,b->title,b->author,r,DET_ROWS,L("Back to library"),&st);
         free(collection);
         break;
     }
@@ -3927,6 +3940,15 @@ static void open_toc(void) {
     invalidate(MODE_SCREEN);
 }
 
+/* Straight to a book's notes and bookmarks. If it won't open, open_book has said so. */
+static void open_book_notes(int i) {
+    open_book(i);
+    if (g_screen != SC_READER) return;
+    g_dialog = DLG_NONE; g_toc_first = 0; g_toc_tab = 1;
+    g_screen = SC_TOC;
+    invalidate(MODE_SCREEN);
+}
+
 static int goto_chapter_page(int dir) {
     if (g_L.nchapters < 2) {               /* no chapters: a sensible stride instead */
         int stride = g_pages / 20 ? g_pages / 20 : 1;
@@ -4657,19 +4679,20 @@ static void on_tap(int sx, int sy) {
     }
     case SC_DETAILS: {
         Book *b=&g_books[g_detail];
-        int row=ui_list_hit(sy,UI_ROW_H,10);
+        int row=ui_list_hit(sy,UI_ROW_H,DET_ROWS);
         if (sy>=UI_FOOT_Y) { go_home(); break; }
-        if (row==0) { open_book(g_detail); break; }
-        if (row==1) b->favourite=!b->favourite;
-        if (row==2) b->status=(b->status+1)%4;
-        if (row==1 || row==2) shelf_save(b);
-        if (row==3) { kb_open(KB_COLLECTION,b->collection); g_pass_hint=L("Leave blank to remove."); }
-        if (row==4 && b->collection[0]) {
+        if (row==DET_OPEN) { open_book(g_detail); break; }
+        if (row==DET_NOTES && g_detail_marks) { open_book_notes(g_detail); break; }
+        if (row==DET_FAVOURITE) b->favourite=!b->favourite;
+        if (row==DET_STATUS) b->status=(b->status+1)%4;
+        if (row==DET_FAVOURITE || row==DET_STATUS) shelf_save(b);
+        if (row==DET_COLLECTION) { kb_open(KB_COLLECTION,b->collection); g_pass_hint=L("Leave blank to remove."); }
+        if (row==DET_SHOW && b->collection[0]) {
             snprintf(g_collection,sizeof g_collection,"%s",b->collection);
             g_filter=6; g_lib_q[0]=0; go_home(); break;
         }
-        if (row==8 && g_info.synopsis[0]) g_screen=SC_SUMMARY;
-        if (row==9) {
+        if (row==DET_SYNOPSIS && g_info.synopsis[0]) g_screen=SC_SUMMARY;
+        if (row==DET_DELETE) {
             snprintf(g_del_base,sizeof g_del_base,"%s",b->base);
             snprintf(g_dlg_body,sizeof g_dlg_body,L("Remove %.200s from this Kobo? Your notes are kept."),b->title);
             g_dialog=DLG_DELETE;
@@ -4835,10 +4858,7 @@ static void on_tap(int sx, int sy) {
         if (h == TOC_PREV) { if (g_nb_first > 0) { g_nb_first -= per; invalidate(MODE_SCREEN); } }
         else if (h == TOC_NEXT) { if (g_nb_first + per < g_nnb) { g_nb_first += per; invalidate(MODE_SCREEN); } }
         else if (h == TOC_BACK) { g_screen = SC_SETTINGS; invalidate(MODE_SCREEN); }
-        else if (h >= 0) {
-            open_book(g_nb_book[h]);
-            if (g_screen == SC_READER) { g_dialog = DLG_NONE; g_toc_first = 0; g_toc_tab = 1; g_screen = SC_TOC; invalidate(MODE_SCREEN); }
-        }
+        else if (h >= 0) open_book_notes(g_nb_book[h]);
         break;
     }
     case SC_FIXLIB:
@@ -5365,6 +5385,7 @@ static int do_run(void) {
                 memset(&g_info,0,sizeof g_info);
                 if (doc_format(path)<=DOC_KEPUB) epub_info(path,work,&g_info);
                 info_for_display(&g_info);
+                g_detail_marks=notes_count(g_books[i].base);
                 g_screen=SC_DETAILS;
                 invalidate(MODE_SCREEN);
                 fprintf(stderr, "state: screen=%d overlay=%d dialog=%d page=%d/%d grid=%d kb_len=0 caps=0 shift=0\n", g_screen, g_overlay, g_dialog, g_page, g_pages, g_grid_page);
@@ -5405,8 +5426,12 @@ static int do_run(void) {
                 g_dirty = 0; g_mode = MODE_UI;
                 present(mode);
                 if (g_trace && g_t_touch) { fprintf(stderr, "frame: touch-to-sent=%lld\n", now_ms() - g_t_touch); g_t_touch = 0; }
-                /* A tap made during a long redraw was aimed at the old screen. */
-                if (now_ms() - t0 > 900 && !g_drag) input_discard(g_touch_fd);
+                /* A tap made during a long redraw was aimed at the old screen. The release of a hold goes with
+                 * it, so don't wait for that: it would swallow the next tap instead. */
+                if (now_ms() - t0 > 900 && !g_drag && !sel_dragging) {
+                    input_discard(g_touch_fd);
+                    hold_ms = 0; hold_swallow = hold_blocked = 0;
+                }
             }
         }
 
@@ -5432,7 +5457,7 @@ static int do_run(void) {
         tapmap_apply(&g_tapmap, t.start_x, t.start_y, &x0, &y0);
 
         if (ev == TOUCH_PRESS && g_screen == SC_READER && g_overlay == OV_NONE && g_dialog == DLG_NONE &&
-            g_layout_valid && !ui_in_menu_zone(y0) && y0 < UI_H - UI_READ_FOOT) {
+            g_layout_valid && ui_reader_hold_hit(y0)) {
             hold_ms = now_ms(); hold_x = x0; hold_y = y0;
         }
         if (ev == TOUCH_PRESS && g_screen == SC_HOME && g_overlay == OV_NONE && g_dialog == DLG_NONE) {

@@ -224,6 +224,7 @@ static int wrap(Surface *s, int face, int x, int y, int w, const char *t, uint32
 /* ---------- shared chrome ---------- */
 
 int ui_in_menu_zone(int sy) { return sy < UI_ZONE; }
+int ui_reader_hold_hit(int sy) { return sy < UI_H - UI_READ_FOOT; }
 
 static void status(Surface *s, const UiStatus *st) {
     if (!st) return;

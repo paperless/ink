@@ -211,13 +211,13 @@ int main(int argc, char **argv) {
         save(dir,"library_pt");
         ui_set_lang(lang > 0 ? lang : 0);
         UiRow details[] = {
-            {ICO_BOOK,L("Open"),"EPUB  1.2 MB",1}, {ICO_CHECK,L("Favourite"),L("Yes"),0},
+            {ICO_BOOK,L("Open"),"EPUB  1.2 MB",1}, {ICO_LIST,L("Notes & bookmarks"),"3",1}, {ICO_CHECK,L("Favourite"),L("Yes"),0},
             {ICO_BOOK,L("Status"),L("Reading"),0}, {ICO_LIST,L("Collection"),"Classics",1},
             {ICO_LIST,L("Show collection"),"",1}, {ICO_INFO,L("Publisher"),"Project Gutenberg",0},
             {ICO_INFO,L("Series"),"",0}, {ICO_INFO,L("Language"),"en",0},
             {ICO_BOOK,L("Synopsis"),"",1}, {ICO_TRASH,L("Delete book"),"",1}
         };
-        clear(); ui_settings(&S,"Pride and Prejudice","Jane Austen",details,10,L("Back to library"),&st);
+        clear(); ui_settings(&S,"Pride and Prejudice","Jane Austen",details,11,L("Back to library"),&st);
         save(dir,"details");
         clear(); ui_explain(&S,L("Synopsis"),"Pride and Prejudice","Elizabeth Bennet meets the proud Mr Darcy at a country ball.",&st);
         save(dir,"synopsis");

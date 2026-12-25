@@ -49,7 +49,8 @@ The version lives in `build.zig.zon`. There are no releases.
   delivers the previous tap's position.
 - Never drop events already read from the fd. A lost release leaves `down` stuck, and the next tap vanishes.
 - Only slot 0 moves the coordinates.
-- Nothing tappable above `UI_ZONE`. The top fifth of every screen toggles the menu.
+- Nothing tappable above `UI_ZONE`. A tap in the top fifth of every screen toggles the menu. In a book, holding there
+  selects text, as on the rest of the page.
 - Never log keyboard tap positions. They are the password, and logs can reach USB storage.
 
 **Screen**

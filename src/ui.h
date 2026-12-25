@@ -5,7 +5,7 @@
  *
  * THE layout rule: y < UI_ZONE is the top fifth of the screen. On every screen it
  * holds nothing tappable, because a tap there toggles the menu. All controls live
- * below it.
+ * below it. A hold isn't a tap: text on a page can be selected right to the top.
  */
 #ifndef INK_UI_H
 #define INK_UI_H
@@ -91,6 +91,8 @@ extern int ui_read_mx;      /* the page margin, a reading setting */
 #define UI_READ_T  100
 #define UI_READ_B  112
 #define UI_READ_FOOT 110   /* a tap on this bottom strip opens Go to */
+/* Where a hold selects a word or enlarges a picture: the whole page, the menu zone included. */
+int  ui_reader_hold_hit(int sy);
 /* footer_pages negative: the total is unknown because of translation, its size still drives the bar. */
 /* page indexes L; footer_page/footer_pages are what the footer says, which differ when L is a
  * translated passage rather than the book. */

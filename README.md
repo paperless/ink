@@ -90,7 +90,7 @@ to right or right to left, for manga. Books with DRM can't be opened.
 <table>
   <tr>
     <td width="25%"><img src="docs/screens/library_list.png" alt="Three books in list view, with a favourite and reading status"></td>
-    <td width="25%"><img src="docs/screens/details.png" alt="Book details: format, favourite, status, collection, publisher and synopsis"></td>
+    <td width="25%"><img src="docs/screens/details.png" alt="Book details: format, notes, favourite, status, collection, publisher and synopsis"></td>
     <td width="25%"><img src="docs/screens/library_options.png" alt="Library options: view, status filters, favourites, history and collections"></td>
     <td width="25%"><img src="docs/screens/collections.png" alt="Collections, with the number of books in each"></td>
   </tr>
@@ -99,7 +99,8 @@ to right or right to left, for manga. Books with DRM can't be opened.
 - **Covers or a list**, sorted by recent, title, author or progress, with search by title or author
 - **Favourites, collections and reading status**: unread, reading or finished, set by hand or from your progress
 - **History** of the books you've opened, most recent first
-- **Book details:** format, size, publisher, series, language and synopsis, and a way to delete the book
+- **Book details:** format, size, publisher, series, language and synopsis, the book's notes and bookmarks, and a way to
+  delete it
 - **Covers** found inside each book and prepared in the background, so browsing doesn't wait
 - **Up to 20,000 books**, copied over USB from Settings, or synced hourly over Wi-Fi from an OPDS catalogue such as
   Calibre's
