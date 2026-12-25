@@ -26,11 +26,12 @@ Use USB for the other formats.
 <table><tr>
 <td width="33%"><img src="screens/library_list.png" alt="Three books in list view with reading progress"></td>
 <td width="33%"><img src="screens/library_options.png" alt="Library view, reading status and history filters"></td>
-<td width="33%"><img src="screens/details.png" alt="Book details with favourite, status, collection and synopsis"></td>
+<td width="33%"><img src="screens/details.png" alt="Book details with notes, favourite, status, collection and synopsis"></td>
 </tr></table>
 
 - Tap a book to read it. Hold it to see its size, format and available publisher, series, language and synopsis.
-  **Delete book** asks before removing the file. Your notes stay.
+  **Notes & bookmarks** opens the book at its saved places, highlights and notes. **Delete book** asks before removing
+  the file. Your notes stay.
 - Tap **Favourite** to toggle the check mark. Tap **Status** to cycle through Automatic, Unread, Reading and Finished.
   Automatic marks a book finished at 98%. A manual choice stays until you change it.
 - Choose **Collection** and type a name. Use the same name on other books to group them.
@@ -63,8 +64,9 @@ The limit is 30,000 pages. Very large or complex pages can exceed the renderer's
 
 ## Look up words and keep notes
 
-Hold a word until it is selected. Drag before lifting your finger to extend the selection. The word card shows an
-offline English definition when available. Choose **Highlight** or **Add note**. Hold a highlighted word to edit or remove it.
+Hold a word until it is selected, anywhere on the page. Drag before lifting your finger to extend the selection. The
+word card shows an offline English definition when available. Choose **Highlight** or **Add note**. Hold a highlighted
+word to edit or remove it.
 For your own dictionary, put a UTF-8 file named `ink/dictionary.tsv` on the Kobo. Write one word and definition per
 line with a tab between them. Your entries take precedence over the built-in WordNet definitions.
 

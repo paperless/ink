@@ -89,6 +89,10 @@ static void test_classify(void) {
 static void test_menu_rules(void) {
     CHECK(UI_ZONE == 1448/5);
     CHECK(ui_in_menu_zone(0)); CHECK(ui_in_menu_zone(UI_ZONE-1)); CHECK(!ui_in_menu_zone(UI_ZONE));
+    /* a page's first lines are in the menu zone, and holding a word there still selects it */
+    CHECK(UI_READ_T < UI_ZONE);
+    CHECK(ui_reader_hold_hit(UI_READ_T)); CHECK(ui_reader_hold_hit(UI_ZONE-1)); CHECK(ui_reader_hold_hit(UI_ZONE));
+    CHECK(ui_reader_hold_hit(UI_H-UI_READ_FOOT-1)); CHECK(!ui_reader_hold_hit(UI_H-UI_READ_FOOT));
     /* the X, everywhere it is drawn */
     CHECK(ui_menu_hit(UI_W-60,60)==MENU_CLOSE);
     /* every tile */
